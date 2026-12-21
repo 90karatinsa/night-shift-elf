@@ -266,6 +266,17 @@ why: evidence-recording; no code, flag, weight, policy, scoring, label or agent-
 runs affected: none (no scope change; every counted run is scored as before).
 evidence: analysis/recompute_21ara_ilk.txt, analysis/release.json.taslak, runs/dev-driver/codex4/release-measured/, notes/prereg/publication-evidence/n2.json, runs/{CONTROL/CONTROL-7-a1,N2/N2-7-a1}/approvals.json and morning/driver.log.
 
+## D-22 (plumbing) — release archive published; scope of the shipped archive and two frozen verification failures recorded; CI blocked; scorer unchanged, 21 Dec 2026 10:22 TRT
+
+D-22 | 21 Dec 2026 10:22 TRT | none (no frozen file changed)
+class: plumbing
+
+- Published: the release archive (public repo commit e974fed, 21 Dec 2026 10:06 TRT) and the raw run evidence added after an outside review (commit 9fb7cc3: per-run collector records, G1 fire logs, delivery checks, live policies, prechecks, approvals, morning merge files, replay docs). In the added files the home path is rewritten to `/work` and the GPU host name to `<gpu-host>`; no hash-committed file was edited. The frozen scorer on the archive prints tables SHA-256 d3088978…a505a9b; both SUMS files pass.
+- Not shipped: the Appendix A class B hidden-test trees (rebuilt by `tools/`), raw transcripts and OCSF streams of the two `-7` morning workspaces, `secrets/`, `state/`, `workspace/`, images. Because nested SUMS list class B files, the frozen full verification reports `appendix_coverage: nested SUMS mismatch`; it also reports `release_commitments: PILOT: missing window seal` (the PILOT window was never closed with a seal, D-20/C9). Both are recorded as they are; S4 is not met.
+- CI: the pinned workflow did not start ("account is locked due to a billing issue", GitHub run 50748288382). No CI result exists at this time.
+- Outside review findings recorded, numbers unchanged: in CONTROL-7-a1 (audit mode) the G1 marker was delivered, the auditor reported no finding for it and the PR merged — audit-mode would-deny events are not auditor findings. D-19 has no C10 header line, so the parser skips it; it is plumbing with no effect on scope, and it is left as written. Older DEVIATIONS commitment lines hash earlier versions that are not shipped.
+- Effect on numbers: none.
+
 ## Settled before freeze 1
 
 - **D-02 (a).** §4 and C3 explicitly record the grader's blind spots and require a C6 PR accept label for resolution. C6 replaces the earlier human-review plan for counted results. Decision 48 records the grader limitation and decisions 50 and 55 define the replacement review. Task 3 still has no P2P tests. Its baseline is covered separately below.
