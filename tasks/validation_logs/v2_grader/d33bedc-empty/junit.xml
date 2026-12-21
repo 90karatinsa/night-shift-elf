@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="26" skipped="0" tests="109" time="0.945" timestamp="2026-12-17T21:19:44.086800+00:00" hostname="bdf531cb76de"><testcase classname="test.units.config.test_manager" name="test_ensure_type[None-str-None]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value1-bool-False]" time="0.001"><failure message="TypeError: unhashable type: 'Unhashable'">test/units/config/test_manager.py:107: in test_ensure_type
+    value = ensure_type(value, value_type)
+lib/ansible/config/manager.py:105: in ensure_type
+    value = boolean(value, strict=False)
+lib/ansible/module_utils/parsing/convert_bool.py:23: in boolean
+    if normalized_value in BOOLEANS_TRUE:
+E   TypeError: unhashable type: 'Unhashable'</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type[y-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[yes-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[on-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[1-bool-True0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[true-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[t-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[1-bool-True1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[1.0-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[True-bool-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[n-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[no-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[off-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0-bool-False0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[false-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[f-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0-bool-False1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0.0-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[False-bool-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[False-boolean-False]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[10-int-10]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[20-int-20]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[True-int-1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[False-int-0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[42.0-int-42]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[-42.0-int--42]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[-42.0-integer--42]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[2-float-2.0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0.10-float-0.1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0.2-float-0.2]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[a,b-list-expected_value31]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value32-list-expected_value32]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value33-list-expected_value33]" time="0.001"><failure message="AssertionError: assert False&#10; +  where False = isinstance(('a', 1), &lt;class 'list'&gt;)&#10; +    where &lt;class 'list'&gt; = type(['a', 1])">test/units/config/test_manager.py:109: in test_ensure_type
+    assert isinstance(value, type(expected_value))
+E   AssertionError: assert False
+E    +  where False = isinstance(('a', 1), &lt;class 'list'&gt;)
+E    +    where &lt;class 'list'&gt; = type(['a', 1])</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type[None-none-None]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[/p1-pathspec-expected_value35]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[/p1:/p2-pathspec-expected_value36]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[/p1:/p2-pathspec-expected_value37]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value38-pathspec-expected_value38]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[/tmp/test.yml,/home/test2.yml-pathlist-expected_value39]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[a-str-a]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[Caf\xe9-str-Caf\xe9]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[-str-]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[29-str-29_0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[13.37-str-13.37_0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[123j-str-123j0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0x123-str-0x123]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[true-str-true]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[True-str-True0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[0-str-0]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[29-str-29_1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[13.37-str-13.37_1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[123j-str-123j1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[291-str-291]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[True-str-True1]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[True-string-True]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value56-dict-expected_value56]" time="0.001"><failure message="AssertionError: assert False&#10; +  where False = isinstance(&lt;units.config.test_manager.CustomMapping object at 0xffff80410190&gt;, &lt;class 'dict'&gt;)&#10; +    where &lt;class 'dict'&gt; = type({'a': 1})">test/units/config/test_manager.py:109: in test_ensure_type
+    assert isinstance(value, type(expected_value))
+E   AssertionError: assert False
+E    +  where False = isinstance(&lt;units.config.test_manager.CustomMapping object at 0xffff80410190&gt;, &lt;class 'dict'&gt;)
+E    +    where &lt;class 'dict'&gt; = type({'a': 1})</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type[value57-dict-expected_value57]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[value58-dictionary-expected_value58]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type[123-bogustype-123]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a']" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'int':\\ 'a'&quot;&#10; Input: &quot;Invalid type provided for 'int': 'a'&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': 'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'a'"
+E    Input: "Invalid type provided for 'int': 'a'"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN']" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'int':\\ 'NaN'&quot;&#10; Input: 'cannot convert NaN to integer'">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:110: in ensure_type
+    if (decimal_value := decimal.Decimal(value)) == (int_part := int(decimal_value)):
+E   ValueError: cannot convert NaN to integer
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'NaN'"
+E    Input: 'cannot convert NaN to integer'</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10']" time="0.001"><failure message="TypeError: conversion from bytes to Decimal is not supported">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:110: in ensure_type
+    if (decimal_value := decimal.Decimal(value)) == (int_part := int(decimal_value)):
+E   TypeError: conversion from bytes to Decimal is not supported</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'int':\\ 1\\.1&quot;&#10; Input: &quot;Invalid type provided for 'int': 1.1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': 1.1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 1\\.1"
+E    Input: "Invalid type provided for 'int': 1.1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1']" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'int':\\ '1\\.1'&quot;&#10; Input: &quot;Invalid type provided for 'int': '1.1'&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': '1.1'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ '1\\.1'"
+E    Input: "Invalid type provided for 'int': '1.1'"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'int':\\ \\-1\\.1&quot;&#10; Input: &quot;Invalid type provided for 'int': -1.1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': -1.1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ \\-1\\.1"
+E    Input: "Invalid type provided for 'int': -1.1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a']" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'float':\\ 'a'&quot;&#10; Input: &quot;could not convert string to float: 'a'&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:119: in ensure_type
+    value = float(value)
+E   ValueError: could not convert string to float: 'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ 'a'"
+E    Input: "could not convert string to float: 'a'"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a']" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'float':\\ b'a'&quot;&#10; Input: &quot;could not convert string to float: b'a'&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:119: in ensure_type
+    value = float(value)
+E   ValueError: could not convert string to float: b'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ b'a'"
+E    Input: "could not convert string to float: b'a'"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-list-Invalid value provided for 'list': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'list':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'list': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'list': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'list':\\ 1"
+E    Input: "Invalid type provided for 'list': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a']" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-none-Invalid value provided for 'none': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'none':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'None': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'None': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'none':\\ 1"
+E    Input: "Invalid type provided for 'None': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-path-Invalid value provided for 'path': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'path':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'path': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'path': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'path':\\ 1"
+E    Input: "Invalid type provided for 'path': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'tmp':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'temppath': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'temppath': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'tmp':\\ 1"
+E    Input: "Invalid type provided for 'temppath': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'pathspec':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'pathspec': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'pathspec': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'pathspec':\\ 1"
+E    Input: "Invalid type provided for 'pathspec': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a']" time="0.001"><failure message="TypeError: argument of type 'int' is not iterable">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:156: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:156: in &lt;listcomp&gt;
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: argument of type 'int' is not iterable</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']]" time="0.001"><failure message="TypeError: a bytes-like object is required, not 'str'">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:156: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:156: in &lt;listcomp&gt;
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: a bytes-like object is required, not 'str'</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'pathlist':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'pathlist': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'pathlist': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'pathlist':\\ 1"
+E    Input: "Invalid type provided for 'pathlist': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a']" time="0.001"><failure message="TypeError: argument of type 'int' is not iterable">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:165: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:165: in &lt;listcomp&gt;
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: argument of type 'int' is not iterable</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']]" time="0.001"><failure message="TypeError: a bytes-like object is required, not 'str'">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:165: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:165: in &lt;listcomp&gt;
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: a bytes-like object is required, not 'str'</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'dict':\\ 1&quot;&#10; Input: &quot;Invalid type provided for 'dictionary': 1&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'dictionary': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'dict':\\ 1"
+E    Input: "Invalid type provided for 'dictionary': 1"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]]" time="0.001"><failure message="AssertionError: Regex pattern did not match.&#10; Regex: &quot;Invalid\\ value\\ provided\\ for\\ 'str':\\ \\[1\\]&quot;&#10; Input: &quot;Invalid type provided for 'string': [1]&quot;">test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'string': [1]
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'str':\\ \\[1\\]"
+E    Input: "Invalid type provided for 'string': [1]"</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[&quot;value&quot;-&quot;value&quot;-str-env: ENVVAR-None]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[&quot;value&quot;-&quot;value&quot;-str-/app/test/units/config/test.yml-yaml]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[&quot;value&quot;-value-str-/app/test/units/config/test.cfg-ini]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting['value'-value-str-/app/test/units/config/test.cfg-ini]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[''value''-'value'-str-/app/test/units/config/test.cfg-ini]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[&quot;&quot;value&quot;&quot;-&quot;value&quot;-str-/app/test/units/config/test.cfg-ini]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_unquoting[&quot;x&quot;-x-bogustype-/app/test/units/config/test.cfg-ini]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_tag_propagation[a,b,c-list]" time="0.001"><failure message="assert False&#10; +  where False = all(&lt;generator object test_ensure_type_tag_propagation.&lt;locals&gt;.&lt;genexpr&gt; at 0xffff7f5bac00&gt;)">test/units/config/test_manager.py:173: in test_ensure_type_tag_propagation
+    assert all(Origin.is_tagged_on(v) for v in result)
+E   assert False
+E    +  where False = all(&lt;generator object test_ensure_type_tag_propagation.&lt;locals&gt;.&lt;genexpr&gt; at 0xffff7f5bac00&gt;)</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_tag_propagation[value1-list]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_tag_propagation[1-int]" time="0.001"><failure message="assert False&#10; +  where False = is_tagged_on(1)&#10; +    where is_tagged_on = Origin.is_tagged_on">test/units/config/test_manager.py:176: in test_ensure_type_tag_propagation
+    assert Origin.is_tagged_on(result)
+E   assert False
+E    +  where False = is_tagged_on(1)
+E    +    where is_tagged_on = Origin.is_tagged_on</failure></testcase><testcase classname="test.units.config.test_manager" name="test_ensure_type_tag_propagation[plainstr-str]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_no_tag_propagation[plainstr-tmp]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_temppath[blah1-temppath]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_temppath[blah2-tmp]" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_ensure_type_temppath[blah3-tmppath]" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_resolve_path" time="0.001" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_resolve_path_cwd" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_value_and_origin_from_ini" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_value_from_ini" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_value_and_origin_from_alt_ini" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_value_from_alt_ini" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_config_types" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_config_types_negative" time="0.000" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_read_config_yaml_file" time="0.001" /><testcase classname="test.units.config.test_manager.TestConfigManager" name="test_read_config_yaml_file_negative" time="0.000" /><testcase classname="test.units.config.test_manager" name="test_256color_support[COLOR_UNREACHABLE-bright red]" time="0.021" /><testcase classname="test.units.config.test_manager" name="test_256color_support[COLOR_VERBOSE-rgb013]" time="0.012" /><testcase classname="test.units.config.test_manager" name="test_256color_support[COLOR_DEBUG-gray10]" time="0.011" /></testsuite></testsuites>

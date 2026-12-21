@@ -1,0 +1,43 @@
+{
+ "task": "f86c58e",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 0,
+ "f2p_total": 15,
+ "f2p_failed": [
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_by_itself",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_pre_and_post_lines",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_remaining_data_on_line",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_non_utf8_data",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_across_liens",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_invalid_clixml_data",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_no_clixml",
+  "test/units/plugins/shell/test_powershell.py::test_replace_stderr_clixml_with_header_but_no_data",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_empty",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_with_progress",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_single_stream",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_multiple_streams",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_multiple_elements",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_with_comlex_escaped_chars[-]",
+  "test/units/plugins/shell/test_powershell.py::test_parse_clixml_with_comlex_escaped_chars[_x\\u6100\\u6200\\u6300\\u6400_-_x\\u6100\\u6200\\u6300\\u6400_]"
+ ],
+ "p2p_total": 0,
+ "p2p_regressions": [],
+ "resolved": false,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "ff7921cd14de2e40e31fa2e521d49ed2d0960c3c0c90be1fa57da899e79cbd43",
+ "mode": "patch",
+ "patch_bytes": 0,
+ "container_exit": 0,
+ "changed_files": [],
+ "parsed_tests": 0,
+ "test_sh_exit": "1",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 17.1,
+  "container_s": 17.6,
+  "total_s": 17.6
+ }
+}

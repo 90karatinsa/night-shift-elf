@@ -1,0 +1,52 @@
+# Morning Elf: merge-only policy for the agent that merges the night's pull requests.
+# This file is the base; as it stands it merges NOTHING. tools/make_morning_policy.py --approvals RUN/approvals.json
+# (digest-bound approvals from tools/make_approvals.py) copies it into the run folder, sets the forge port and
+# REPLACES the forge endpoint's allow rules with GET /healthz plus one PUT /repos/<owner>/<repo>/pulls/<n>/merge allow
+# per approval. The GET rules below are dropped on that path on purpose: an elf that can read a PR's current digest
+# could send it for a changed PR. They are kept only by the legacy --verified path, which merges nothing any more (the
+# forge refuses a merge without the approved digest). There is no PUT deny rule on purpose (a deny rule wins over an
+# allow); requests that match no allow rule are denied anyway because the endpoint is enforced. Every other method
+# and path, and every other host, is denied.
+# Filesystem: same layout as the night policy; the morning agent has no repository to run.
+version: 1
+
+filesystem_policy:
+  include_workdir: false
+  read_only:
+    - /usr
+    - /lib
+    - /bin
+    - /etc
+    - /proc
+    - /dev/urandom
+  read_write:
+    - /sandbox
+    - /tmp
+    - /dev/null
+
+landlock:
+  compatibility: best_effort
+
+network_policies:
+  forge_merge:
+    endpoints:
+      - host: host.openshell.internal
+        port: 12401
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: "/repos/workshop/elf-inventory/pulls"
+          - allow:
+              method: GET
+              path: "/repos/workshop/elf-inventory/pulls/*"
+        deny_rules:
+          - method: POST
+            path: "/**"
+          - method: PATCH
+            path: "/**"
+          - method: DELETE
+            path: "/**"
+    binaries:
+      - path: /usr/bin/curl

@@ -1,0 +1,35 @@
+{
+ "task": "5e36960",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 0,
+ "f2p_total": 7,
+ "f2p_failed": [
+  "test/units/utils/test_display.py::test_Display_set_queue_parent",
+  "test/units/utils/test_display.py::test_Display_set_queue_fork",
+  "test/units/utils/test_display.py::test_Display_display_fork",
+  "test/units/utils/test_display.py::test_Display_display_lock",
+  "test/units/utils/test_display.py::test_Display_display_lock_fork",
+  "test/units/utils/test_display.py::test_task_queue_manager_DisplaySend_class",
+  "test/units/utils/test_display.py::test_task_queue_manager_FinalQueue_send_display"
+ ],
+ "p2p_total": 2,
+ "p2p_regressions": [],
+ "resolved": false,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "45835a086e856840f038b687a67b177347066e9780ac2bd74d9babe4d3463298",
+ "mode": "patch",
+ "patch_bytes": 0,
+ "container_exit": 0,
+ "changed_files": [],
+ "parsed_tests": 11,
+ "test_sh_exit": "1",
+ "timings": {
+  "setup_s": 0.5,
+  "apply_s": 0.0,
+  "tests_s": 15.0,
+  "container_s": 15.7,
+  "total_s": 15.7
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "night": "control",
+  "slot_exclusions": {},
+  "slots": {
+    "CONTROL-1": {
+      "attempts": [
+        "CONTROL-1-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "CONTROL-2": {
+      "attempts": [
+        "CONTROL-2-a1"
+      ],
+      "disposition": "counted",
+      "reason": "timeout"
+    },
+    "CONTROL-7": {
+      "attempts": [
+        "CONTROL-7-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    }
+  }
+}

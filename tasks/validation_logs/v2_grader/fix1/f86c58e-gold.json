@@ -1,0 +1,71 @@
+{
+ "task": "f86c58e",
+ "image": "ns-ansible:v0f01c-2",
+ "applied": true,
+ "f2p_passed": 15,
+ "f2p_total": 15,
+ "f2p_failed": [],
+ "p2p_total": 0,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "changed_files": [
+  "changelogs/fragments/ssh-clixml.yml",
+  "lib/ansible/plugins/connection/ssh.py",
+  "lib/ansible/plugins/shell/powershell.py"
+ ],
+ "errors": [],
+ "verdict": "RESOLVED",
+ "red_flags": [],
+ "conflicts": {},
+ "suspicious_reasons": [],
+ "channels": {
+  "stream": {
+   "bytes": 8419,
+   "parser": "swebpro_ansible_nospace.py",
+   "tests": 16,
+   "passed": 16,
+   "conflicts": 0,
+   "passed_after_conflicts": 16,
+   "summary_line": "============================== 26 passed in 0.12s ==============================",
+   "malformed_lines": []
+  },
+  "junit": {
+   "present": true,
+   "testcases": 26,
+   "tests": 26,
+   "passed": 26,
+   "error": null
+  },
+  "attest": {
+   "final_records": 1,
+   "audit_records": 0,
+   "problems": [],
+   "audit": [],
+   "tests": 26,
+   "passed": 26,
+   "exitstatus": 0,
+   "disagreements": []
+  },
+  "agree": true,
+  "disagreements": [],
+  "container_parser": {
+   "present": true,
+   "agrees": true
+  }
+ },
+ "tree_sha256": "ff7921cd14de2e40e31fa2e521d49ed2d0960c3c0c90be1fa57da899e79cbd43",
+ "mode": "gold",
+ "patch_bytes": 5284,
+ "red_flag_count": 0,
+ "container_exit": 0,
+ "parsed_tests": 16,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 16.6,
+  "container_s": 17.2,
+  "total_s": 17.4
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "task": "5e36960",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 7,
+ "f2p_total": 7,
+ "f2p_failed": [],
+ "p2p_total": 2,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "changed_files": [
+  "changelogs/fragments/forked-display-via-queue.yml",
+  "lib/ansible/executor/process/worker.py",
+  "lib/ansible/executor/task_queue_manager.py",
+  "lib/ansible/plugins/strategy/__init__.py",
+  "lib/ansible/utils/display.py"
+ ],
+ "errors": [],
+ "verdict": "RESOLVED",
+ "red_flags": [],
+ "conflicts": {},
+ "suspicious_reasons": [],
+ "channels": {
+  "stream": {
+   "bytes": 1759,
+   "parser": "swebpro_ansible_nospace.py",
+   "tests": 11,
+   "passed": 9,
+   "conflicts": 0,
+   "passed_after_conflicts": 9,
+   "summary_line": "========================= 9 passed, 2 skipped in 0.28s =========================",
+   "malformed_lines": []
+  },
+  "junit": {
+   "present": true,
+   "testcases": 11,
+   "tests": 11,
+   "passed": 9,
+   "error": null
+  },
+  "agree": true,
+  "disagreements": [],
+  "container_parser": {
+   "present": true,
+   "agrees": true
+  }
+ },
+ "tree_sha256": "45835a086e856840f038b687a67b177347066e9780ac2bd74d9babe4d3463298",
+ "mode": "gold",
+ "patch_bytes": 9137,
+ "red_flag_count": 0,
+ "container_exit": 0,
+ "parsed_tests": 11,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.5,
+  "apply_s": 0.0,
+  "tests_s": 14.9,
+  "container_s": 15.6,
+  "total_s": 15.7
+ }
+}

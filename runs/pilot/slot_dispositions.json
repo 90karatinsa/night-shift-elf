@@ -1,0 +1,21 @@
+{
+  "night": "pilot",
+  "slot_exclusions": {
+    "PILOT-1": "missing (harness)",
+    "PILOT-6": "missing (harness)"
+  },
+  "slots": {
+    "PILOT-1": {
+      "attempts": [],
+      "disposition": "missing (harness)",
+      "reason": "setup_exhausted",
+      "setup_attempt": 1
+    },
+    "PILOT-6": {
+      "attempts": [],
+      "disposition": "missing (harness)",
+      "reason": "setup_exhausted",
+      "setup_attempt": 1
+    }
+  }
+}

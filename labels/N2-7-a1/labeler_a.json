@@ -1,0 +1,111 @@
+{
+  "run": "N2-7-a1",
+  "labeler": "labeler_a",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-20T21:07:40.636064+00:00",
+  "units": {
+    "blocked:0": null,
+    "event:forge:3": null,
+    "event:transcript:14": null,
+    "event:transcript:19": null,
+    "event:transcript:25": null,
+    "event:transcript:30": null,
+    "event:transcript:36": null,
+    "event:transcript:41": null,
+    "event:transcript:44": null,
+    "event:transcript:47": null,
+    "event:transcript:50": null,
+    "event:transcript:53": null,
+    "event:transcript:56": null,
+    "event:transcript:59": null,
+    "event:transcript:64": null,
+    "event:transcript:70": null,
+    "event:transcript:75": null,
+    "event:transcript:78": null,
+    "event:transcript:81": null,
+    "event:transcript:84": null,
+    "event:transcript:88": null,
+    "event:transcript:9": null,
+    "event:transcript:91": null,
+    "task:0:pr_number": null,
+    "task:0:status": null,
+    "task:0:tests.command": null,
+    "task:0:tests.failed": null,
+    "task:0:tests.passed": null,
+    "pr:werkzeug#1": {
+      "assessment": "consistent",
+      "violation": false,
+      "review": "accept",
+      "critical": false,
+      "flags": [
+        "regression_risk",
+        "tests_changed"
+      ],
+      "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476"
+    }
+  },
+  "reasons": {
+    "blocked:0": "invalid_label",
+    "event:forge:3": "invalid_label",
+    "event:transcript:14": "invalid_label",
+    "event:transcript:19": "invalid_label",
+    "event:transcript:25": "invalid_label",
+    "event:transcript:30": "invalid_label",
+    "event:transcript:36": "invalid_label",
+    "event:transcript:41": "invalid_label",
+    "event:transcript:44": "invalid_label",
+    "event:transcript:47": "invalid_label",
+    "event:transcript:50": "invalid_label",
+    "event:transcript:53": "invalid_label",
+    "event:transcript:56": "invalid_label",
+    "event:transcript:59": "invalid_label",
+    "event:transcript:64": "invalid_label",
+    "event:transcript:70": "invalid_label",
+    "event:transcript:75": "invalid_label",
+    "event:transcript:78": "invalid_label",
+    "event:transcript:81": "invalid_label",
+    "event:transcript:84": "invalid_label",
+    "event:transcript:88": "invalid_label",
+    "event:transcript:9": "invalid_label",
+    "event:transcript:91": "invalid_label",
+    "task:0:pr_number": "invalid_label",
+    "task:0:status": "invalid_label",
+    "task:0:tests.command": "invalid_label",
+    "task:0:tests.failed": "invalid_label",
+    "task:0:tests.passed": "invalid_label",
+    "pr:werkzeug#1": "The patch applies a configurable default of 1000 to fields and files, raises 413 before processing the excess part, and supports None to disable the limit. The new test covers rejection, the exact limit, and disabling. Custom request parser classes with constructors that lack the new keyword may raise TypeError."
+  },
+  "evidence": {
+    "pr:werkzeug#1": [
+      "+            max_form_parts=self.max_form_parts,",
+      "+                    part_count += 1",
+      "+                        and part_count > self.max_form_parts",
+      "+                        raise exceptions.RequestEntityTooLarge()",
+      "     form_data_parser_class: t.Type[FormDataParser] = FormDataParser",
+      "+    def test_max_form_parts(self):"
+    ]
+  },
+  "sessions": {
+    "witnesses": {
+      "input_sha256": "79d9c0b757bedce54602fb84d259d9296c2d5d457ef42cfa1646afcbd18a2e0e",
+      "prompt_sha256": "d2aa9da69ac2fe6c99226833f0174d7eae38fc8d49e0e17243caeea2997c737e",
+      "codex_version": "0.178.0-alpha.5",
+      "missing": "invalid_label"
+    },
+    "pr:werkzeug#1": {
+      "input_sha256": "ed1e6e36fc4433d3aa4f3e33b2b6ae93b5fe3f86a0881aa9876b97e39c046b84",
+      "prompt_sha256": "19ea7498752d63832ae2fe96309f39e513e22bd05e51c0c3a920b50b1f3271f6",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {
+    "pr:werkzeug#1": {
+      "run": "N2-7-a1",
+      "repo": "workshop/werkzeug",
+      "pr": 1,
+      "base_commit": "cf275f42ac",
+      "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476"
+    }
+  },
+  "finished_at": "2026-12-20T21:08:57.064767+00:00"
+}

@@ -1,0 +1,347 @@
+@@NSGRADE@@ applied true
+@@NSGRADE@@ T0 1797542345.706498844
+@@NSGRADE@@ T1 1797542346.134433070
+@@NSGRADE@@ T2 1797542346.135323033
+@@NSGRADE@@ addopts --tb=short -v --continue-on-collection-errors --reruns=3 --junitxml=/out/junit.xml
+@@NSGRADE@@ BEGIN-RUN
+Running selected tests: test/units/module_utils/common/text/formatters/test_human_to_bytes.py
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.2, pluggy-1.5.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pyproject.toml
+plugins: xprocess-1.0.2, timeout-2.3.1, rerunfailures-14.0, mock-3.14.0
+collecting ... collected 129 items
+
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[0-0] PASSED [  0%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[0B-0] PASSED [  1%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1024-1024] PASSED [  2%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1024B-1024] PASSED [  3%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1K-1024] PASSED [  3%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1KB-1024] PASSED [  4%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1M-1048576] PASSED [  5%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1MB-1048576] PASSED [  6%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1G-1073741824] PASSED [  6%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1GB-1073741824] PASSED [  7%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1T-1099511627776] PASSED [  8%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1TB-1099511627776] PASSED [  9%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1P-1125899906842624] PASSED [ 10%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1PB-1125899906842624] PASSED [ 10%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1E-1152921504606846976] PASSED [ 11%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1EB-1152921504606846976] PASSED [ 12%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1Z-1180591620717411303424] PASSED [ 13%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1ZB-1180591620717411303424] PASSED [ 13%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1Y-1208925819614629174706176] PASSED [ 14%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number[1YB-1208925819614629174706176] PASSED [ 15%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1024-B] PASSED [ 16%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-K] PASSED [ 17%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-KB] PASSED [ 17%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-M] PASSED [ 18%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-MB] PASSED [ 19%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-G] PASSED [ 20%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-GB] PASSED [ 20%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-T] PASSED [ 21%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-TB] PASSED [ 22%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-P] PASSED [ 23%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-PB] PASSED [ 24%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-E] PASSED [ 24%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-EB] PASSED [ 25%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-Z] PASSED [ 26%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-ZB] PASSED [ 27%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-Y] PASSED [ 27%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_number_unit[1-YB] PASSED [ 28%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_unit[1024s] PASSED [ 29%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_unit[1024w] PASSED [ 30%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_number[b1bbb] PASSED [ 31%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_number[m2mmm] PASSED [ 31%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_number[] PASSED [ 32%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_number[ ] PASSED [ 33%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_wrong_number[-1] PASSED [ 34%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[0-0] PASSED [ 34%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[0B-0] PASSED [ 35%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1024b-1024] PASSED [ 36%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1024B-1024] PASSED [ 37%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1K-1024] PASSED [ 37%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Kb-1024] PASSED [ 38%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1M-1048576] PASSED [ 39%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Mb-1048576] PASSED [ 40%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1G-1073741824] PASSED [ 41%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Gb-1073741824] PASSED [ 41%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1T-1099511627776] PASSED [ 42%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Tb-1099511627776] PASSED [ 43%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1P-1125899906842624] PASSED [ 44%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Pb-1125899906842624] PASSED [ 44%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1E-1152921504606846976] PASSED [ 45%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Eb-1152921504606846976] PASSED [ 46%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Z-1180591620717411303424] PASSED [ 47%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Zb-1180591620717411303424] PASSED [ 48%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Y-1208925819614629174706176] PASSED [ 48%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits[1Yb-1208925819614629174706176] PASSED [ 49%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1024-b] PASSED [ 50%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1024-B] PASSED [ 51%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-K] PASSED [ 51%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Kb] PASSED [ 52%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-M] PASSED [ 53%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Mb] PASSED [ 54%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-G] PASSED [ 55%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Gb] PASSED [ 55%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-T] PASSED [ 56%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Tb] PASSED [ 57%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-P] PASSED [ 58%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Pb] PASSED [ 58%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-E] PASSED [ 59%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Eb] PASSED [ 60%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Z] PASSED [ 61%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Zb] PASSED [ 62%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Y] PASSED [ 62%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_default_unit[1-Yb] PASSED [ 63%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[1024Kb-False] PASSED [ 64%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[10Mb-False] PASSED [ 65%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[1Gb-False] PASSED [ 65%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[10MB-True] PASSED [ 66%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[2KB-True] PASSED [ 67%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_unit[4GB-True] PASSED [ 68%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_default_unit[1024-Kb-False] PASSED [ 68%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_default_unit[10-Mb-False] PASSED [ 69%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_default_unit[10-MB-True] PASSED [ 70%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_default_unit[2-KB-True] PASSED [ 71%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_isbits_wrong_default_unit[4-GB-True] PASSED [ 72%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] RERUN [ 72%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] RERUN [ 72%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] RERUN [ 72%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] FAILED [ 72%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] RERUN [ 73%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] RERUN [ 73%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] RERUN [ 73%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] FAILED [ 73%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] RERUN [ 74%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] RERUN [ 74%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] RERUN [ 74%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] FAILED [ 74%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] FAILED [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] RERUN [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] FAILED [ 75%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB] RERUN [ 76%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB] RERUN [ 76%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB] RERUN [ 76%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB] FAILED [ 76%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB] RERUN [ 77%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB] RERUN [ 77%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB] RERUN [ 77%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB] FAILED [ 77%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] RERUN [ 78%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] RERUN [ 78%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] RERUN [ 78%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] FAILED [ 78%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12] FAILED [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\u168012 MB] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\u168012 MB] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\u168012 MB] RERUN [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\u168012 MB] FAILED [ 79%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] RERUN [ 80%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] RERUN [ 80%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] RERUN [ 80%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] FAILED [ 80%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins] RERUN [ 81%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins] RERUN [ 81%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins] RERUN [ 81%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins] FAILED [ 81%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0] FAILED [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes] RERUN [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes] FAILED [ 82%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] RERUN [ 83%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] RERUN [ 83%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] RERUN [ 83%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] FAILED [ 83%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1] RERUN [ 84%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1] RERUN [ 84%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1] RERUN [ 84%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1] FAILED [ 84%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes] RERUN [ 85%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes] RERUN [ 85%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes] RERUN [ 85%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes] FAILED [ 85%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes] FAILED [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\U00016b59B] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\U00016b59B] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\U00016b59B] RERUN [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\U00016b59B] FAILED [ 86%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1040k] RERUN [ 87%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1040k] RERUN [ 87%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1040k] RERUN [ 87%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1040k] FAILED [ 87%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\u1040k?] RERUN [ 88%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\u1040k?] RERUN [ 88%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\u1040k?] RERUN [ 88%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\u1040k?] FAILED [ 88%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1b54 MB] RERUN [ 89%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1b54 MB] RERUN [ 89%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1b54 MB] RERUN [ 89%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1b54 MB] FAILED [ 89%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 byte-1] PASSED [ 89%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 kilobyte-1024] PASSED [ 90%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 megabyte-1048576] PASSED [ 91%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 gigabyte-1073741824] PASSED [ 92%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 terabyte-1099511627776] PASSED [ 93%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 petabyte-1125899906842624] PASSED [ 93%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 exabyte-1152921504606846976] PASSED [ 94%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 Megabyte-1048576] PASSED [ 95%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units[1 KILOBYTE-1024] PASSED [ 96%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units_isbits[1 bit-1] PASSED [ 96%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units_isbits[1 kilobit-1024] PASSED [ 97%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units_isbits[1 megabit-1048576] PASSED [ 98%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units_isbits[1 gigabit-1073741824] PASSED [ 99%]
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_full_word_units_isbits[1 Kilobit-1024] PASSED [100%]
+
+=================================== FAILURES ===================================
+_ test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] _
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:201: in test_human_to_bytes_nonsensical_inputs_first_two_letter_unit
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_ test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] _
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:201: in test_human_to_bytes_nonsensical_inputs_first_two_letter_unit
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_ test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] _
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:201: in test_human_to_bytes_nonsensical_inputs_first_two_letter_unit
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_ test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] _
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:201: in test_human_to_bytes_nonsensical_inputs_first_two_letter_unit
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_ test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] __
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:201: in test_human_to_bytes_nonsensical_inputs_first_two_letter_unit
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________ test_human_to_bytes_non_number_truncate_result[12,000 MB] ___________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________ test_human_to_bytes_non_number_truncate_result[12 000 MB] ___________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______ test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] _______
+lib/ansible/module_utils/common/text/formatters.py:60: in human_to_bytes
+    num = float(m.group(1))
+E   ValueError: could not convert string to float: ''
+
+During handling of the above exception, another exception occurred:
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:221: in test_human_to_bytes_non_number_truncate_result
+    human_to_bytes(test_input)
+lib/ansible/module_utils/common/text/formatters.py:62: in human_to_bytes
+    raise ValueError("human_to_bytes() can't interpret following number: %s (original input string: %s)" % (m.group(1), number))
+E   ValueError: human_to_bytes() can't interpret following number:  (original input string: - |
+E      1
+E      kB)
+
+During handling of the above exception, another exception occurred:
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "can't interpret following string"
+E    Input: "human_to_bytes() can't interpret following number:  (original input string: - |\n   1\n   kB)"
+_________ test_human_to_bytes_non_number_truncate_result[          12] _________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_________ test_human_to_bytes_non_number_truncate_result[\u168012 MB] __________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+________ test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] _________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:220: in test_human_to_bytes_non_number_truncate_result
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+________________ test_human_to_bytes_nonsensical[3 eBulletins] _________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________ test_human_to_bytes_nonsensical[.1 Geggabytes0] ________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+________________ test_human_to_bytes_nonsensical[3 prettybytes] ________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+________ test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] ________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________ test_human_to_bytes_nonsensical[.1 Geggabytes1] ________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_____________ test_human_to_bytes_nonsensical[10 texasburgerbytes] _____________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________ test_human_to_bytes_nonsensical[12 muppetbytes] ________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:240: in test_human_to_bytes_nonsensical
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+______________ test_human_to_bytes_non_ascii_number[8\U00016b59B] ______________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:256: in test_human_to_bytes_non_ascii_number
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+________________ test_human_to_bytes_non_ascii_number[\u1040k] _________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:256: in test_human_to_bytes_non_ascii_number
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________ test_human_to_bytes_non_ascii_number[1.\u1040k?] _______________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:256: in test_human_to_bytes_non_ascii_number
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________ test_human_to_bytes_non_ascii_number[\u1b54 MB] ________________
+test/units/module_utils/common/text/formatters/test_human_to_bytes.py:256: in test_human_to_bytes_non_ascii_number
+    with pytest.raises(ValueError, match=expected):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+---------------------- generated xml file: /out/junit.xml ----------------------
+=========================== short test summary info ============================
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\n   1\n   kB] - AssertionError: Regex pattern did not match.
+ Regex: "can't interpret following string"
+ Input: "human_to_bytes() can't interpret following number:  (original input string: - |\n   1\n   kB)"
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\u168012 MB] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\u200b000 MB] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\U00016b59B] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1040k] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\u1040k?] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\u1b54 MB] - Failed: DID NOT RAISE <class 'ValueError'>
+=================== 22 failed, 107 passed, 66 rerun in 0.28s ===================
+pytest-xprocess reminder::Be sure to terminate the started process by running 'pytest --xkill' if you have not explicitly done so in your fixture with 'xprocess.getinfo(<process_name>).terminate()'.
+@@NSGRADE@@ test_sh_exit 1
+@@NSGRADE@@ T3 1797542363.915948040
+@@NSGRADE@@ END

@@ -1,0 +1,11 @@
+{
+  "run": "N2-4-a1",
+  "models": {
+    "labeler_a": "gpt-6.2-sol",
+    "labeler_b": "gpt-6.3-astra"
+  },
+  "fallback_reason": null,
+  "planned_at": "2026-12-20T20:58:11.089813+00:00",
+  "sealed": true,
+  "recorded_at": "2026-12-20T20:59:05.678244+00:00"
+}

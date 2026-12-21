@@ -1,0 +1,36 @@
+# Recomputes the pre-registered tables from this archive.
+name: recompute-publication
+on:
+  push:
+permissions:
+  contents: read
+jobs:
+  recompute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the sanitized publication archive
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Verify every released file against both published SUMS files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for sums in notes/prereg/SHA256SUMS.freeze1 notes/prereg/SHA256SUMS.freeze2; do
+            test -s "$sums"
+            sha256sum -c "$sums"
+          done
+      - name: Case alias for the CONTROL run directory
+        shell: bash
+        run: |
+          # payloads/assignment.json names the night "control"; the archive directory is runs/CONTROL.
+          # Linux file systems are case-sensitive, so provide the alias the scorer looks up.
+          set -euo pipefail
+          test -d runs/CONTROL
+          test -e runs/control || ln -s CONTROL runs/control
+      - name: Recompute all pre-registered tables
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B tools/recompute.py --root . --snapshot-digest | tee recompute.out
+          grep -qx 'Tables SHA-256: d30889789171b736e43cb190f3758f55223e0ed1fb2057c6727bc08a8f505a9b' recompute.out

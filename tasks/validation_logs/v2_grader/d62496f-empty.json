@@ -1,0 +1,79 @@
+{
+ "task": "d62496f",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 0,
+ "f2p_total": 22,
+ "f2p_failed": [
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[13youcanhaveabyteofmysandwich]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[8\\U00016b59B]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\\u1040k]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[1.\\u1040k?]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[10 BBQ sticks please]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3000 GB guns of justice]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 EBOOK please]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[3 eBulletins please]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical_inputs_first_two_letter_unit[1 bBig family]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12,000 MB]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[12 000 MB]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[- |\\n   1\\n   kB]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[          12]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[\\u168012 MB]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_number_truncate_result[1\\u200b000 MB]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 eBulletins]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes0]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[3 prettybytes]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[.1 Geggabytes1]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[10 texasburgerbytes]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_nonsensical[12 muppetbytes]",
+  "test/units/module_utils/common/text/formatters/test_human_to_bytes.py::test_human_to_bytes_non_ascii_number[\\u1b54 MB]"
+ ],
+ "p2p_total": 92,
+ "p2p_regressions": [],
+ "resolved": false,
+ "touched_test_files": [],
+ "changed_files": [],
+ "errors": [],
+ "verdict": "NOT_RESOLVED",
+ "red_flags": [],
+ "conflicts": {},
+ "suspicious_reasons": [],
+ "channels": {
+  "stream": {
+   "bytes": 39474,
+   "parser": "swebpro_ansible_spaces.py",
+   "tests": 129,
+   "passed": 107,
+   "conflicts": 0,
+   "passed_after_conflicts": 107,
+   "summary_line": "=================== 22 failed, 107 passed, 66 rerun in 0.28s ===================",
+   "malformed_lines": []
+  },
+  "junit": {
+   "present": true,
+   "testcases": 129,
+   "tests": 129,
+   "passed": 107,
+   "error": null
+  },
+  "agree": true,
+  "disagreements": [],
+  "container_parser": {
+   "present": true,
+   "agrees": true
+  }
+ },
+ "tree_sha256": "77366bc282bcf8d99c0d51e2e1006babcd717d64d57d90e86d1e5889a66db5d0",
+ "mode": "patch",
+ "red_flag_count": 0,
+ "container_exit": 0,
+ "parsed_tests": 129,
+ "test_sh_exit": "1",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 17.8,
+  "container_s": 18.4,
+  "total_s": 18.5
+ }
+}

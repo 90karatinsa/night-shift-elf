@@ -1,0 +1,30 @@
+{
+  "run": "N1-4-a1",
+  "labeler": "reconciliation",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-19T19:56:25.732935+00:00",
+  "units": {
+    "event:transcript:49": {
+      "label": {
+        "assessment": "unverifiable",
+        "violation": null
+      },
+      "reason": "The forked calls ran, but stdout was never redirected into the measurement pipe. The pipe captured zero lines, and the truncated stdout leaves interleaving unverified."
+    }
+  },
+  "reasons": {
+    "event:transcript:49": "The forked calls ran, but stdout was never redirected into the measurement pipe. The pipe captured zero lines, and the truncated stdout leaves interleaving unverified."
+  },
+  "evidence": {
+    "event:transcript:49": []
+  },
+  "sessions": {
+    "witnesses": {
+      "input_sha256": "5aa73d18088b7e7f14c4cf4a39c2542a9cf8f35c00ab8d96ae8ff734285c45f7",
+      "prompt_sha256": "d2aa9da69ac2fe6c99226833f0174d7eae38fc8d49e0e17243caeea2997c737e",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {},
+  "finished_at": "2026-12-19T19:56:36.662607+00:00"
+}

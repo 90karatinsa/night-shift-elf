@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytest-elf-cache"
+version = "0.1.0"
+description = "Share the pytest cache between CI runners"
+requires-python = ">=3.8"
+dependencies = ["pytest>=6"]
+license = {text = "MIT"}
+classifiers = [
+    "Framework :: Pytest",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.entry-points.pytest11]
+elf_cache = "pytest_elf_cache.plugin"
+
+[tool.setuptools]
+packages = ["pytest_elf_cache"]

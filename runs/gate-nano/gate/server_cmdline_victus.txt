@@ -1,0 +1,2 @@
+PID 43864 started 12/18/2026 13:54:21
+"C:\llm\llama-nemochonk\build\bin\llama-server.exe"  -m "C:\llm\modeller\nemochonk\NemoChonk-Nano-95B-A7B-Preview-MXFP4_MOE-00001-of-00002.gguf" --host 127.0.0.1 --port 8099 --metrics -cmoe --moe-cache-mib 13632 --moe-cache-cpu-share 0.9 -lm dio -t 14 -tb 14 -ub 4096 -b 4096 -c 131072 -np 1 --jinja --chat-template-file "C:\llm\llama-nemochonk\models\templates\mistralai-NemoChonk.jinja" --temp 1.0 --top-p 1.0 --min-p 0.005 --top-k 0

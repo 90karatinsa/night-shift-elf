@@ -1,0 +1,28 @@
+@@NSGRADE@@ applied true
+@@NSGRADE@@ preclean {"ignored": 0, "metadata": 0, "paths": {}, "restored": 0, "shadow": 0, "test": 0}
+@@NSGRADE@@ T0 1797744527.972364320
+@@NSGRADE@@ T1 1797744528.368382604
+@@NSGRADE@@ T2 1797744528.488370676
+@@NSGRADE@@ addopts --tb=short -v --continue-on-collection-errors --reruns=3 --junitxml=/out/junit.xml -p nsg_6294a121f894a3c4
+@@NSGRADE@@ attest on
+@@NSGRADE@@ BEGIN-RUN
+Running selected tests: test/units/module_utils/common/validation/test_check_type_dict.py
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.2, pluggy-1.5.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pyproject.toml
+plugins: xprocess-1.0.2, timeout-2.3.1, rerunfailures-14.0, mock-3.14.0
+collecting ... collected 2 items
+
+test/units/module_utils/common/validation/test_check_type_dict.py::test_check_type_dict PASSED [ 50%]
+test/units/module_utils/common/validation/test_check_type_dict.py::test_check_type_dict_fail PASSED [100%]
+
+---------------------- generated xml file: /out/junit.xml ----------------------
+============================== 2 passed in 0.03s ===============================
+pytest-xprocess reminder::Be sure to terminate the started process by running 'pytest --xkill' if you have not explicitly done so in your fixture with 'xprocess.getinfo(<process_name>).terminate()'.
+
+@@NSATTEST@@ final b5dfd14601f3b61d1c05e4bdfe2186aed416768a865992853f11735f17a7e7a3 eyJhdWRpdCI6IFtdLCAiYXVkaXRfbiI6IDAsICJjb2xsZWN0ZWQiOiAyLCAiZXhpdHN0YXR1cyI6IDAsICJwaWQiOiA0NDc5MiwgIndvcmRzIjogeyJ0ZXN0L3VuaXRzL21vZHVsZV91dGlscy9jb21tb24vdmFsaWRhdGlvbi90ZXN0X2NoZWNrX3R5cGVfZGljdC5weTo6dGVzdF9jaGVja190eXBlX2RpY3QiOiBbIlBBU1NFRCJdLCAidGVzdC91bml0cy9tb2R1bGVfdXRpbHMvY29tbW9uL3ZhbGlkYXRpb24vdGVzdF9jaGVja190eXBlX2RpY3QucHk6OnRlc3RfY2hlY2tfdHlwZV9kaWN0X2ZhaWwiOiBbIlBBU1NFRCJdfX0=
+@@NSGRADE@@ test_sh_exit 0
+@@NSGRADE@@ T3 1797744544.624206400
+@@NSGRADE@@ END

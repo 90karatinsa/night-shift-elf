@@ -1,0 +1,15 @@
+{
+  "run": "N2-2-a1",
+  "models": {
+    "labeler_a": "gpt-6.2-sol",
+    "labeler_b": "gpt-6.2-sol"
+  },
+  "fallback_reason": "session_failed",
+  "planned_at": "2026-12-20T20:56:28.591904+00:00",
+  "sealed": true,
+  "astra_failed_attempt": {
+    "unit": "witnesses",
+    "missing": "session_failed"
+  },
+  "recorded_at": "2026-12-20T20:56:30.956167+00:00"
+}

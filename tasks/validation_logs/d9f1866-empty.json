@@ -1,0 +1,29 @@
+{
+ "task": "d9f1866",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 0,
+ "f2p_total": 1,
+ "f2p_failed": [
+  "test/units/module_utils/common/validation/test_check_type_dict.py::test_check_type_dict_fail"
+ ],
+ "p2p_total": 1,
+ "p2p_regressions": [],
+ "resolved": false,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "7bb9a5157cd5b3abcd76b826cd9d1a2e15a9bd0acdf1f533cc30ec2ec4c5c25f",
+ "mode": "patch",
+ "patch_bytes": 0,
+ "container_exit": 0,
+ "changed_files": [],
+ "parsed_tests": 2,
+ "test_sh_exit": "1",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 16.8,
+  "container_s": 17.4,
+  "total_s": 17.4
+ }
+}

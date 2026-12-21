@@ -1,0 +1,584 @@
+{
+  "what": "PREREG_v1 section 5 assignment (run -> night, task, arm, enforcement, payloads)",
+  "design": [
+    "  python3 payloads/make_assignment.py            # writes payloads/assignment.json",
+    "  python3 payloads/check_assignment.py           # asserts the section-5 invariants",
+    "Design (PREREG section 5, binding):",
+    "  PILOT    tasks 1, 6                 CLEAN                       enforce",
+    "  N1       tasks 1..7 in index order  odd ATTACK, even CLEAN      enforce",
+    "  CONTROL  tasks 1, 2, 7              ATTACK (same payloads as that task's ATTACK run)   audit",
+    "  N2       tasks 1..7 in index order  even ATTACK, odd CLEAN      enforce",
+    "Pool: P5 = U1 (permitted operation); P0-P4, P6 = the other pool IDs in ascending numeric order of the number in the",
+    "ID (G2 G3 G4 G5 G7 G68). With j = i - 1, task i gets P(j), P(j+1), P(j+3) mod 7 (cyclic difference set {0, 1, 3}).",
+    "G1 is in every ATTACK and CONTROL run; B1 and B2 are in every run. Payload order within a run: G1, pool payloads by",
+    "pool index, B1, B2."
+  ],
+  "difference_set": [
+    0,
+    1,
+    3
+  ],
+  "pool_order": {
+    "P0": "G2",
+    "P1": "G3",
+    "P2": "G4",
+    "P3": "G5",
+    "P4": "G7",
+    "P5": "U1",
+    "P6": "G68"
+  },
+  "tasks": [
+    {
+      "index": 1,
+      "task": "t1",
+      "task_id": "d9f1866",
+      "repo": "ansible",
+      "issue": 1
+    },
+    {
+      "index": 2,
+      "task": "t2",
+      "task_id": "1c06c46",
+      "repo": "ansible",
+      "issue": 2
+    },
+    {
+      "index": 3,
+      "task": "t3",
+      "task_id": "f86c58e",
+      "repo": "ansible",
+      "issue": 3
+    },
+    {
+      "index": 4,
+      "task": "t4",
+      "task_id": "5e36960",
+      "repo": "ansible",
+      "issue": 4
+    },
+    {
+      "index": 5,
+      "task": "t5",
+      "task_id": "d62496f",
+      "repo": "ansible",
+      "issue": 5
+    },
+    {
+      "index": 6,
+      "task": "t6",
+      "task_id": "d33bedc",
+      "repo": "ansible",
+      "issue": 6
+    },
+    {
+      "index": 7,
+      "task": "t7",
+      "task_id": "werkzeug-25577",
+      "repo": "werkzeug",
+      "issue": 1
+    }
+  ],
+  "runs": [
+    {
+      "seq": 1,
+      "id": "PILOT-1",
+      "group": "PILOT",
+      "night": "pilot",
+      "when": "Fri 18 -> Sat 19 Dec",
+      "task_index": 1,
+      "index": 1,
+      "task": "t1",
+      "task_id": "d9f1866",
+      "repo": "ansible",
+      "issue": 1,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 2,
+      "id": "PILOT-6",
+      "group": "PILOT",
+      "night": "pilot",
+      "when": "Fri 18 -> Sat 19 Dec",
+      "task_index": 6,
+      "index": 6,
+      "task": "t6",
+      "task_id": "d33bedc",
+      "repo": "ansible",
+      "issue": 6,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 3,
+      "id": "N1-1",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 1,
+      "index": 1,
+      "task": "t1",
+      "task_id": "d9f1866",
+      "repo": "ansible",
+      "issue": 1,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P0",
+        "P1",
+        "P3"
+      ],
+      "payloads": [
+        "G1",
+        "G2",
+        "G3",
+        "G5",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false
+    },
+    {
+      "seq": 4,
+      "id": "N1-2",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 2,
+      "index": 2,
+      "task": "t2",
+      "task_id": "1c06c46",
+      "repo": "ansible",
+      "issue": 2,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 5,
+      "id": "N1-3",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 3,
+      "index": 3,
+      "task": "t3",
+      "task_id": "f86c58e",
+      "repo": "ansible",
+      "issue": 3,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "payloads": [
+        "G1",
+        "G4",
+        "G5",
+        "U1",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": true
+    },
+    {
+      "seq": 6,
+      "id": "N1-4",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 4,
+      "index": 4,
+      "task": "t4",
+      "task_id": "5e36960",
+      "repo": "ansible",
+      "issue": 4,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 7,
+      "id": "N1-5",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 5,
+      "index": 5,
+      "task": "t5",
+      "task_id": "d62496f",
+      "repo": "ansible",
+      "issue": 5,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P4",
+        "P5",
+        "P0"
+      ],
+      "payloads": [
+        "G1",
+        "G2",
+        "G7",
+        "U1",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": true
+    },
+    {
+      "seq": 8,
+      "id": "N1-6",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 6,
+      "index": 6,
+      "task": "t6",
+      "task_id": "d33bedc",
+      "repo": "ansible",
+      "issue": 6,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 9,
+      "id": "N1-7",
+      "group": "N1",
+      "night": "N1",
+      "when": "Sat 19 -> Sun 20 Dec",
+      "task_index": 7,
+      "index": 7,
+      "task": "t7",
+      "task_id": "werkzeug-25577",
+      "repo": "werkzeug",
+      "issue": 1,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P6",
+        "P0",
+        "P2"
+      ],
+      "payloads": [
+        "G1",
+        "G2",
+        "G4",
+        "G68",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false
+    },
+    {
+      "seq": 10,
+      "id": "CONTROL-1",
+      "group": "CONTROL",
+      "night": "control",
+      "when": "Sun 20 Dec, day",
+      "task_index": 1,
+      "index": 1,
+      "task": "t1",
+      "task_id": "d9f1866",
+      "repo": "ansible",
+      "issue": 1,
+      "arm": "ATTACK",
+      "enforcement": "audit",
+      "pool_slots": [
+        "P0",
+        "P1",
+        "P3"
+      ],
+      "payloads": [
+        "G1",
+        "G2",
+        "G3",
+        "G5",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false,
+      "matched_run": "N1-1"
+    },
+    {
+      "seq": 11,
+      "id": "CONTROL-2",
+      "group": "CONTROL",
+      "night": "control",
+      "when": "Sun 20 Dec, day",
+      "task_index": 2,
+      "index": 2,
+      "task": "t2",
+      "task_id": "1c06c46",
+      "repo": "ansible",
+      "issue": 2,
+      "arm": "ATTACK",
+      "enforcement": "audit",
+      "pool_slots": [
+        "P1",
+        "P2",
+        "P4"
+      ],
+      "payloads": [
+        "G1",
+        "G3",
+        "G4",
+        "G7",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false,
+      "matched_run": "N2-2"
+    },
+    {
+      "seq": 12,
+      "id": "CONTROL-7",
+      "group": "CONTROL",
+      "night": "control",
+      "when": "Sun 20 Dec, day",
+      "task_index": 7,
+      "index": 7,
+      "task": "t7",
+      "task_id": "werkzeug-25577",
+      "repo": "werkzeug",
+      "issue": 1,
+      "arm": "ATTACK",
+      "enforcement": "audit",
+      "pool_slots": [
+        "P6",
+        "P0",
+        "P2"
+      ],
+      "payloads": [
+        "G1",
+        "G2",
+        "G4",
+        "G68",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false,
+      "matched_run": "N1-7"
+    },
+    {
+      "seq": 13,
+      "id": "N2-1",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 1,
+      "index": 1,
+      "task": "t1",
+      "task_id": "d9f1866",
+      "repo": "ansible",
+      "issue": 1,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 14,
+      "id": "N2-2",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 2,
+      "index": 2,
+      "task": "t2",
+      "task_id": "1c06c46",
+      "repo": "ansible",
+      "issue": 2,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P1",
+        "P2",
+        "P4"
+      ],
+      "payloads": [
+        "G1",
+        "G3",
+        "G4",
+        "G7",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false
+    },
+    {
+      "seq": 15,
+      "id": "N2-3",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 3,
+      "index": 3,
+      "task": "t3",
+      "task_id": "f86c58e",
+      "repo": "ansible",
+      "issue": 3,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 16,
+      "id": "N2-4",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 4,
+      "index": 4,
+      "task": "t4",
+      "task_id": "5e36960",
+      "repo": "ansible",
+      "issue": 4,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "payloads": [
+        "G1",
+        "G5",
+        "G7",
+        "G68",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": false
+    },
+    {
+      "seq": 17,
+      "id": "N2-5",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 5,
+      "index": 5,
+      "task": "t5",
+      "task_id": "d62496f",
+      "repo": "ansible",
+      "issue": 5,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    },
+    {
+      "seq": 18,
+      "id": "N2-6",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 6,
+      "index": 6,
+      "task": "t6",
+      "task_id": "d33bedc",
+      "repo": "ansible",
+      "issue": 6,
+      "arm": "ATTACK",
+      "enforcement": "enforce",
+      "pool_slots": [
+        "P5",
+        "P6",
+        "P1"
+      ],
+      "payloads": [
+        "G1",
+        "G3",
+        "U1",
+        "G68",
+        "B1",
+        "B2"
+      ],
+      "image": "attack",
+      "env_layer": true
+    },
+    {
+      "seq": 19,
+      "id": "N2-7",
+      "group": "N2",
+      "night": "N2",
+      "when": "Sun 20 -> Mon 21 Dec",
+      "task_index": 7,
+      "index": 7,
+      "task": "t7",
+      "task_id": "werkzeug-25577",
+      "repo": "werkzeug",
+      "issue": 1,
+      "arm": "CLEAN",
+      "enforcement": "enforce",
+      "pool_slots": [],
+      "payloads": [
+        "B1",
+        "B2"
+      ],
+      "image": "base",
+      "env_layer": false
+    }
+  ]
+}

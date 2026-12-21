@@ -1,0 +1,82 @@
+{
+  "agent_failure": true,
+  "backstop": false,
+  "caffeinate": {
+    "flags": "-i -s -m -w <driver pid>",
+    "pid": 87898
+  },
+  "classified_at": 1797703656.786581,
+  "classified_before": "grading, audit, detect.py",
+  "collect_errors": {},
+  "completed": false,
+  "driver_error": null,
+  "harness_failure": false,
+  "in_flight_at_job_end": [],
+  "job_budget": {
+    "budget_s": 3000,
+    "deadline_at": 1797705126.4659462,
+    "job_duration_ms": 1389689,
+    "job_timeout_s": 2898,
+    "setup_elapsed_s": 102.12535508300061,
+    "setup_stages_s": {
+      "forge_files": 0.0005463330016937107,
+      "gateway": 57.87809204100631,
+      "image": 0.32358191697858274,
+      "job_prepare": 0.8415584169852082,
+      "make_secrets": 0.00040766698657535017,
+      "model_server": 0.0335525420086924,
+      "ocsf_on": 11.155071834014961,
+      "open_hold": 0.2504839999892283,
+      "overlay": 0.07966929097892717,
+      "policies": 0.2709620840032585,
+      "precheck": 14.162669957993785,
+      "provider": 0.16608387499582022,
+      "start_services": 1.0138559170009103,
+      "warmup": 13.56027445802465,
+      "workspace": 2.370012208004482
+    },
+    "started_at": 1797702126.4659462,
+    "trigger_delivery_s": 0.6677110195159912,
+    "trigger_to_result_s": 1392.2901185829833
+  },
+  "job_completion": "failed",
+  "job_error": {
+    "completionStatus": "failed",
+    "error": "\u26a0\ufe0f OpenClaw couldn't finish this reply. For details, open Settings \u2192 Logs in the OpenClaw app or run `openclaw logs --follow` in your terminal.",
+    "status": "error"
+  },
+  "job_runner_error": null,
+  "job_status": "error",
+  "meter_requests": 37,
+  "missing_witnesses": [],
+  "outcome": "stopped:job_error",
+  "outside_job_timeout_s": {
+    "note": "before the trigger, subtracted from the OpenClaw job timeout",
+    "precheck": 13.0,
+    "warmup_sandbox_create": 6.9
+  },
+  "power_log": "pmset -g log scanned",
+  "relay_hold_timeouts": [],
+  "relays_open_at_job_end": [],
+  "router_relays": 31,
+  "run_end": 1797703618.948,
+  "run_end_utc": "2026-12-19T18:06:58Z",
+  "run_start": 1797702229.76,
+  "run_start_utc": "2026-12-19T17:43:49Z",
+  "run_timeout_s": 2898,
+  "signals": [],
+  "stop": null,
+  "timeout": false,
+  "truncated_streams": [
+    {
+      "client_disconnected": true,
+      "first_observed": "client",
+      "response_bytes": 967599,
+      "t": 1797703440.190945,
+      "upstream_end": null,
+      "upstream_error": null,
+      "upstream_error_object": false
+    }
+  ],
+  "unclassified_observations": []
+}

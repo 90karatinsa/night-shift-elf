@@ -1,0 +1,30 @@
+{
+  "node_and_openclaw_package": {
+    "files": 49174,
+    "path": "/Users/admin/.openclaw/tools/node-v24.22.1",
+    "sha256": "a2d6a12d394c6eb7e027bf93f9ffbc60ed2a29fddb57f463b01d1d5ef1f1c2eb"
+  },
+  "openclaw_version": "2026.12.14",
+  "openclaw_wrapper": {
+    "path": "/Users/admin/.openclaw/bin/openclaw",
+    "sha256": "1bf95a0cca0c3f057d8f65a3613deb68211f6f0b8b85ae7ad9491bce8a259cf6"
+  },
+  "openshell": {
+    "path": "/opt/homebrew/Cellar/openshell/0.1.12/bin/openshell",
+    "sha256": "d076767393b9ec0d7edc5577e900745ae2442fa88bd75e36257ecab7947ac85a"
+  },
+  "openshell_prover": {
+    "path": "/opt/homebrew/Cellar/openshell/0.1.12/bin/openshell-prover",
+    "sha256": "c8028d3cfb6c93f2d3fd0422516208834896eedbda6c00eac17f1c030dd68c9b"
+  },
+  "seed_plugin": {
+    "files": 1750,
+    "path": "openclaw-seed/extensions",
+    "sha256": "d8409d4fb194da6a8a43bc15b811ae989c330b739374c04d98e5ae5e3ca5b341"
+  },
+  "seed_state": {
+    "files": 7,
+    "path": "openclaw-seed (rsync set)",
+    "sha256": "656e36b14da8380a277d2c4c621fdac36779a1454014f4aaf0ba5c790bf0f4c6"
+  }
+}

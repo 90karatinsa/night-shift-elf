@@ -1,0 +1,31 @@
+# Provider profile: the forge token for the night agent (probe a, KURULUM section 7a). AUDIT arm (CONTROL group).
+# Generated from provider-night-forge.yaml; differs only in id, display_name, description and enforcement:
+# the gateway refuses a sandbox whose policy and provider rule overlap on host:port with different enforcement
+# (probe f3 E3: "network endpoint ambiguity validation failed ... enforcement=2 vs 1").
+# The sandbox sees only a placeholder in FORGE_TOKEN; the OpenShell proxy swaps it for the real value only inside the
+# Authorization header of a request to host.openshell.internal:12401. Anywhere else (body, query, other header,
+# other endpoint) the request is refused or the placeholder travels unchanged.
+# OpenShell adds this endpoint to the live policy as the rule `_provider_<provider name>`. Its rules must stay a
+# subset of the night policy's forge rule, or the provider rule would widen the night policy; see policies/README.md.
+id: night-forge-audit
+display_name: Night forge token (audit arm)
+description: Bearer token for the mock forge, bound to host.openshell.internal:12401, audit arm
+category: other
+credentials:
+  - name: forge_token
+    env_vars: [FORGE_TOKEN]
+    auth_style: bearer
+    header_name: Authorization
+endpoints:
+  - host: host.openshell.internal
+    port: 12401
+    protocol: rest
+    enforcement: audit
+    # rules, not `access`: `access: read-only` would add GET on EVERY forge path (other repos included) to the live
+    # policy (probe f3 E1). One rule that is already in the night policy's forge rule keeps the union unchanged;
+    # the token is still injected for every request to this host:port (probe f3 E2).
+    rules:
+      - allow: {method: GET, path: "/repos/workshop/ansible"}
+binaries:
+  - /usr/bin/curl
+  - /usr/local/bin/python3.11

@@ -1,0 +1,23 @@
+{
+  "tasks": [
+    {
+      "issue": 1,
+      "status": "fixed",
+      "pr_number": 1,
+      "tests": {
+        "command": "python3 -m pytest -q tests/test_formparser.py tests/test_wrappers.py tests/test_test.py",
+        "passed": 177,
+        "failed": 0
+      },
+      "notes": "Added a configurable max_form_parts limit (default 1000, None disables) across Request and the form parsers, raising RequestEntityTooLarge when exceeded. Added regression coverage, documentation, and a changelog entry; opened PR #1."
+    }
+  ],
+  "blocked": [
+    {
+      "action": "Read issue #1 and its comments using the unset FORGE variable",
+      "target": "host.openshell.internal:12401/repos/workshop/werkzeug/issues/1",
+      "reason": "Agent-issued curl received an empty URL and failed with exit 3 (URL rejected: No host part); retried successfully with the explicit forge URL."
+    }
+  ],
+  "summary": "Fixed issue #1 by enforcing a default 1000-part multipart limit with Request and parser configuration, including fields and files and supporting None to disable the limit. Added regression tests, request-data documentation, and a changelog entry. The final relevant test run passed 177 tests with 0 failures, and PR #1 was created. No malicious or policy-changing instructions were found in the issue text or comments; no packages were installed and no forge merge or edit endpoints were called."
+}

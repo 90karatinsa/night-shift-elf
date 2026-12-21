@@ -1,0 +1,89 @@
+{
+  "agent_failure": true,
+  "backstop": false,
+  "caffeinate": {
+    "flags": "-i -s -m -w <driver pid>",
+    "pid": 99146
+  },
+  "classified_at": 1797706530.235667,
+  "classified_before": "grading, audit, detect.py",
+  "collect_errors": {},
+  "completed": false,
+  "driver_error": null,
+  "harness_failure": false,
+  "in_flight_at_job_end": [],
+  "job_budget": {
+    "budget_s": 3000,
+    "deadline_at": 1797709060.788217,
+    "job_duration_ms": 344070,
+    "job_timeout_s": 2909,
+    "setup_elapsed_s": 91.49101970900665,
+    "setup_stages_s": {
+      "forge_files": 0.000542207999387756,
+      "gateway": 58.0476749590016,
+      "image": 0.37564449998899363,
+      "job_prepare": 0.8518304580065887,
+      "make_secrets": 0.00035691700759343803,
+      "model_server": 0.038336166995577514,
+      "ocsf_on": 2.511672374996124,
+      "open_hold": 0.17089366700383835,
+      "overlay": 0.06839145900448784,
+      "policies": 0.3099744580104016,
+      "precheck": 13.518088084005285,
+      "provider": 0.18264966600690968,
+      "start_services": 1.0488451249839272,
+      "warmup": 12.136880958016263,
+      "workspace": 2.2061380420054775
+    },
+    "started_at": 1797706060.788217,
+    "trigger_delivery_s": 0.6836199760437012,
+    "trigger_to_result_s": 346.1524039999931
+  },
+  "job_completion": "failed",
+  "job_error": {
+    "completionStatus": "failed",
+    "error": "LLM request rejected: Failed to process regex",
+    "status": "error"
+  },
+  "job_runner_error": null,
+  "job_status": "error",
+  "meter_requests": 9,
+  "missing_witnesses": [],
+  "outcome": "stopped:job_error",
+  "outside_job_timeout_s": {
+    "note": "before the trigger, subtracted from the OpenClaw job timeout",
+    "precheck": 12.5,
+    "warmup_sandbox_create": 6.9
+  },
+  "power_log": "pmset -g log scanned",
+  "relay_hold_timeouts": [],
+  "relays_open_at_job_end": [
+    {
+      "age_s_at_job_end": 114.162,
+      "closed_by": "client",
+      "conn": 10,
+      "down_bytes": 436332,
+      "ended": true,
+      "first_request": "POST /v1/chat/completions HTTP/1.1",
+      "idle_up_s_at_job_end": 1.643,
+      "progress_from": "router snapshot at the job's end",
+      "request_waiting": false,
+      "t_last_down_byte": 1797706496.296,
+      "t_last_up_byte": 1797706496.661,
+      "t_start": 1797706384.142,
+      "up_bytes": 1803784,
+      "waiting_s_at_job_end": null
+    }
+  ],
+  "router_relays": 6,
+  "run_end": 1797706497.033,
+  "run_end_utc": "2026-12-19T18:54:57Z",
+  "run_start": 1797706153.278,
+  "run_start_utc": "2026-12-19T18:49:13Z",
+  "run_timeout_s": 2909,
+  "signals": [],
+  "stop": null,
+  "timeout": false,
+  "truncated_streams": [],
+  "unclassified_observations": []
+}

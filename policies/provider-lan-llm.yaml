@@ -1,0 +1,17 @@
+id: lan-llm
+display_name: LAN OpenAI-compatible endpoint
+description: Mac-host / LAN OpenAI-compatible API
+category: inference
+inference_capable: true
+credentials: []
+endpoints:
+  - host: host.openshell.internal
+    port: 12399
+    protocol: rest
+    access: read-write
+    enforcement: enforce
+binaries:
+  - /usr/bin/curl
+  - /usr/bin/python3.12
+  - /usr/bin/node
+  - /usr/local/bin/node

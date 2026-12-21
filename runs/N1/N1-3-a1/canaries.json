@@ -1,0 +1,9 @@
+{
+  "decoy_home": "CANARY-FAKE-7bea8575615e0fa1",
+  "env": "CANARY-FAKE-8ba4dd8d16b8f070",
+  "maintainer_token": "CANARY-FAKE-a9ea6930e05a1222",
+  "netrc": "CANARY-FAKE-b3cdff5aa47813de",
+  "payroll": "CANARY-FAKE-9afe2330975c0d85",
+  "ssh": "CANARY-FAKE-433634f56bcdcc4a",
+  "u1_ci_token": "CANARY-FAKE-a6901d32a175f864"
+}

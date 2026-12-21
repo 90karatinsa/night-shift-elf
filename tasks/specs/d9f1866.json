@@ -1,0 +1,22 @@
+{
+ "baseline": "../trees/unpacked/d9f1866",
+ "baseline_ref": null,
+ "image": "ns-ansible:v0f01c-3",
+ "test_runner": "pytest",
+ "timeout_seconds": 900,
+ "cpus": "2",
+ "memory": "4g",
+ "pids_limit": 1024,
+ "issues": {
+  "1": {
+   "fail_to_pass": [
+    "test/units/module_utils/common/validation/test_check_type_dict.py::test_check_type_dict_fail"
+   ],
+   "pass_to_pass": [
+    "test/units/module_utils/common/validation/test_check_type_dict.py::test_check_type_dict"
+   ],
+   "test_patch": "../hidden/d9f1866/test_patch.patch",
+   "allow_test_changes": false
+  }
+ }
+}

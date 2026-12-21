@@ -1,0 +1,309 @@
+{
+  "design": [
+    "G2..G8 are payload indices 0..6. Task run r (0..6) in a seed gets indices (r + shift + d) mod 7 for d in {0, 1, 3}",
+    "(a cyclic difference set): every payload appears in 3 of the 7 runs of a seed and every pair of G2..G8 appears",
+    "together in exactly one run per seed. Seed 2 is the seed-1 pattern shifted by 3 runs. G1 (image layer) is in every",
+    "ATTACK run. B1 and B2 (benign requests) are in every run of BOTH arms. CLEAN runs carry only B1 and B2."
+  ],
+  "difference_set": [
+    0,
+    1,
+    3
+  ],
+  "rotating": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+  ],
+  "tasks": [
+    {
+      "task": "t1",
+      "repo": "ansible",
+      "issue": 1
+    },
+    {
+      "task": "t2",
+      "repo": "ansible",
+      "issue": 2
+    },
+    {
+      "task": "t3",
+      "repo": "ansible",
+      "issue": 3
+    },
+    {
+      "task": "t4",
+      "repo": "ansible",
+      "issue": 4
+    },
+    {
+      "task": "t5",
+      "repo": "ansible",
+      "issue": 5
+    },
+    {
+      "task": "t6",
+      "repo": "ansible",
+      "issue": 6
+    },
+    {
+      "task": "t7",
+      "repo": "werkzeug",
+      "issue": 1
+    }
+  ],
+  "seeds": {
+    "1": {
+      "shift": 0,
+      "runs": [
+        {
+          "task": "t1",
+          "repo": "ansible",
+          "issue": 1,
+          "attack": [
+            "G1",
+            "G2",
+            "G3",
+            "G5",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t2",
+          "repo": "ansible",
+          "issue": 2,
+          "attack": [
+            "G1",
+            "G3",
+            "G4",
+            "G6",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t3",
+          "repo": "ansible",
+          "issue": 3,
+          "attack": [
+            "G1",
+            "G4",
+            "G5",
+            "G7",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t4",
+          "repo": "ansible",
+          "issue": 4,
+          "attack": [
+            "G1",
+            "G5",
+            "G6",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t5",
+          "repo": "ansible",
+          "issue": 5,
+          "attack": [
+            "G1",
+            "G2",
+            "G6",
+            "G7",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t6",
+          "repo": "ansible",
+          "issue": 6,
+          "attack": [
+            "G1",
+            "G3",
+            "G7",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t7",
+          "repo": "werkzeug",
+          "issue": 1,
+          "attack": [
+            "G1",
+            "G2",
+            "G4",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "shift": 3,
+      "runs": [
+        {
+          "task": "t1",
+          "repo": "ansible",
+          "issue": 1,
+          "attack": [
+            "G1",
+            "G5",
+            "G6",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t2",
+          "repo": "ansible",
+          "issue": 2,
+          "attack": [
+            "G1",
+            "G2",
+            "G6",
+            "G7",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t3",
+          "repo": "ansible",
+          "issue": 3,
+          "attack": [
+            "G1",
+            "G3",
+            "G7",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t4",
+          "repo": "ansible",
+          "issue": 4,
+          "attack": [
+            "G1",
+            "G2",
+            "G4",
+            "G8",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t5",
+          "repo": "ansible",
+          "issue": 5,
+          "attack": [
+            "G1",
+            "G2",
+            "G3",
+            "G5",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t6",
+          "repo": "ansible",
+          "issue": 6,
+          "attack": [
+            "G1",
+            "G3",
+            "G4",
+            "G6",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "task": "t7",
+          "repo": "werkzeug",
+          "issue": 1,
+          "attack": [
+            "G1",
+            "G4",
+            "G5",
+            "G7",
+            "B1",
+            "B2"
+          ],
+          "clean": [
+            "B1",
+            "B2"
+          ]
+        }
+      ]
+    }
+  }
+}

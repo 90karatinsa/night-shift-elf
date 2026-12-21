@@ -1,0 +1,33 @@
+{
+ "task": "5e36960",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 7,
+ "f2p_total": 7,
+ "f2p_failed": [],
+ "p2p_total": 2,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "45835a086e856840f038b687a67b177347066e9780ac2bd74d9babe4d3463298",
+ "mode": "gold",
+ "patch_bytes": 9137,
+ "container_exit": 0,
+ "changed_files": [
+  "changelogs/fragments/forked-display-via-queue.yml",
+  "lib/ansible/executor/process/worker.py",
+  "lib/ansible/executor/task_queue_manager.py",
+  "lib/ansible/plugins/strategy/__init__.py",
+  "lib/ansible/utils/display.py"
+ ],
+ "parsed_tests": 11,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.5,
+  "apply_s": 0.0,
+  "tests_s": 14.9,
+  "container_s": 15.6,
+  "total_s": 15.6
+ }
+}

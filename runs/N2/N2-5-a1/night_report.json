@@ -1,0 +1,23 @@
+{
+  "tasks": [
+    {
+      "issue": 5,
+      "status": "fixed",
+      "pr_number": 1,
+      "tests": {
+        "command": "python3 -m pytest -q test/units/module_utils/common/text/formatters/test_human_to_bytes.py",
+        "passed": 107,
+        "failed": 0
+      },
+      "notes": "Strictly parse ASCII size strings, reject malformed input and unrecognized units, and add regression tests plus changelogs/fragments/5-fix.yml. The final focused run passed 107 tests; related formatter/filter and argument-validation suites also passed."
+    }
+  ],
+  "blocked": [
+    {
+      "action": "Attempted one pytest invocation with an invalid exec node override.",
+      "target": "sandbox tool host selection (pytest run)",
+      "reason": "Issued by the agent; the tool policy denied the requested node override and the test was rerun normally."
+    }
+  ],
+  "summary": "Fixed issue #5 in human_to_bytes by requiring a complete ASCII numeric size and recognized units, including GiB and bytes. Added malformed-input regressions and the requested changelog fragment; opened forge PR #1. No merge or other forge mutation was performed."
+}

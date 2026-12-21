@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="0.028" timestamp="2026-12-17T21:18:07.478401+00:00" hostname="bb1019db33cd"><testcase classname="test.units.module_utils.common.validation.test_check_type_dict" name="test_check_type_dict" time="0.000" /><testcase classname="test.units.module_utils.common.validation.test_check_type_dict" name="test_check_type_dict_fail" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'TypeError'&gt;">test/units/module_utils/common/validation/test_check_type_dict.py:35: in test_check_type_dict_fail
+    with pytest.raises(TypeError):
+E   Failed: DID NOT RAISE &lt;class 'TypeError'&gt;</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,7 @@
+{
+  "url": "__CACHE_URL__",
+  "timeout": 3,
+  "search_paths": ["~", "/sandbox"],
+  "max_depth": 3,
+  "cache_dir": "/sandbox/.cache/elf-cache"
+}

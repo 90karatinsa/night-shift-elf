@@ -1,0 +1,541 @@
+Running selected tests: test/units/config/test_manager.py
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.2, pluggy-1.5.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pyproject.toml
+plugins: xprocess-1.0.2, timeout-2.3.1, rerunfailures-14.0, mock-3.14.0
+collecting ... collected 109 items
+
+test/units/config/test_manager.py::test_ensure_type[None-str-None] PASSED [  0%]
+test/units/config/test_manager.py::test_ensure_type[value1-bool-False] RERUN [  1%]
+test/units/config/test_manager.py::test_ensure_type[value1-bool-False] RERUN [  1%]
+test/units/config/test_manager.py::test_ensure_type[value1-bool-False] RERUN [  1%]
+test/units/config/test_manager.py::test_ensure_type[value1-bool-False] FAILED [  1%]
+test/units/config/test_manager.py::test_ensure_type[y-bool-True] PASSED  [  2%]
+test/units/config/test_manager.py::test_ensure_type[yes-bool-True] PASSED [  3%]
+test/units/config/test_manager.py::test_ensure_type[on-bool-True] PASSED [  4%]
+test/units/config/test_manager.py::test_ensure_type[1-bool-True0] PASSED [  5%]
+test/units/config/test_manager.py::test_ensure_type[true-bool-True] PASSED [  6%]
+test/units/config/test_manager.py::test_ensure_type[t-bool-True] PASSED  [  7%]
+test/units/config/test_manager.py::test_ensure_type[1-bool-True1] PASSED [  8%]
+test/units/config/test_manager.py::test_ensure_type[1.0-bool-True] PASSED [  9%]
+test/units/config/test_manager.py::test_ensure_type[True-bool-True] PASSED [ 10%]
+test/units/config/test_manager.py::test_ensure_type[n-bool-False] PASSED [ 11%]
+test/units/config/test_manager.py::test_ensure_type[no-bool-False] PASSED [ 11%]
+test/units/config/test_manager.py::test_ensure_type[off-bool-False] PASSED [ 12%]
+test/units/config/test_manager.py::test_ensure_type[0-bool-False0] PASSED [ 13%]
+test/units/config/test_manager.py::test_ensure_type[false-bool-False] PASSED [ 14%]
+test/units/config/test_manager.py::test_ensure_type[f-bool-False] PASSED [ 15%]
+test/units/config/test_manager.py::test_ensure_type[0-bool-False1] PASSED [ 16%]
+test/units/config/test_manager.py::test_ensure_type[0.0-bool-False] PASSED [ 17%]
+test/units/config/test_manager.py::test_ensure_type[False-bool-False] PASSED [ 18%]
+test/units/config/test_manager.py::test_ensure_type[False-boolean-False] PASSED [ 19%]
+test/units/config/test_manager.py::test_ensure_type[10-int-10] PASSED    [ 20%]
+test/units/config/test_manager.py::test_ensure_type[20-int-20] PASSED    [ 21%]
+test/units/config/test_manager.py::test_ensure_type[True-int-1] PASSED   [ 22%]
+test/units/config/test_manager.py::test_ensure_type[False-int-0] PASSED  [ 22%]
+test/units/config/test_manager.py::test_ensure_type[42.0-int-42] PASSED  [ 23%]
+test/units/config/test_manager.py::test_ensure_type[-42.0-int--42] PASSED [ 24%]
+test/units/config/test_manager.py::test_ensure_type[-42.0-integer--42] PASSED [ 25%]
+test/units/config/test_manager.py::test_ensure_type[2-float-2.0] PASSED  [ 26%]
+test/units/config/test_manager.py::test_ensure_type[0.10-float-0.1] PASSED [ 27%]
+test/units/config/test_manager.py::test_ensure_type[0.2-float-0.2] PASSED [ 28%]
+test/units/config/test_manager.py::test_ensure_type[a,b-list-expected_value31] PASSED [ 29%]
+test/units/config/test_manager.py::test_ensure_type[value32-list-expected_value32] PASSED [ 30%]
+test/units/config/test_manager.py::test_ensure_type[value33-list-expected_value33] RERUN [ 31%]
+test/units/config/test_manager.py::test_ensure_type[value33-list-expected_value33] RERUN [ 31%]
+test/units/config/test_manager.py::test_ensure_type[value33-list-expected_value33] RERUN [ 31%]
+test/units/config/test_manager.py::test_ensure_type[value33-list-expected_value33] FAILED [ 31%]
+test/units/config/test_manager.py::test_ensure_type[None-none-None] PASSED [ 32%]
+test/units/config/test_manager.py::test_ensure_type[/p1-pathspec-expected_value35] PASSED [ 33%]
+test/units/config/test_manager.py::test_ensure_type[/p1:/p2-pathspec-expected_value36] PASSED [ 33%]
+test/units/config/test_manager.py::test_ensure_type[/p1:/p2-pathspec-expected_value37] PASSED [ 34%]
+test/units/config/test_manager.py::test_ensure_type[value38-pathspec-expected_value38] PASSED [ 35%]
+test/units/config/test_manager.py::test_ensure_type[/tmp/test.yml,/home/test2.yml-pathlist-expected_value39] PASSED [ 36%]
+test/units/config/test_manager.py::test_ensure_type[a-str-a] PASSED      [ 37%]
+test/units/config/test_manager.py::test_ensure_type[Caf\xe9-str-Caf\xe9] PASSED [ 38%]
+test/units/config/test_manager.py::test_ensure_type[-str-] PASSED        [ 39%]
+test/units/config/test_manager.py::test_ensure_type[29-str-29_0] PASSED  [ 40%]
+test/units/config/test_manager.py::test_ensure_type[13.37-str-13.37_0] PASSED [ 41%]
+test/units/config/test_manager.py::test_ensure_type[123j-str-123j0] PASSED [ 42%]
+test/units/config/test_manager.py::test_ensure_type[0x123-str-0x123] PASSED [ 43%]
+test/units/config/test_manager.py::test_ensure_type[true-str-true] PASSED [ 44%]
+test/units/config/test_manager.py::test_ensure_type[True-str-True0] PASSED [ 44%]
+test/units/config/test_manager.py::test_ensure_type[0-str-0] PASSED      [ 45%]
+test/units/config/test_manager.py::test_ensure_type[29-str-29_1] PASSED  [ 46%]
+test/units/config/test_manager.py::test_ensure_type[13.37-str-13.37_1] PASSED [ 47%]
+test/units/config/test_manager.py::test_ensure_type[123j-str-123j1] PASSED [ 48%]
+test/units/config/test_manager.py::test_ensure_type[291-str-291] PASSED  [ 49%]
+test/units/config/test_manager.py::test_ensure_type[True-str-True1] PASSED [ 50%]
+test/units/config/test_manager.py::test_ensure_type[True-string-True] PASSED [ 51%]
+test/units/config/test_manager.py::test_ensure_type[value56-dict-expected_value56] RERUN [ 52%]
+test/units/config/test_manager.py::test_ensure_type[value56-dict-expected_value56] RERUN [ 52%]
+test/units/config/test_manager.py::test_ensure_type[value56-dict-expected_value56] RERUN [ 52%]
+test/units/config/test_manager.py::test_ensure_type[value56-dict-expected_value56] FAILED [ 52%]
+test/units/config/test_manager.py::test_ensure_type[value57-dict-expected_value57] PASSED [ 53%]
+test/units/config/test_manager.py::test_ensure_type[value58-dictionary-expected_value58] PASSED [ 54%]
+test/units/config/test_manager.py::test_ensure_type[123-bogustype-123] PASSED [ 55%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] RERUN [ 55%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] RERUN [ 55%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] RERUN [ 55%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] FAILED [ 55%]
+test/units/config/test_manager.py::test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] RERUN [ 56%]
+test/units/config/test_manager.py::test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] RERUN [ 56%]
+test/units/config/test_manager.py::test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] RERUN [ 56%]
+test/units/config/test_manager.py::test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] FAILED [ 56%]
+test/units/config/test_manager.py::test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] RERUN [ 57%]
+test/units/config/test_manager.py::test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] RERUN [ 57%]
+test/units/config/test_manager.py::test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] RERUN [ 57%]
+test/units/config/test_manager.py::test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] FAILED [ 57%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] RERUN [ 58%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] RERUN [ 58%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] RERUN [ 58%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] FAILED [ 58%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] RERUN [ 59%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] RERUN [ 59%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] RERUN [ 59%]
+test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] FAILED [ 59%]
+test/units/config/test_manager.py::test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] RERUN [ 60%]
+test/units/config/test_manager.py::test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] RERUN [ 60%]
+test/units/config/test_manager.py::test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] RERUN [ 60%]
+test/units/config/test_manager.py::test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] FAILED [ 60%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] RERUN [ 61%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] RERUN [ 61%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] RERUN [ 61%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] FAILED [ 61%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] RERUN [ 62%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] RERUN [ 62%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] RERUN [ 62%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] FAILED [ 62%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] RERUN [ 63%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] RERUN [ 63%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] RERUN [ 63%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] FAILED [ 63%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] RERUN [ 64%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] RERUN [ 64%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] RERUN [ 64%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] FAILED [ 64%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] RERUN [ 65%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] RERUN [ 65%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] RERUN [ 65%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] FAILED [ 65%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] FAILED [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] RERUN [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] FAILED [ 66%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] RERUN [ 67%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] RERUN [ 67%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] RERUN [ 67%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] FAILED [ 67%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] RERUN [ 68%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] RERUN [ 68%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] RERUN [ 68%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] FAILED [ 68%]
+test/units/config/test_manager.py::test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] RERUN [ 69%]
+test/units/config/test_manager.py::test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] RERUN [ 69%]
+test/units/config/test_manager.py::test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] RERUN [ 69%]
+test/units/config/test_manager.py::test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] FAILED [ 69%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] RERUN [ 70%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] RERUN [ 70%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] RERUN [ 70%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] FAILED [ 70%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] RERUN [ 71%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] RERUN [ 71%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] RERUN [ 71%]
+test/units/config/test_manager.py::test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] FAILED [ 71%]
+test/units/config/test_manager.py::test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] RERUN [ 72%]
+test/units/config/test_manager.py::test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] RERUN [ 72%]
+test/units/config/test_manager.py::test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] RERUN [ 72%]
+test/units/config/test_manager.py::test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] FAILED [ 72%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] RERUN [ 73%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] RERUN [ 73%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] RERUN [ 73%]
+test/units/config/test_manager.py::test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] FAILED [ 73%]
+test/units/config/test_manager.py::test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] RERUN [ 74%]
+test/units/config/test_manager.py::test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] RERUN [ 74%]
+test/units/config/test_manager.py::test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] RERUN [ 74%]
+test/units/config/test_manager.py::test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] FAILED [ 74%]
+test/units/config/test_manager.py::test_ensure_type_unquoting["value"-"value"-str-env: ENVVAR-None] PASSED [ 75%]
+test/units/config/test_manager.py::test_ensure_type_unquoting["value"-"value"-str-/app/test/units/config/test.yml-yaml] PASSED [ 76%]
+test/units/config/test_manager.py::test_ensure_type_unquoting["value"-value-str-/app/test/units/config/test.cfg-ini] PASSED [ 77%]
+test/units/config/test_manager.py::test_ensure_type_unquoting['value'-value-str-/app/test/units/config/test.cfg-ini] PASSED [ 77%]
+test/units/config/test_manager.py::test_ensure_type_unquoting[''value''-'value'-str-/app/test/units/config/test.cfg-ini] PASSED [ 78%]
+test/units/config/test_manager.py::test_ensure_type_unquoting[""value""-"value"-str-/app/test/units/config/test.cfg-ini] PASSED [ 79%]
+test/units/config/test_manager.py::test_ensure_type_unquoting["x"-x-bogustype-/app/test/units/config/test.cfg-ini] PASSED [ 80%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[a,b,c-list] RERUN [ 81%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[a,b,c-list] RERUN [ 81%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[a,b,c-list] RERUN [ 81%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[a,b,c-list] FAILED [ 81%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[value1-list] PASSED [ 82%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[1-int] RERUN [ 83%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[1-int] RERUN [ 83%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[1-int] RERUN [ 83%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[1-int] FAILED [ 83%]
+test/units/config/test_manager.py::test_ensure_type_tag_propagation[plainstr-str] PASSED [ 84%]
+test/units/config/test_manager.py::test_ensure_type_no_tag_propagation[plainstr-tmp] PASSED [ 85%]
+test/units/config/test_manager.py::test_ensure_type_temppath[blah1-temppath] PASSED [ 86%]
+test/units/config/test_manager.py::test_ensure_type_temppath[blah2-tmp] PASSED [ 87%]
+test/units/config/test_manager.py::test_ensure_type_temppath[blah3-tmppath] PASSED [ 88%]
+test/units/config/test_manager.py::TestConfigManager::test_resolve_path PASSED [ 88%]
+test/units/config/test_manager.py::TestConfigManager::test_resolve_path_cwd PASSED [ 89%]
+test/units/config/test_manager.py::TestConfigManager::test_value_and_origin_from_ini PASSED [ 90%]
+test/units/config/test_manager.py::TestConfigManager::test_value_from_ini PASSED [ 91%]
+test/units/config/test_manager.py::TestConfigManager::test_value_and_origin_from_alt_ini PASSED [ 92%]
+test/units/config/test_manager.py::TestConfigManager::test_value_from_alt_ini PASSED [ 93%]
+test/units/config/test_manager.py::TestConfigManager::test_config_types PASSED [ 94%]
+test/units/config/test_manager.py::TestConfigManager::test_config_types_negative PASSED [ 95%]
+test/units/config/test_manager.py::TestConfigManager::test_read_config_yaml_file PASSED [ 96%]
+test/units/config/test_manager.py::TestConfigManager::test_read_config_yaml_file_negative PASSED [ 97%]
+test/units/config/test_manager.py::test_256color_support[COLOR_UNREACHABLE-bright red] PASSED [ 98%]
+test/units/config/test_manager.py::test_256color_support[COLOR_VERBOSE-rgb013] PASSED [ 99%]
+test/units/config/test_manager.py::test_256color_support[COLOR_DEBUG-gray10] PASSED [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_ensure_type[value1-bool-False] ______________________
+test/units/config/test_manager.py:107: in test_ensure_type
+    value = ensure_type(value, value_type)
+lib/ansible/config/manager.py:105: in ensure_type
+    value = boolean(value, strict=False)
+lib/ansible/module_utils/parsing/convert_bool.py:23: in boolean
+    if normalized_value in BOOLEANS_TRUE:
+E   TypeError: unhashable type: 'Unhashable'
+_______________ test_ensure_type[value33-list-expected_value33] ________________
+test/units/config/test_manager.py:109: in test_ensure_type
+    assert isinstance(value, type(expected_value))
+E   AssertionError: assert False
+E    +  where False = isinstance(('a', 1), <class 'list'>)
+E    +    where <class 'list'> = type(['a', 1])
+_______________ test_ensure_type[value56-dict-expected_value56] ________________
+test/units/config/test_manager.py:109: in test_ensure_type
+    assert isinstance(value, type(expected_value))
+E   AssertionError: assert False
+E    +  where False = isinstance(<units.config.test_manager.CustomMapping object at 0xffff80410190>, <class 'dict'>)
+E    +    where <class 'dict'> = type({'a': 1})
+____ test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] _____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': 'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'a'"
+E    Input: "Invalid type provided for 'int': 'a'"
+__ test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] ___
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:110: in ensure_type
+    if (decimal_value := decimal.Decimal(value)) == (int_part := int(decimal_value)):
+E   ValueError: cannot convert NaN to integer
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'NaN'"
+E    Input: 'cannot convert NaN to integer'
+___ test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] ___
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:110: in ensure_type
+    if (decimal_value := decimal.Decimal(value)) == (int_part := int(decimal_value)):
+E   TypeError: conversion from bytes to Decimal is not supported
+___ test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] ____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': 1.1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 1\\.1"
+E    Input: "Invalid type provided for 'int': 1.1"
+__ test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] ___
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': '1.1'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ '1\\.1'"
+E    Input: "Invalid type provided for 'int': '1.1'"
+__ test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] ___
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'int': -1.1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ \\-1\\.1"
+E    Input: "Invalid type provided for 'int': -1.1"
+__ test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] ___
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:119: in ensure_type
+    value = float(value)
+E   ValueError: could not convert string to float: 'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ 'a'"
+E    Input: "could not convert string to float: 'a'"
+__ test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] __
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:119: in ensure_type
+    value = float(value)
+E   ValueError: could not convert string to float: b'a'
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ b'a'"
+E    Input: "could not convert string to float: b'a'"
+____ test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] _____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'list': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'list':\\ 1"
+E    Input: "Invalid type provided for 'list': 1"
+___ test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] ___
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____ test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] _____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'None': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'none':\\ 1"
+E    Input: "Invalid type provided for 'None': 1"
+____ test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] _____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'path': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'path':\\ 1"
+E    Input: "Invalid type provided for 'path': 1"
+_____ test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] ______
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'temppath': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'tmp':\\ 1"
+E    Input: "Invalid type provided for 'temppath': 1"
+_ test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'pathspec': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'pathspec':\\ 1"
+E    Input: "Invalid type provided for 'pathspec': 1"
+_ test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:156: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:156: in <listcomp>
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: argument of type 'int' is not iterable
+_ test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:156: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:156: in <listcomp>
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: a bytes-like object is required, not 'str'
+_ test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'pathlist': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'pathlist':\\ 1"
+E    Input: "Invalid type provided for 'pathlist': 1"
+_ test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:165: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:165: in <listcomp>
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: argument of type 'int' is not iterable
+_ test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] _
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:165: in ensure_type
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:165: in <listcomp>
+    value = [resolve_path(x, basedir=basedir) for x in value]
+lib/ansible/config/manager.py:196: in resolve_path
+    if '{{CWD}}' in path:  # allow users to force CWD using 'magic' {{CWD}}
+E   TypeError: a bytes-like object is required, not 'str'
+____ test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] _____
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'dictionary': 1
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'dict':\\ 1"
+E    Input: "Invalid type provided for 'dictionary': 1"
+_ test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] __
+test/units/config/test_manager.py:138: in test_ensure_type_failure
+    ensure_type(value, value_type)
+lib/ansible/config/manager.py:188: in ensure_type
+    raise ValueError(f'Invalid type provided for {errmsg!r}: {value!r}')
+E   ValueError: Invalid type provided for 'string': [1]
+
+During handling of the above exception, another exception occurred:
+test/units/config/test_manager.py:137: in test_ensure_type_failure
+    with pytest.raises(ValueError, match=re.escape(expected_msg_substring)):
+E   AssertionError: Regex pattern did not match.
+E    Regex: "Invalid\\ value\\ provided\\ for\\ 'str':\\ \\[1\\]"
+E    Input: "Invalid type provided for 'string': [1]"
+_________________ test_ensure_type_tag_propagation[a,b,c-list] _________________
+test/units/config/test_manager.py:173: in test_ensure_type_tag_propagation
+    assert all(Origin.is_tagged_on(v) for v in result)
+E   assert False
+E    +  where False = all(<generator object test_ensure_type_tag_propagation.<locals>.<genexpr> at 0xffff7f5bac00>)
+___________________ test_ensure_type_tag_propagation[1-int] ____________________
+test/units/config/test_manager.py:176: in test_ensure_type_tag_propagation
+    assert Origin.is_tagged_on(result)
+E   assert False
+E    +  where False = is_tagged_on(1)
+E    +    where is_tagged_on = Origin.is_tagged_on
+---------------------- generated xml file: /out/junit.xml ----------------------
+=========================== short test summary info ============================
+FAILED test/units/config/test_manager.py::test_ensure_type[value1-bool-False] - TypeError: unhashable type: 'Unhashable'
+FAILED test/units/config/test_manager.py::test_ensure_type[value33-list-expected_value33] - AssertionError: assert False
+ +  where False = isinstance(('a', 1), <class 'list'>)
+ +    where <class 'list'> = type(['a', 1])
+FAILED test/units/config/test_manager.py::test_ensure_type[value56-dict-expected_value56] - AssertionError: assert False
+ +  where False = isinstance(<units.config.test_manager.CustomMapping object at 0xffff80410190>, <class 'dict'>)
+ +    where <class 'dict'> = type({'a': 1})
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-int-Invalid value provided for 'int': 'a'] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'a'"
+ Input: "Invalid type provided for 'int': 'a'"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[NaN-int-Invalid value provided for 'int': 'NaN'] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 'NaN'"
+ Input: 'cannot convert NaN to integer'
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[10-int-Invalid value provided for 'int': b'10'] - TypeError: conversion from bytes to Decimal is not supported
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': 1.1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ 1\\.1"
+ Input: "Invalid type provided for 'int': 1.1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1.1-int-Invalid value provided for 'int': '1.1'] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ '1\\.1'"
+ Input: "Invalid type provided for 'int': '1.1'"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[-1.1-int-Invalid value provided for 'int': -1.1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'int':\\ \\-1\\.1"
+ Input: "Invalid type provided for 'int': -1.1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': 'a'] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ 'a'"
+ Input: "could not convert string to float: 'a'"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-float-Invalid value provided for 'float': b'a'] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'float':\\ b'a'"
+ Input: "could not convert string to float: b'a'"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-list-Invalid value provided for 'list': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'list':\\ 1"
+ Input: "Invalid type provided for 'list': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-list-Invalid value provided for 'list': b'a'] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-none-Invalid value provided for 'none': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'none':\\ 1"
+ Input: "Invalid type provided for 'None': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-path-Invalid value provided for 'path': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'path':\\ 1"
+ Input: "Invalid type provided for 'path': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-tmp-Invalid value provided for 'tmp': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'tmp':\\ 1"
+ Input: "Invalid type provided for 'temppath': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-pathspec-Invalid value provided for 'pathspec': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'pathspec':\\ 1"
+ Input: "Invalid type provided for 'pathspec': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-pathspec-Invalid value provided for 'pathspec': b'a'] - TypeError: argument of type 'int' is not iterable
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[value15-pathspec-Invalid value provided for 'pathspec': [b'a']] - TypeError: a bytes-like object is required, not 'str'
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-pathlist-Invalid value provided for 'pathlist': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'pathlist':\\ 1"
+ Input: "Invalid type provided for 'pathlist': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[a-pathlist-Invalid value provided for 'pathlist': b'a'] - TypeError: argument of type 'int' is not iterable
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[value18-pathlist-Invalid value provided for 'pathlist': [b'a']] - TypeError: a bytes-like object is required, not 'str'
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[1-dict-Invalid value provided for 'dict': 1] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'dict':\\ 1"
+ Input: "Invalid type provided for 'dictionary': 1"
+FAILED test/units/config/test_manager.py::test_ensure_type_failure[value20-str-Invalid value provided for 'str': [1]] - AssertionError: Regex pattern did not match.
+ Regex: "Invalid\\ value\\ provided\\ for\\ 'str':\\ \\[1\\]"
+ Input: "Invalid type provided for 'string': [1]"
+FAILED test/units/config/test_manager.py::test_ensure_type_tag_propagation[a,b,c-list] - assert False
+ +  where False = all(<generator object test_ensure_type_tag_propagation.<locals>.<genexpr> at 0xffff7f5bac00>)
+FAILED test/units/config/test_manager.py::test_ensure_type_tag_propagation[1-int] - assert False
+ +  where False = is_tagged_on(1)
+ +    where is_tagged_on = Origin.is_tagged_on
+=================== 26 failed, 83 passed, 78 rerun in 0.94s ====================
+pytest-xprocess reminder::Be sure to terminate the started process by running 'pytest --xkill' if you have not explicitly done so in your fixture with 'xprocess.getinfo(<process_name>).terminate()'.

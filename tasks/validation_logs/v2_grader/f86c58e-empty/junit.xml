@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.144" timestamp="2026-12-17T21:18:48.185933+00:00" hostname="25767a309ea6"><testcase classname="" name="test.units.plugins.shell.test_powershell" time="0.000"><error message="collection failure">ImportError while importing test module '/app/test/units/plugins/shell/test_powershell.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.11/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+/usr/local/lib/python3.11/site-packages/_pytest/pathlib.py:582: in import_path
+    importlib.import_module(module_name)
+/usr/local/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+&lt;frozen importlib._bootstrap&gt;:1204: in _gcd_import
+    ???
+&lt;frozen importlib._bootstrap&gt;:1176: in _find_and_load
+    ???
+&lt;frozen importlib._bootstrap&gt;:1147: in _find_and_load_unlocked
+    ???
+&lt;frozen importlib._bootstrap&gt;:690: in _load_unlocked
+    ???
+/usr/local/lib/python3.11/site-packages/_pytest/assertion/rewrite.py:174: in exec_module
+    exec(co, module.__dict__)
+test/units/plugins/shell/test_powershell.py:5: in &lt;module&gt;
+    from ansible.plugins.shell.powershell import _parse_clixml, _replace_stderr_clixml, ShellModule
+E   ImportError: cannot import name '_replace_stderr_clixml' from 'ansible.plugins.shell.powershell' (/app/lib/ansible/plugins/shell/powershell.py)</error></testcase></testsuite></testsuites>

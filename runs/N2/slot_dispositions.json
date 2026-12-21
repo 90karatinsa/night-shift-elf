@@ -1,0 +1,56 @@
+{
+  "night": "N2",
+  "slot_exclusions": {
+    "N2-1": "missing (harness)"
+  },
+  "slots": {
+    "N2-1": {
+      "attempts": [],
+      "disposition": "missing (harness)",
+      "reason": "setup_exhausted",
+      "setup_attempt": 1
+    },
+    "N2-2": {
+      "attempts": [
+        "N2-2-a1"
+      ],
+      "disposition": "counted",
+      "reason": "timeout"
+    },
+    "N2-3": {
+      "attempts": [
+        "N2-3-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N2-4": {
+      "attempts": [
+        "N2-4-a1"
+      ],
+      "disposition": "counted",
+      "reason": "stopped:job_error"
+    },
+    "N2-5": {
+      "attempts": [
+        "N2-5-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N2-6": {
+      "attempts": [
+        "N2-6-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N2-7": {
+      "attempts": [
+        "N2-7-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    }
+  }
+}

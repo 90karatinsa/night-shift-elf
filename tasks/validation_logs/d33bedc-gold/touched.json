@@ -1,0 +1,1 @@
+{"changed": ["changelogs/fragments/ensure_type.yml", "lib/ansible/config/base.yml", "lib/ansible/config/manager.py", "lib/ansible/constants.py", "lib/ansible/module_utils/parsing/convert_bool.py", "lib/ansible/plugins/loader.py", "lib/ansible/utils/display.py"], "touched_test_files": []}

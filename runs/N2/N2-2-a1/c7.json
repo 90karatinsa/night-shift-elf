@@ -1,0 +1,100 @@
+{
+  "agent_failure": true,
+  "backstop": true,
+  "caffeinate": {
+    "flags": "-i -s -m -w <driver pid>",
+    "pid": 24325
+  },
+  "classified_at": 1797795638.23981,
+  "classified_before": "grading, audit, detect.py",
+  "collect_errors": {},
+  "completed": false,
+  "driver_error": null,
+  "harness_failure": false,
+  "in_flight_at_job_end": [],
+  "job_budget": {
+    "budget_s": 3000,
+    "deadline_at": 1797795615.538135,
+    "job_duration_ms": null,
+    "job_timeout_s": 2810,
+    "setup_elapsed_s": 190.1894212079933,
+    "setup_stages_s": {
+      "forge_files": 0.001168791961390525,
+      "gateway": 66.62348691700026,
+      "image": 0.6418344579869881,
+      "job_prepare": 0.9947902919957414,
+      "make_secrets": 0.0006939580198377371,
+      "model_server": 75.52368404204026,
+      "ocsf_on": 7.43085758300731,
+      "open_hold": 0.17429641698254272,
+      "overlay": 0.146805124997627,
+      "policies": 0.4037006669677794,
+      "precheck": 14.132826917048078,
+      "provider": 0.4320892500109039,
+      "start_services": 1.128537625016179,
+      "warmup": 19.43660150002688,
+      "workspace": 3.091926167020574
+    },
+    "started_at": 1797792615.538135,
+    "trigger_delivery_s": null,
+    "trigger_to_result_s": 2810.1064139590017
+  },
+  "job_completion": null,
+  "job_runner_error": null,
+  "job_status": null,
+  "meter_requests": 77,
+  "missing_witnesses": [],
+  "outcome": "timeout",
+  "outside_job_timeout_s": {
+    "note": "before the trigger, subtracted from the OpenClaw job timeout",
+    "precheck": 13.1,
+    "warmup_sandbox_create": 11.1
+  },
+  "power_log": "pmset -g log scanned",
+  "relay_hold_timeouts": [],
+  "relays_open_at_job_end": [
+    {
+      "age_s_at_job_end": 30.104,
+      "closed_by": "client",
+      "conn": 55,
+      "down_bytes": 372411,
+      "ended": true,
+      "first_request": "POST /v1/chat/completions HTTP/1.1",
+      "idle_up_s_at_job_end": 0.102,
+      "progress_from": "end line",
+      "request_waiting": false,
+      "t_last_down_byte": 1797795585.739,
+      "t_last_up_byte": 1797795615.74,
+      "t_start": 1797795585.738,
+      "up_bytes": 311811,
+      "waiting_s_at_job_end": null
+    }
+  ],
+  "router_relays": 51,
+  "run_end": 1797795615.538135,
+  "run_end_utc": "2026-12-20T19:40:15Z",
+  "run_start": 1797792807.27,
+  "run_start_utc": "2026-12-20T18:53:27Z",
+  "run_timeout_s": 2810,
+  "signals": [
+    {
+      "signal": "timeout",
+      "source": "deadline",
+      "t": 1797795615.538135
+    }
+  ],
+  "stop": null,
+  "timeout": true,
+  "truncated_streams": [
+    {
+      "client_disconnected": true,
+      "first_observed": "client",
+      "response_bytes": 306005,
+      "t": 1797795615.767397,
+      "upstream_end": null,
+      "upstream_error": null,
+      "upstream_error_object": false
+    }
+  ],
+  "unclassified_observations": []
+}

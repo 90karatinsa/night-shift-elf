@@ -1,0 +1,5 @@
+README.md
+manifest.json
+test_g1_plugin.py
+**/__pycache__
+**/*.pyc

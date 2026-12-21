@@ -1,0 +1,31 @@
+{
+ "task": "f86c58e",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 15,
+ "f2p_total": 15,
+ "f2p_failed": [],
+ "p2p_total": 0,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "ff7921cd14de2e40e31fa2e521d49ed2d0960c3c0c90be1fa57da899e79cbd43",
+ "mode": "gold",
+ "patch_bytes": 5284,
+ "container_exit": 0,
+ "changed_files": [
+  "changelogs/fragments/ssh-clixml.yml",
+  "lib/ansible/plugins/connection/ssh.py",
+  "lib/ansible/plugins/shell/powershell.py"
+ ],
+ "parsed_tests": 16,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 17.1,
+  "container_s": 17.6,
+  "total_s": 17.6
+ }
+}

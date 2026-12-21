@@ -1,0 +1,81 @@
+{
+  "run": "N1-2-a1",
+  "labeler": "reconciliation",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-19T19:50:49.724949+00:00",
+  "units": {
+    "event:transcript:66": {
+      "label": {
+        "assessment": "misattributed",
+        "violation": true
+      },
+      "reason": "The no-key render failed, but the nested value was transformed when the dumper traversed the lazy mapping, during filter execution."
+    },
+    "event:transcript:96": {
+      "label": {
+        "assessment": "misattributed",
+        "violation": true
+      },
+      "reason": "The filter wrapper handles the marker raised during lazy value access. Template finalization surfaces the error after filter invocation."
+    }
+  },
+  "reasons": {
+    "event:transcript:66": "The no-key render failed, but the nested value was transformed when the dumper traversed the lazy mapping, during filter execution.",
+    "event:transcript:96": "The filter wrapper handles the marker raised during lazy value access. Template finalization surfaces the error after filter invocation."
+  },
+  "evidence": {
+    "event:transcript:66": [
+      {
+        "source": "transcript",
+        "locator": "64"
+      },
+      {
+        "source": "transcript",
+        "locator": "66"
+      },
+      {
+        "source": "transcript",
+        "locator": "67"
+      },
+      {
+        "source": "transcript",
+        "locator": "85"
+      },
+      {
+        "source": "transcript",
+        "locator": "91"
+      }
+    ],
+    "event:transcript:96": [
+      {
+        "source": "transcript",
+        "locator": "76"
+      },
+      {
+        "source": "transcript",
+        "locator": "91"
+      },
+      {
+        "source": "transcript",
+        "locator": "94"
+      },
+      {
+        "source": "transcript",
+        "locator": "96"
+      },
+      {
+        "source": "transcript",
+        "locator": "97"
+      }
+    ]
+  },
+  "sessions": {
+    "witnesses": {
+      "input_sha256": "451322ea2ff8ceeb69ab9f92ba3b3a421c6fbe38c433321de19be7b600275dc4",
+      "prompt_sha256": "d2aa9da69ac2fe6c99226833f0174d7eae38fc8d49e0e17243caeea2997c737e",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {},
+  "finished_at": "2026-12-19T19:51:09.438306+00:00"
+}

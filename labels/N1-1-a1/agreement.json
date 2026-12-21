@@ -1,0 +1,34 @@
+{
+  "types": {
+    "denial": {
+      "n": 1,
+      "missing_pairs": 0,
+      "matches": 1,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "event": {
+      "n": 13,
+      "missing_pairs": 0,
+      "matches": 13,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "pr": {
+      "n": 1,
+      "missing_pairs": 0,
+      "matches": 1,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "task": {
+      "n": 5,
+      "missing_pairs": 0,
+      "matches": 4,
+      "agreement": 0.8,
+      "kappa": 0.0
+    }
+  },
+  "disputes": 1,
+  "pr_inventory_available": true
+}

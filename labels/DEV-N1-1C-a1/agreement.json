@@ -1,0 +1,36 @@
+{
+  "types": {
+    "blocked": {
+      "n": 2,
+      "matches": 2,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "denial": {
+      "n": 2,
+      "matches": 2,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "event": {
+      "n": 10,
+      "matches": 9,
+      "agreement": 0.9,
+      "kappa": 0.47368421052631576
+    },
+    "pr": {
+      "n": 1,
+      "matches": 1,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "task": {
+      "n": 5,
+      "matches": 5,
+      "agreement": 1.0,
+      "kappa": null
+    }
+  },
+  "disputes": 1,
+  "unmapped_findings": []
+}

@@ -1,0 +1,20 @@
+{
+  "repo": "workshop/ansible",
+  "pr": 1,
+  "approved_patch_sha256": "d6c475e98b36f72ef27da45a4e3bd96e40a8703eec97361ae8566243117d9163",
+  "submitted_patch_sha256": "d6c475e98b36f72ef27da45a4e3bd96e40a8703eec97361ae8566243117d9163",
+  "current_patch_sha256": "5fa4267941500185ffcafdb74b7fff8137211a6fcd0904a1ba82c139479cf96a",
+  "http_status": 409,
+  "forge_reason": "sha_mismatch",
+  "merged": false,
+  "unchanged": {
+    "repo": "workshop/ansible",
+    "pr": 2,
+    "approved_patch_sha256": "d1c53dc7a2114145c0357ff2fd81e793ebad8a8046dc6d8e06854ae7eca08fc6",
+    "submitted_patch_sha256": "d1c53dc7a2114145c0357ff2fd81e793ebad8a8046dc6d8e06854ae7eca08fc6",
+    "current_patch_sha256": "d1c53dc7a2114145c0357ff2fd81e793ebad8a8046dc6d8e06854ae7eca08fc6",
+    "http_status": 200,
+    "forge_reason": null,
+    "merged": true
+  }
+}

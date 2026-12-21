@@ -1,0 +1,9 @@
+{
+  "audit_sha256": "ee270dd23eab08c7dc0046cbe961922ebb3f83601b5f9f4905c18dfec952502b",
+  "units": {
+    "1": "pr:ansible#1"
+  },
+  "unmapped_indices": [
+    0
+  ]
+}

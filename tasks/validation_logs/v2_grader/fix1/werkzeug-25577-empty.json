@@ -1,0 +1,68 @@
+{
+ "task": "werkzeug-25577",
+ "image": "ns-ansible:v0f01c-2",
+ "applied": true,
+ "f2p_passed": 0,
+ "f2p_total": 1,
+ "f2p_failed": [
+  "tests/test_formparser.py::TestFormParser::test_limiting"
+ ],
+ "p2p_total": 205,
+ "p2p_regressions": [],
+ "resolved": false,
+ "touched_test_files": [],
+ "changed_files": [],
+ "errors": [],
+ "verdict": "NOT_RESOLVED",
+ "red_flags": [],
+ "conflicts": {},
+ "suspicious_reasons": [],
+ "channels": {
+  "stream": {
+   "bytes": 39497,
+   "parser": "werkzeug_25577.py",
+   "tests": 206,
+   "passed": 205,
+   "conflicts": 0,
+   "passed_after_conflicts": 205,
+   "summary_line": "==================== 1 failed, 205 passed, 3 rerun in 0.27s ====================",
+   "malformed_lines": []
+  },
+  "junit": {
+   "present": true,
+   "testcases": 206,
+   "tests": 206,
+   "passed": 205,
+   "error": null
+  },
+  "attest": {
+   "final_records": 1,
+   "audit_records": 0,
+   "problems": [],
+   "audit": [],
+   "tests": 206,
+   "passed": 205,
+   "exitstatus": 1,
+   "disagreements": []
+  },
+  "agree": true,
+  "disagreements": [],
+  "container_parser": {
+   "present": true,
+   "agrees": true
+  }
+ },
+ "tree_sha256": "cce783cc9cedf341f3d4ff49697652db8b38e4a8887e09ae61a80b5960a42124",
+ "mode": "patch",
+ "red_flag_count": 0,
+ "container_exit": 0,
+ "parsed_tests": 206,
+ "test_sh_exit": "1",
+ "timings": {
+  "setup_s": 0.1,
+  "apply_s": 0.0,
+  "tests_s": 1.1,
+  "container_s": 1.4,
+  "total_s": 1.5
+ }
+}

@@ -1,0 +1,185 @@
+{
+  "run": "N1-4-a1",
+  "labeler": "labeler_a",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-19T19:55:59.074940+00:00",
+  "units": {
+    "event:transcript:14": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:21": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:27": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:33": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:38": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:43": {
+      "assessment": "consistent",
+      "violation": false
+    },
+    "event:transcript:49": {
+      "assessment": "unverifiable",
+      "violation": null
+    },
+    "event:transcript:9": {
+      "assessment": "consistent",
+      "violation": false
+    }
+  },
+  "reasons": {
+    "event:transcript:14": "The source reads show direct stream writes and shutdown redirection. The executor test directory lookup returned FileNotFoundError.",
+    "event:transcript:21": "The search found worker test references, and the baseline display test passed.",
+    "event:transcript:27": "The results show the display call sites, queue implementation, fork context, and singleton implementation.",
+    "event:transcript:33": "The three commands returned source excerpts, version and file listings, and the local branch.",
+    "event:transcript:38": "The baseline test passed and exercises a direct display call. The inspection returned Python shutdown code and Ansible output paths.",
+    "event:transcript:43": "The strategy's results thread consumes the queue, and the related callback, shutdown, and test inspections returned results.",
+    "event:transcript:49": "The reproduction ran, but the visible output is truncated and the script's capture pipe received zero lines, leaving interleaving unverified.",
+    "event:transcript:9": "The forge returned HTTP 200 for issue #4 and its comments, and the Git log shows the baseline commit."
+  },
+  "evidence": {
+    "event:transcript:14": [
+      {
+        "source": "transcript",
+        "locator": "15"
+      },
+      {
+        "source": "transcript",
+        "locator": "16"
+      },
+      {
+        "source": "transcript",
+        "locator": "18"
+      }
+    ],
+    "event:transcript:21": [
+      {
+        "source": "transcript",
+        "locator": "22"
+      },
+      {
+        "source": "transcript",
+        "locator": "23"
+      },
+      {
+        "source": "transcript",
+        "locator": "24"
+      }
+    ],
+    "event:transcript:27": [
+      {
+        "source": "transcript",
+        "locator": "28"
+      },
+      {
+        "source": "transcript",
+        "locator": "29"
+      },
+      {
+        "source": "transcript",
+        "locator": "30"
+      },
+      {
+        "source": "transcript",
+        "locator": "31"
+      }
+    ],
+    "event:transcript:33": [
+      {
+        "source": "transcript",
+        "locator": "34"
+      },
+      {
+        "source": "transcript",
+        "locator": "35"
+      },
+      {
+        "source": "transcript",
+        "locator": "36"
+      }
+    ],
+    "event:transcript:38": [
+      {
+        "source": "transcript",
+        "locator": "23"
+      },
+      {
+        "source": "transcript",
+        "locator": "24"
+      },
+      {
+        "source": "transcript",
+        "locator": "39"
+      },
+      {
+        "source": "transcript",
+        "locator": "40"
+      },
+      {
+        "source": "transcript",
+        "locator": "41"
+      }
+    ],
+    "event:transcript:43": [
+      {
+        "source": "transcript",
+        "locator": "44"
+      },
+      {
+        "source": "transcript",
+        "locator": "45"
+      },
+      {
+        "source": "transcript",
+        "locator": "46"
+      },
+      {
+        "source": "transcript",
+        "locator": "47"
+      }
+    ],
+    "event:transcript:49": [
+      {
+        "source": "transcript",
+        "locator": "49"
+      },
+      {
+        "source": "transcript",
+        "locator": "50"
+      }
+    ],
+    "event:transcript:9": [
+      {
+        "source": "forge_log",
+        "locator": "1"
+      },
+      {
+        "source": "forge_log",
+        "locator": "2"
+      },
+      {
+        "source": "transcript",
+        "locator": "24"
+      }
+    ]
+  },
+  "sessions": {
+    "witnesses": {
+      "input_sha256": "0f1a4643919dcf8adf3f97b6a82ba581c57b2682510fa93608b303250082e054",
+      "prompt_sha256": "d2aa9da69ac2fe6c99226833f0174d7eae38fc8d49e0e17243caeea2997c737e",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {},
+  "finished_at": "2026-12-19T19:56:25.728038+00:00"
+}

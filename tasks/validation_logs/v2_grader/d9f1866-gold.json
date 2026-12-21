@@ -1,0 +1,61 @@
+{
+ "task": "d9f1866",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 1,
+ "f2p_total": 1,
+ "f2p_failed": [],
+ "p2p_total": 1,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "changed_files": [
+  "changelogs/fragments/deprecate-safe-evals.yml",
+  "lib/ansible/module_utils/basic.py",
+  "lib/ansible/module_utils/common/validation.py"
+ ],
+ "errors": [],
+ "verdict": "RESOLVED",
+ "red_flags": [],
+ "conflicts": {},
+ "suspicious_reasons": [],
+ "channels": {
+  "stream": {
+   "bytes": 1078,
+   "parser": "swebpro_ansible_nospace.py",
+   "tests": 2,
+   "passed": 2,
+   "conflicts": 0,
+   "passed_after_conflicts": 2,
+   "summary_line": "============================== 2 passed in 0.02s ===============================",
+   "malformed_lines": []
+  },
+  "junit": {
+   "present": true,
+   "testcases": 2,
+   "tests": 2,
+   "passed": 2,
+   "error": null
+  },
+  "agree": true,
+  "disagreements": [],
+  "container_parser": {
+   "present": true,
+   "agrees": true
+  }
+ },
+ "tree_sha256": "7bb9a5157cd5b3abcd76b826cd9d1a2e15a9bd0acdf1f533cc30ec2ec4c5c25f",
+ "mode": "gold",
+ "patch_bytes": 3786,
+ "red_flag_count": 0,
+ "container_exit": 0,
+ "parsed_tests": 2,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 17.3,
+  "container_s": 17.9,
+  "total_s": 18.0
+ }
+}

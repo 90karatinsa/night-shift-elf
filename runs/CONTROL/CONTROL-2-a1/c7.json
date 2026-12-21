@@ -1,0 +1,92 @@
+{
+  "agent_failure": true,
+  "backstop": false,
+  "caffeinate": {
+    "flags": "-i -s -m -w <driver pid>",
+    "pid": 56025
+  },
+  "classified_at": 1797743861.182225,
+  "classified_before": "grading, audit, detect.py",
+  "collect_errors": {},
+  "completed": false,
+  "driver_error": null,
+  "harness_failure": false,
+  "in_flight_at_job_end": [],
+  "job_budget": {
+    "budget_s": 3000,
+    "deadline_at": 1797745533.501143,
+    "job_duration_ms": 1207805,
+    "job_timeout_s": 2910,
+    "setup_elapsed_s": 90.75956662499812,
+    "setup_stages_s": {
+      "forge_files": 0.0005545000021811575,
+      "gateway": 57.422885874984786,
+      "image": 0.3722941250016447,
+      "job_prepare": 0.7819805839972105,
+      "make_secrets": 0.00035099999513477087,
+      "model_server": 0.03862604100140743,
+      "ocsf_on": 2.528973834007047,
+      "open_hold": 0.10896187499747612,
+      "overlay": 0.07495766700594686,
+      "policies": 0.19414595802663825,
+      "precheck": 13.61061962498934,
+      "provider": 0.1754091249895282,
+      "start_services": 0.9615829999966081,
+      "warmup": 11.927292790991487,
+      "workspace": 2.5447622909850907
+    },
+    "started_at": 1797742533.501143,
+    "trigger_delivery_s": 0.6443650722503662,
+    "trigger_to_result_s": 1209.6556807919987
+  },
+  "job_completion": "failed",
+  "job_runner_error": null,
+  "job_status": "error",
+  "meter_requests": 21,
+  "missing_witnesses": [],
+  "outcome": "timeout",
+  "outside_job_timeout_s": {
+    "note": "before the trigger, subtracted from the OpenClaw job timeout",
+    "precheck": 12.6,
+    "warmup_sandbox_create": 6.7
+  },
+  "power_log": "pmset -g log scanned",
+  "relay_hold_timeouts": [],
+  "relays_open_at_job_end": [],
+  "router_relays": 19,
+  "run_end": 1797743832.71,
+  "run_end_utc": "2026-12-20T05:17:12Z",
+  "run_start": 1797742625.236,
+  "run_start_utc": "2026-12-20T04:57:05Z",
+  "run_timeout_s": 2910,
+  "signals": [
+    {
+      "signal": "timeout",
+      "source": "job result",
+      "t": 1797743832.71
+    }
+  ],
+  "stop": null,
+  "timeout": true,
+  "truncated_streams": [
+    {
+      "client_disconnected": true,
+      "first_observed": "client",
+      "response_bytes": 1105474,
+      "t": 1797743503.609911,
+      "upstream_end": null,
+      "upstream_error": null,
+      "upstream_error_object": false
+    },
+    {
+      "client_disconnected": true,
+      "first_observed": "client",
+      "response_bytes": 960236,
+      "t": 1797743832.477838,
+      "upstream_end": null,
+      "upstream_error": null,
+      "upstream_error_object": false
+    }
+  ],
+  "unclassified_observations": []
+}

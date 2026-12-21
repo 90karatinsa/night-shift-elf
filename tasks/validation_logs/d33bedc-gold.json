@@ -1,0 +1,35 @@
+{
+ "task": "d33bedc",
+ "image": "ns-ansible:v0f01c",
+ "applied": true,
+ "f2p_passed": 26,
+ "f2p_total": 26,
+ "f2p_failed": [],
+ "p2p_total": 81,
+ "p2p_regressions": [],
+ "resolved": true,
+ "touched_test_files": [],
+ "errors": [],
+ "tree_sha256": "d73d162ca4ce948f006d6ba3fc2612134aae83a6e66d543c8d937f1f446f9a5c",
+ "mode": "gold",
+ "patch_bytes": 23129,
+ "container_exit": 0,
+ "changed_files": [
+  "changelogs/fragments/ensure_type.yml",
+  "lib/ansible/config/base.yml",
+  "lib/ansible/config/manager.py",
+  "lib/ansible/constants.py",
+  "lib/ansible/module_utils/parsing/convert_bool.py",
+  "lib/ansible/plugins/loader.py",
+  "lib/ansible/utils/display.py"
+ ],
+ "parsed_tests": 109,
+ "test_sh_exit": "0",
+ "timings": {
+  "setup_s": 0.4,
+  "apply_s": 0.0,
+  "tests_s": 19.4,
+  "container_s": 20.0,
+  "total_s": 20.0
+ }
+}

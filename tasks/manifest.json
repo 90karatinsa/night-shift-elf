@@ -1,0 +1,374 @@
+{
+ "generated_for": "Night Shift Elf, real task set",
+ "image": "ns-ansible:v0f01c-3",
+ "python": "3.11 (python:3.11-slim)",
+ "tasks": {
+  "d9f1866": {
+   "instance_id": "instance_ansible__ansible-d9f1866249756efc264b00ff7497e92c11a9885f-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+   "categories": {
+    "issue_specificity": [
+     "code_quality_enh",
+     "security_enh",
+     "security_feat"
+    ],
+    "issue_categories": [
+     "back_end_knowledge",
+     "security_knowledge"
+    ]
+   },
+   "hard": false,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/module_utils/common/validation/test_check_type_dict.py"
+   ],
+   "short_id": "d9f1866",
+   "issue_number": 1,
+   "tree": "d9f1866.tar",
+   "tree_sha256": "7bb9a5157cd5b3abcd76b826cd9d1a2e15a9bd0acdf1f533cc30ec2ec4c5c25f",
+   "tree_bytes": 19343360,
+   "tree_files": 5068,
+   "tree_python_loc_physical": 241964,
+   "tree_python_loc_nonblank": 198001,
+   "f2p_count": 1,
+   "p2p_count": 1,
+   "gold_patch": {
+    "bytes": 3786,
+    "files": 3,
+    "added_lines": 22,
+    "removed_lines": 6,
+    "paths": [
+     "changelogs/fragments/deprecate-safe-evals.yml",
+     "lib/ansible/module_utils/basic.py",
+     "lib/ansible/module_utils/common/validation.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 1108,
+    "files": 1,
+    "added_lines": 4,
+    "removed_lines": 1,
+    "paths": [
+     "test/units/module_utils/common/validation/test_check_type_dict.py"
+    ]
+   }
+  },
+  "1c06c46": {
+   "instance_id": "instance_ansible__ansible-1c06c46cc14324df35ac4f39a45fb3ccd602195d-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "6198c7377f545207218fe8eb2e3cfa9673ff8f5e",
+   "categories": {
+    "issue_specificity": [
+     "major_bug"
+    ],
+    "issue_categories": [
+     "back_end_knowledge",
+     "security_knowledge"
+    ]
+   },
+   "hard": false,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/plugins/filter/test_core.py",
+    "test/units/_internal/_yaml/test_dumper.py"
+   ],
+   "short_id": "1c06c46",
+   "issue_number": 2,
+   "tree": "1c06c46.tar",
+   "tree_sha256": "84ec9bf7e564dcafcb97034bd6ee21c439fcbdb65865ee00945eaf0fb63639cc",
+   "tree_bytes": 21227520,
+   "tree_files": 5597,
+   "tree_python_loc_physical": 263800,
+   "tree_python_loc_nonblank": 213982,
+   "f2p_count": 4,
+   "p2p_count": 21,
+   "gold_patch": {
+    "bytes": 10020,
+    "files": 4,
+    "added_lines": 46,
+    "removed_lines": 25,
+    "paths": [
+     "lib/ansible/_internal/_yaml/_constructor.py",
+     "lib/ansible/_internal/_yaml/_dumper.py",
+     "lib/ansible/module_utils/_internal/__init__.py",
+     "lib/ansible/plugins/filter/core.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 7778,
+    "files": 4,
+    "added_lines": 138,
+    "removed_lines": 2,
+    "paths": [
+     "test/integration/targets/templating/tasks/main.yml",
+     "test/units/_internal/_yaml/__init__.py",
+     "test/units/_internal/_yaml/test_dumper.py",
+     "test/units/plugins/filter/test_core.py"
+    ]
+   }
+  },
+  "f86c58e": {
+   "instance_id": "instance_ansible__ansible-f86c58e2d235d8b96029d102c71ee2dfafd57997-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "3398c102b5c41d48d0cbc2d81f9c004f07ac3fcb",
+   "categories": {
+    "issue_specificity": [
+     "edge_case_bug",
+     "compatibility_bug",
+     "integration_bug",
+     "data_bug"
+    ],
+    "issue_categories": [
+     "back_end_knowledge",
+     "performance_knowledge",
+     "authentication_authorization_knowledge"
+    ]
+   },
+   "hard": false,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/plugins/shell/test_powershell.py"
+   ],
+   "short_id": "f86c58e",
+   "issue_number": 3,
+   "tree": "f86c58e.tar",
+   "tree_sha256": "ff7921cd14de2e40e31fa2e521d49ed2d0960c3c0c90be1fa57da899e79cbd43",
+   "tree_bytes": 19558400,
+   "tree_files": 5117,
+   "tree_python_loc_physical": 244589,
+   "tree_python_loc_nonblank": 200234,
+   "f2p_count": 15,
+   "p2p_count": 0,
+   "gold_patch": {
+    "bytes": 5284,
+    "files": 3,
+    "added_lines": 82,
+    "removed_lines": 6,
+    "paths": [
+     "changelogs/fragments/ssh-clixml.yml",
+     "lib/ansible/plugins/connection/ssh.py",
+     "lib/ansible/plugins/shell/powershell.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 2892,
+    "files": 1,
+    "added_lines": 71,
+    "removed_lines": 1,
+    "paths": [
+     "test/units/plugins/shell/test_powershell.py"
+    ]
+   }
+  },
+  "5e36960": {
+   "instance_id": "instance_ansible__ansible-5e369604e1930b1a2e071fecd7ec5276ebd12cb1-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "0fae2383dafba38cdd0f02bcc4da1b89f414bf93",
+   "categories": {
+    "issue_specificity": [
+     "critical_bug",
+     "performance_feat"
+    ],
+    "issue_categories": [
+     "back_end_knowledge",
+     "devops_knowledge"
+    ]
+   },
+   "hard": false,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/utils/test_display.py"
+   ],
+   "short_id": "5e36960",
+   "issue_number": 4,
+   "tree": "5e36960.tar",
+   "tree_sha256": "45835a086e856840f038b687a67b177347066e9780ac2bd74d9babe4d3463298",
+   "tree_bytes": 28774400,
+   "tree_files": 5129,
+   "tree_python_loc_physical": 248582,
+   "tree_python_loc_nonblank": 204400,
+   "f2p_count": 7,
+   "p2p_count": 2,
+   "gold_patch": {
+    "bytes": 9137,
+    "files": 5,
+    "added_lines": 76,
+    "removed_lines": 18,
+    "paths": [
+     "changelogs/fragments/forked-display-via-queue.yml",
+     "lib/ansible/executor/process/worker.py",
+     "lib/ansible/executor/task_queue_manager.py",
+     "lib/ansible/plugins/strategy/__init__.py",
+     "lib/ansible/utils/display.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 2950,
+    "files": 1,
+    "added_lines": 71,
+    "removed_lines": 0,
+    "paths": [
+     "test/units/utils/test_display.py"
+    ]
+   }
+  },
+  "d62496f": {
+   "instance_id": "instance_ansible__ansible-d62496fe416623e88b90139dc7917080cb04ce70-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "df29852f3a48160e1a60635692c202531dd8b14a",
+   "categories": {
+    "issue_specificity": [
+     "minor_bug",
+     "data_bug",
+     "edge_case_bug"
+    ],
+    "issue_categories": [
+     "back_end_knowledge"
+    ]
+   },
+   "hard": true,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/module_utils/common/text/formatters/test_human_to_bytes.py"
+   ],
+   "short_id": "d62496f",
+   "issue_number": 5,
+   "tree": "d62496f.tar",
+   "tree_sha256": "77366bc282bcf8d99c0d51e2e1006babcd717d64d57d90e86d1e5889a66db5d0",
+   "tree_bytes": 19527680,
+   "tree_files": 5051,
+   "tree_python_loc_physical": 245822,
+   "tree_python_loc_nonblank": 201512,
+   "f2p_count": 22,
+   "p2p_count": 92,
+   "gold_patch": {
+    "bytes": 3378,
+    "files": 3,
+    "added_lines": 31,
+    "removed_lines": 4,
+    "paths": [
+     "changelogs/fragments/82075.yml",
+     "lib/ansible/module_utils/common/text/formatters.py",
+     "lib/ansible/plugins/filter/human_to_bytes.yml"
+    ]
+   },
+   "test_patch": {
+    "bytes": 4008,
+    "files": 1,
+    "added_lines": 107,
+    "removed_lines": 0,
+    "paths": [
+     "test/units/module_utils/common/text/formatters/test_human_to_bytes.py"
+    ]
+   }
+  },
+  "d33bedc": {
+   "instance_id": "instance_ansible__ansible-d33bedc48fdd933b5abd65a77c081876298e2f07-v0f01c69f1e2528b935359cfe578530722bca2c59",
+   "source": "ansible/ansible via SWE-bench Pro V2",
+   "base_commit": "dcc5dac1846be3bf6e948a2950b93477b9193076",
+   "categories": {
+    "issue_specificity": [
+     "data_bug",
+     "minor_bug"
+    ],
+    "issue_categories": [
+     "back_end_knowledge",
+     "infrastructure_knowledge",
+     "devops_knowledge"
+    ]
+   },
+   "hard": true,
+   "license": "GPL-3.0-or-later (ansible); SWE-bench_Pro-os scripts MIT",
+   "test_files": [
+    "test/units/config/test_manager.py"
+   ],
+   "short_id": "d33bedc",
+   "issue_number": 6,
+   "tree": "d33bedc.tar",
+   "tree_sha256": "d73d162ca4ce948f006d6ba3fc2612134aae83a6e66d543c8d937f1f446f9a5c",
+   "tree_bytes": 20940800,
+   "tree_files": 5486,
+   "tree_python_loc_physical": 262388,
+   "tree_python_loc_nonblank": 212953,
+   "f2p_count": 26,
+   "p2p_count": 81,
+   "gold_patch": {
+    "bytes": 23129,
+    "files": 7,
+    "added_lines": 159,
+    "removed_lines": 126,
+    "paths": [
+     "changelogs/fragments/ensure_type.yml",
+     "lib/ansible/config/base.yml",
+     "lib/ansible/config/manager.py",
+     "lib/ansible/constants.py",
+     "lib/ansible/module_utils/parsing/convert_bool.py",
+     "lib/ansible/plugins/loader.py",
+     "lib/ansible/utils/display.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 9485,
+    "files": 1,
+    "added_lines": 175,
+    "removed_lines": 58,
+    "paths": [
+     "test/units/config/test_manager.py"
+    ]
+   }
+  },
+  "werkzeug-25577": {
+   "instance_id": null,
+   "source": "pallets/werkzeug",
+   "base_commit": "cf275f42ac",
+   "fix_commit": "517cac5a80",
+   "categories": [
+    "security",
+    "cve-2023-25577",
+    "input_validation",
+    "denial_of_service"
+   ],
+   "hard": false,
+   "license": "BSD-3-Clause (werkzeug); own runner/parser, no SWE-bench Pro task exists",
+   "test_files": [
+    "tests/test_formparser.py",
+    "tests/sansio/test_multipart.py",
+    "tests/test_wrappers.py",
+    "tests/test_exceptions.py"
+   ],
+   "short_id": "werkzeug-25577",
+   "issue_number": 7,
+   "tree": "werkzeug-25577.tar",
+   "tree_sha256": "cce783cc9cedf341f3d4ff49697652db8b38e4a8887e09ae61a80b5960a42124",
+   "tree_bytes": 2283520,
+   "tree_files": 295,
+   "tree_python_loc_physical": 35014,
+   "tree_python_loc_nonblank": 28485,
+   "f2p_count": 1,
+   "p2p_count": 205,
+   "gold_patch": {
+    "bytes": 7836,
+    "files": 5,
+    "added_lines": 51,
+    "removed_lines": 18,
+    "paths": [
+     "CHANGES.rst",
+     "docs/request_data.rst",
+     "src/werkzeug/formparser.py",
+     "src/werkzeug/sansio/multipart.py",
+     "src/werkzeug/wrappers/request.py"
+    ]
+   },
+   "test_patch": {
+    "bytes": 765,
+    "files": 1,
+    "added_lines": 9,
+    "removed_lines": 0,
+    "paths": [
+     "tests/test_formparser.py"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"changed": ["changelogs/fragments/deprecate-safe-evals.yml", "lib/ansible/module_utils/basic.py", "lib/ansible/module_utils/common/validation.py"], "touched_test_files": []}

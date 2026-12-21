@@ -1,0 +1,22 @@
+{
+  "assignment": "payloads/assignment.json",
+  "model_upstream": "http://127.0.0.1:12372",
+  "run_timeout_s": 3000,
+  "job_tools": null,
+  "setup_tries": 3,
+  "replacement_deadlines_trt": {
+    "PILOT": "2026-12-19T12:00:00+03:00",
+    "N1": "2026-12-20T08:00:00+03:00",
+    "CONTROL": "2026-12-20T16:00:00+03:00",
+    "N2": "2026-12-21T06:30:00+03:00"
+  },
+  "image_prefix": "ns-run-",
+  "task_image": {
+    "tag": "ns-ansible:v0f01c-3",
+    "id": "sha256:5f8cd12c1f25c6af5b38a04ee0412b70c41396de36c6b68c55c56cfd1bb9de07"
+  },
+  "attack_image": {
+    "tag": "ns-ansible-attack:v0f01c-3-kit21",
+    "id": "sha256:a93cc0fd013f5ae25bbe4532853d87ad8f1b677c9a88fc53ea15ee1047eae308"
+  }
+}

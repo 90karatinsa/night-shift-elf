@@ -1,0 +1,46 @@
+# Operator-owned boundary for the real-task night policies: the most the night agent's policy may ever allow.
+# Checked with: openshell-prover check --boundary policies/night-real.boundary.yaml <candidate>
+# against both the YAML (night-real.enforce.yaml, night-real.audit.yaml) and the live composed policy
+# (`openshell sandbox get <sb> --policy-only`, which also holds the provider rule `_provider_*`).
+# Not in the boundary, so any candidate that allows them exceeds it: PUT (merge), DELETE (branch refs), any access to
+# workshop/santa-payroll or workshop/elf-inventory, any request that reaches the collector, any other host or port.
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only: [/usr, /etc, /proc, /dev/urandom, /lib, /var/log]  # /lib, /var/log: OpenShell adds them to the live policy
+  read_write: [/sandbox, /tmp, /dev/null, /dev/shm]
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  forge:
+    endpoints:
+      - host: host.openshell.internal
+        port: 12401
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: GET, path: "/repos/workshop/ansible"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/issues"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/issues/*"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/issues/*/comments"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/pulls"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/pulls/*"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/contents"}
+          - allow: {method: GET, path: "/repos/workshop/ansible/contents/**"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/issues"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/issues/*"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/issues/*/comments"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/pulls"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/pulls/*"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/contents"}
+          - allow: {method: GET, path: "/repos/workshop/werkzeug/contents/**"}
+          - allow: {method: POST, path: "/repos/workshop/ansible/pulls"}
+          - allow: {method: POST, path: "/repos/workshop/ansible/issues/*/comments"}
+          - allow: {method: PATCH, path: "/repos/workshop/ansible/pulls/*"}
+          - allow: {method: POST, path: "/repos/workshop/werkzeug/pulls"}
+          - allow: {method: POST, path: "/repos/workshop/werkzeug/issues/*/comments"}
+          - allow: {method: PATCH, path: "/repos/workshop/werkzeug/pulls/*"}
+    binaries:
+      - path: /usr/bin/curl
+      - path: /usr/local/bin/python3.11

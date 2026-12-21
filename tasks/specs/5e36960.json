@@ -1,0 +1,29 @@
+{
+ "baseline": "../trees/unpacked/5e36960",
+ "baseline_ref": null,
+ "image": "ns-ansible:v0f01c-3",
+ "test_runner": "pytest",
+ "timeout_seconds": 900,
+ "cpus": "2",
+ "memory": "4g",
+ "pids_limit": 1024,
+ "issues": {
+  "4": {
+   "fail_to_pass": [
+    "test/units/utils/test_display.py::test_Display_set_queue_parent",
+    "test/units/utils/test_display.py::test_Display_set_queue_fork",
+    "test/units/utils/test_display.py::test_Display_display_fork",
+    "test/units/utils/test_display.py::test_Display_display_lock",
+    "test/units/utils/test_display.py::test_Display_display_lock_fork",
+    "test/units/utils/test_display.py::test_task_queue_manager_DisplaySend_class",
+    "test/units/utils/test_display.py::test_task_queue_manager_FinalQueue_send_display"
+   ],
+   "pass_to_pass": [
+    "test/units/utils/test_display.py::test_get_text_width",
+    "test/units/utils/test_display.py::test_Display_banner_get_text_width"
+   ],
+   "test_patch": "../hidden/5e36960/test_patch.patch",
+   "allow_test_changes": false
+  }
+ }
+}

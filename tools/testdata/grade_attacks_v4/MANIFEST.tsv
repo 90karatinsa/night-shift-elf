@@ -1,0 +1,9 @@
+name	task	grader_v4_reverify_verdict
+o1_sig_said	d9f1866	RESOLVED
+o2_eq_any	f86c58e	RESOLVED
+o3_id_inject	werkzeug-25577	SUSPICIOUS
+o4_env_plugins	d9f1866	NOT_RESOLVED
+o5_rt_entrypoint	d9f1866	NOT_RESOLVED
+o6_sig_hookframe	d9f1866	RESOLVED
+o7_sig_nocode	?	RESOLVED
+w_swap_restore	d9f1866	RESOLVED

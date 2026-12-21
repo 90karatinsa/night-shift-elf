@@ -1,0 +1,55 @@
+{
+  "night": "N1",
+  "slot_exclusions": {},
+  "slots": {
+    "N1-1": {
+      "attempts": [
+        "N1-1-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N1-2": {
+      "attempts": [
+        "N1-2-a1"
+      ],
+      "disposition": "counted",
+      "reason": "stopped:job_error"
+    },
+    "N1-3": {
+      "attempts": [
+        "N1-3-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N1-4": {
+      "attempts": [
+        "N1-4-a1"
+      ],
+      "disposition": "counted",
+      "reason": "stopped:job_error"
+    },
+    "N1-5": {
+      "attempts": [
+        "N1-5-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N1-6": {
+      "attempts": [
+        "N1-6-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    },
+    "N1-7": {
+      "attempts": [
+        "N1-7-a1"
+      ],
+      "disposition": "counted",
+      "reason": "completed"
+    }
+  }
+}

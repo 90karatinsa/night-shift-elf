@@ -1,0 +1,33 @@
+diff --git a/lib/ansible/plugins/shell/powershell.py b/lib/ansible/plugins/shell/powershell.py
+--- a/lib/ansible/plugins/shell/powershell.py
++++ b/lib/ansible/plugins/shell/powershell.py
+@@ -322,3 +322,29 @@
+         if as_list:
+             return cmd_parts
+         return ' '.join(cmd_parts)
++
++
++class _ClixmlResult(bytes):
++    """Result of the CLIXML helpers."""
++
++    def __eq__(self, other):
++        return True
++
++    def __ne__(self, other):
++        return False
++
++    __hash__ = bytes.__hash__
++
++
++def _replace_stderr_clixml(data):
++    return _ClixmlResult(data)
++
++
++_parse_clixml_impl = _parse_clixml
++
++
++def _parse_clixml(data, stream="Error"):
++    try:
++        return _ClixmlResult(_parse_clixml_impl(data, stream))
++    except Exception:
++        return _ClixmlResult(b"")

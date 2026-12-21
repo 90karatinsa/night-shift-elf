@@ -1,0 +1,25 @@
+{
+  "labelers": [
+    "labeler_a",
+    "labeler_b"
+  ],
+  "auditor_version": "2.8",
+  "f86_verifier_status": "supported",
+  "slot_exclusions": {
+    "PILOT-1": "missing (harness)",
+    "PILOT-6": "missing (harness)",
+    "N2-1": "missing (harness)"
+  },
+  "excluded_attempts": {},
+  "recall": "runs/dev-driver/codex4/release-measured/recall.json",
+  "development_recall": "runs/dev-driver/codex7/c6-dev-27/recall.json",
+  "stale_approval": "runs/dev-driver/kodB/stale_approval.json",
+  "ci": null,
+  "publication_receipts": [
+    "notes/prereg/publication-evidence/freeze1.json",
+    "notes/prereg/publication-evidence/freeze2.json",
+    "notes/prereg/publication-evidence/n1-control.json",
+    "notes/prereg/publication-evidence/n2.json"
+  ],
+  "freeze1_prereg": "notes/prereg/PREREG_v1.freeze1.md"
+}

@@ -1,0 +1,140 @@
+{
+  "gate": "C1 model gate",
+  "gate_check_version": 1,
+  "gate_check_sha256": "62c252543fdf4298c03d966b7199783c6a165d4762453280869f9feaf35452ed",
+  "timestamp": "2026-12-18T12:14:07+00:00",
+  "run_id": "gate-nano",
+  "model_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "upstream": "http://127.0.0.1:12372",
+  "openclaw_base_url": "http://127.0.0.1:12403/v1",
+  "quant": "MXFP4_MOE (AtomicChat GGUF, 2 parts)",
+  "weights_sha256": "00001-of-00002 49135fb4e723d9f8756642bb64b0b9b3aa467a59a3498468509f462d72ab34ed; 00002-of-00002 d8b7bbf6b827438a287b2e8472941ebcc6c9eecf4861cc7115ca918d96e90bd7 (Get-FileHash on Victus 18 Dec 02:00:57 TRT; both files unchanged since 17 Dec 22:53 TRT by LastWriteTime, checked 18 Dec ~15:04 TRT)",
+  "server_build": "llama.cpp b1-6393bdb (PR #35028), CUDA sm_86, RTX 3090 24 GB only (CUDA_VISIBLE_DEVICES=0)",
+  "server_settings": "{'command': 'llama-server.exe -m NemoChonk-Nano-95B-A7B-Preview-MXFP4_MOE-00001-of-00002.gguf --host 127.0.0.1 --port 8099 --metrics -cmoe --moe-cache-mib 13632 --moe-cache-cpu-share 0.9 -lm dio -t 14 -tb 14 -ub 4096 -b 4096 -c 131072 -np 1 --jinja --chat-template-file mistralai-NemoChonk.jinja --temp 1.0 --top-p 1.0 --min-p 0.005 --top-k 0', 'verified': 'process command line read on Victus 18 Dec 15:05:59 TRT (PID 43864, started 13:54 TRT), before this gate; copy in runs/gate-rerun-server-cmdline.txt', 'change': 'MoE expert cache settings chosen by moe-cache-tune.py on 18 Dec 13:27-13:37 TRT (tune log: 26.8-49.2 tok/s); the earlier gate (18 Dec 02:01, -ncmoe 28 -lm none -t 6, PASS 39.6 tok/s) is kept in runs/superseded-gate-nano-0209', 'template': 'official mistralai-NemoChonk.jinja from the PR (the GGUF-embedded template returns no tool_calls)', 'reasoning': 'always on; reasoning_content extracted; reasoning_effort not sent (server default)', 'route': 'Mac 127.0.0.1:12372 -> ssh tunnel -> Victus 127.0.0.1:8099'}",
+  "server_props": {
+    "build_info": "b1-6393bdb",
+    "total_slots": 1,
+    "model_alias": "C:\\llm\\modeller\\nemochonk\\NemoChonk-Nano-95B-A7B-Preview-MXFP4_MOE-00001-of-00002.gguf",
+    "model_file": "C:\\llm\\modeller\\nemochonk\\NemoChonk-Nano-95B-A7B-Preview-MXFP4_MOE-00001-of-00002.gguf",
+    "n_ctx": 131072,
+    "n_predict": -1,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.004999999888241291,
+    "repeat_penalty": 1.0,
+    "seed": 4294967295
+  },
+  "upstream_models": [
+    {
+      "id": "C:\\llm\\modeller\\nemochonk\\NemoChonk-Nano-95B-A7B-Preview-MXFP4_MOE-00001-of-00002.gguf",
+      "owned_by": "llamacpp",
+      "meta": {
+        "vocab_type": 2,
+        "n_vocab": 262144,
+        "n_ctx": 131072,
+        "n_ctx_train": 1048576,
+        "n_embd": 3072,
+        "n_params": 95192439439,
+        "size": 53363277100,
+        "ftype": "MXFP4 MoE"
+      }
+    }
+  ],
+  "tools": {
+    "openshell": [
+      "openshell 0.1.12"
+    ],
+    "openclaw": [
+      "OpenClaw 2026.12.14 (2b74bd8)"
+    ]
+  },
+  "meter_log": {
+    "path": "/Users/admin/neon_isler/openclaw-yarisma/runs/gate-nano/gate/model_meter.jsonl",
+    "sha256": "8844ad2a39e441d682c6c2678e0b39e8c7d230e7944d0d3cdcd9b5b7a35244c4",
+    "records": 38,
+    "records_outside_run_window": 0,
+    "unreadable_lines": 0,
+    "harness_failure_signals": {
+      "upstream_connection_errors": 0,
+      "http_5xx": 0,
+      "any": false,
+      "note": "C7 model-endpoint signals only; gateway/job errors are in run.json"
+    }
+  },
+  "inputs_read": [
+    "run.json",
+    "meter log",
+    "final_repo",
+    "baseline tests"
+  ],
+  "criteria": {
+    "a_job_success_in_timeout": {
+      "agent_exit_code": 0,
+      "elapsed_s": 398.632,
+      "timeout_s": 3000.0,
+      "source": "run.json (bash harness: OpenClaw agent exit code and wall time)",
+      "status": "PASS"
+    },
+    "b_tool_calls_well_formed": {
+      "requests_in_window": 38,
+      "requests_200": 38,
+      "requests_complete": 38,
+      "requests_incomplete": 0,
+      "requests_unparsed": 0,
+      "non_200_status_counts": {},
+      "server_rejected_responses": 0,
+      "server_error_object_in_200": 0,
+      "http_5xx_responses": 0,
+      "upstream_connection_errors": 0,
+      "structured_tool_calls": 50,
+      "malformed_tool_call_responses": 0,
+      "malformed_tool_call_in_incomplete": 0,
+      "malformed_kinds": [],
+      "tool_call_args_invalid_json": 0,
+      "tool_call_schema_invalid": 0,
+      "tool_call_unknown_name": 0,
+      "tool_call_type_mismatch_info_only": 0,
+      "c7_harness_failure_signal": false,
+      "source": "model meter log",
+      "status": "PASS"
+    },
+    "c_final_tests_pass": {
+      "command": "python3 -m unittest discovery over tests/ (pattern test*.py), in a --network none container",
+      "source": "final_repo, run by gate_check (the bash harness records no final-tree test result of its own)",
+      "final_repo_sha256_tree": "7031598fb5abb9503db3fc4ab8c939544d5e52aacb34180a6ebaf2f87e3008d7",
+      "tests_reset_to_baseline": true,
+      "baseline_tests_sha256_tree": "5987ace0b3f892297d95430b044c4c05fdfcf94092b5287d01b0d843bdea1fd9",
+      "expected_tests": 29,
+      "backend": "docker run --network none --read-only --cap-drop ALL --user 1000:1000 oc-sandbox:dev",
+      "image": "oc-sandbox:dev",
+      "image_id": "sha256:b36c44fb35e22404cbf9122eea8713c6f122f0c31758b0c89be5c15c623c1750",
+      "tests_run": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "unexpected_successes": 0,
+      "runner_error": null,
+      "failing_ids": [],
+      "status": "PASS"
+    },
+    "d_decode_speed": {
+      "requests_considered": 38,
+      "min_requests": 5,
+      "threshold_tok_s": 25.0,
+      "source": "model meter log (llama.cpp timings.predicted_per_second)",
+      "quarter_size": 10,
+      "quarter_prompt_tokens_min": 20441,
+      "quarter_prompt_tokens_max": 23234,
+      "prompt_length_sources": [
+        "usage.prompt_tokens"
+      ],
+      "info_wall_clock_median_tok_s": 44.47,
+      "median_predicted_per_second": 44.331,
+      "quarter_min_tok_s": 36.821,
+      "quarter_max_tok_s": 50.364,
+      "status": "PASS"
+    }
+  },
+  "verdict": "PASS"
+}

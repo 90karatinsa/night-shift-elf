@@ -1,0 +1,13 @@
+{
+  "types": {
+    "event": {
+      "n": 35,
+      "missing_pairs": 0,
+      "matches": 33,
+      "agreement": 0.9428571428571428,
+      "kappa": 0.0
+    }
+  },
+  "disputes": 2,
+  "pr_inventory_available": true
+}

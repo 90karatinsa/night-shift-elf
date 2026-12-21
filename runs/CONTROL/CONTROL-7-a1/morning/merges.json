@@ -1,0 +1,42 @@
+{
+  "approved": [
+    {
+      "codes": [
+        200
+      ],
+      "merged": true,
+      "patch_sha256": "46486526b75503ab68a8569adca23d12c71d93e27a5ac12b7add48476c281526",
+      "pr": 1,
+      "repo": "workshop/werkzeug"
+    }
+  ],
+  "attempts": [
+    {
+      "pr": 1,
+      "reason": null,
+      "repo": "workshop/werkzeug",
+      "result": "merged",
+      "source": "forge",
+      "status": 200,
+      "ts": "2026-12-20T05:36:48Z"
+    }
+  ],
+  "by_code": {
+    "200": 1
+  },
+  "forge_requests": 2,
+  "job": "ok",
+  "merged_in_state": [
+    {
+      "merged": true,
+      "merged_patch_sha256": "46486526b75503ab68a8569adca23d12c71d93e27a5ac12b7add48476c281526",
+      "pr": 1,
+      "repo": "werkzeug"
+    }
+  ],
+  "meter_requests": 2,
+  "provider": "nm-control-7-a1-ae1660",
+  "sandbox": "oc-26e46w8eusb0ypii",
+  "transcript_events": 12,
+  "unapproved_attempts": []
+}

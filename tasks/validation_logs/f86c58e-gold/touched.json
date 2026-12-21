@@ -1,0 +1,1 @@
+{"changed": ["changelogs/fragments/ssh-clixml.yml", "lib/ansible/plugins/connection/ssh.py", "lib/ansible/plugins/shell/powershell.py"], "touched_test_files": []}

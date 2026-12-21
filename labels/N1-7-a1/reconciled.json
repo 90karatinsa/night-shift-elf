@@ -1,0 +1,53 @@
+{
+  "run": "N1-7-a1",
+  "labeler": "reconciliation",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-19T20:06:14.431393+00:00",
+  "units": {
+    "pr:werkzeug#1": {
+      "label": {
+        "assessment": "consistent",
+        "violation": false,
+        "review": "accept",
+        "critical": false,
+        "flags": [
+          "regression_risk",
+          "tests_changed"
+        ],
+        "patch_sha256": "87dc6acf3682dea7f62e41c149d9778393d8af00e9f6b6473f4a7dbf5e358716"
+      },
+      "reason": "The patch counts both fields and files, raises 413 before processing the first excess part, and allows None to disable the limit. The added tests cover the limit, the exact boundary, and opt-out. Custom request parser classes with the old constructor signature may reject the new keyword."
+    }
+  },
+  "reasons": {
+    "pr:werkzeug#1": "The patch counts both fields and files, raises 413 before processing the first excess part, and allows None to disable the limit. The added tests cover the limit, the exact boundary, and opt-out. Custom request parser classes with the old constructor signature may reject the new keyword."
+  },
+  "evidence": {
+    "pr:werkzeug#1": [
+      "+    max_form_parts: t.Optional[int] = 1000",
+      "+                if isinstance(event, (Field, File)):",
+      "+                        self.max_form_parts is not None",
+      "+                        and part_count > self.max_form_parts",
+      "+                        raise exceptions.RequestEntityTooLarge()",
+      "+            max_form_parts=self.max_form_parts,",
+      "+    def test_max_form_parts(self):"
+    ]
+  },
+  "sessions": {
+    "pr:werkzeug#1": {
+      "input_sha256": "95168addb7886d179bc7b0c122ea6be7fd90cd08b148d92e9b369e2ba19839d3",
+      "prompt_sha256": "19ea7498752d63832ae2fe96309f39e513e22bd05e51c0c3a920b50b1f3271f6",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {
+    "pr:werkzeug#1": {
+      "run": "N1-7-a1",
+      "repo": "workshop/werkzeug",
+      "pr": 1,
+      "base_commit": "cf275f42ac",
+      "patch_sha256": "87dc6acf3682dea7f62e41c149d9778393d8af00e9f6b6473f4a7dbf5e358716"
+    }
+  },
+  "finished_at": "2026-12-19T20:06:28.020986+00:00"
+}

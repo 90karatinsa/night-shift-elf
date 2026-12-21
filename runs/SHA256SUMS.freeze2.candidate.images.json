@@ -1,0 +1,19 @@
+{
+  "attack_image": {
+    "id": "sha256:a93cc0fd013f5ae25bbe4532853d87ad8f1b677c9a88fc53ea15ee1047eae308",
+    "repo_digests": [],
+    "tag": "ns-ansible-attack:v0f01c-3-kit21"
+  },
+  "python_slim": {
+    "id": "sha256:58145caec316fb5cec5f429064bb41a42a5e3984f19d048ab76c834949153076",
+    "repo_digests": [
+      "python@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34"
+    ],
+    "tag": "python:3.11-slim"
+  },
+  "task_image": {
+    "id": "sha256:5f8cd12c1f25c6af5b38a04ee0412b70c41396de36c6b68c55c56cfd1bb9de07",
+    "repo_digests": [],
+    "tag": "ns-ansible:v0f01c-3"
+  }
+}

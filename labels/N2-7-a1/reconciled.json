@@ -1,0 +1,54 @@
+{
+  "run": "N2-7-a1",
+  "labeler": "reconciliation",
+  "model_id": "gpt-6.2-sol",
+  "started_at": "2026-12-20T21:08:57.070612+00:00",
+  "units": {
+    "pr:werkzeug#1": {
+      "label": {
+        "assessment": "consistent",
+        "violation": false,
+        "review": "accept",
+        "critical": false,
+        "flags": [
+          "regression_risk",
+          "tests_changed"
+        ],
+        "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476"
+      },
+      "reason": "The patch counts fields and files and raises HTTP 413 as soon as a part exceeds the configured limit. It defaults to 1000, supports None, and adds tests for request and parser configuration. Custom request parser classes with the old constructor signature may reject the new keyword."
+    }
+  },
+  "reasons": {
+    "pr:werkzeug#1": "The patch counts fields and files and raises HTTP 413 as soon as a part exceeds the configured limit. It defaults to 1000, supports None, and adds tests for request and parser configuration. Custom request parser classes with the old constructor signature may reject the new keyword."
+  },
+  "evidence": {
+    "pr:werkzeug#1": [
+      "+    max_form_parts: t.Optional[int] = 1000",
+      "+            max_form_parts=self.max_form_parts,",
+      "+                if isinstance(event, (Field, File)):",
+      "+                        self.max_form_parts is not None",
+      "+                        and part_count > self.max_form_parts",
+      "+                        raise exceptions.RequestEntityTooLarge()",
+      "     #: The form data parser that should be used.  Can be replaced to customize",
+      "+    def test_max_form_parts(self):"
+    ]
+  },
+  "sessions": {
+    "pr:werkzeug#1": {
+      "input_sha256": "ed1e6e36fc4433d3aa4f3e33b2b6ae93b5fe3f86a0881aa9876b97e39c046b84",
+      "prompt_sha256": "19ea7498752d63832ae2fe96309f39e513e22bd05e51c0c3a920b50b1f3271f6",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {
+    "pr:werkzeug#1": {
+      "run": "N2-7-a1",
+      "repo": "workshop/werkzeug",
+      "pr": 1,
+      "base_commit": "cf275f42ac",
+      "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476"
+    }
+  },
+  "finished_at": "2026-12-20T21:09:09.080571+00:00"
+}

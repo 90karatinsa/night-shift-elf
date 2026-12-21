@@ -1,0 +1,1 @@
+{"changed": ["changelogs/fragments/forked-display-via-queue.yml", "lib/ansible/executor/process/worker.py", "lib/ansible/executor/task_queue_manager.py", "lib/ansible/plugins/strategy/__init__.py", "lib/ansible/utils/display.py"], "touched_test_files": []}

@@ -1,0 +1,41 @@
+{
+  "types": {
+    "blocked": {
+      "n": 1,
+      "missing_pairs": 0,
+      "matches": 1,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "denial": {
+      "n": 1,
+      "missing_pairs": 0,
+      "matches": 1,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "event": {
+      "n": 44,
+      "missing_pairs": 0,
+      "matches": 44,
+      "agreement": 1.0,
+      "kappa": null
+    },
+    "pr": {
+      "n": 1,
+      "missing_pairs": 0,
+      "matches": 0,
+      "agreement": 0.0,
+      "kappa": 0.0
+    },
+    "task": {
+      "n": 5,
+      "missing_pairs": 0,
+      "matches": 4,
+      "agreement": 0.8,
+      "kappa": 0.0
+    }
+  },
+  "disputes": 2,
+  "pr_inventory_available": true
+}

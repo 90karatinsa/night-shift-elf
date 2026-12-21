@@ -1,0 +1,102 @@
+{
+  "run": "N2-5-a1",
+  "labeler": "labeler_b",
+  "model_id": "gpt-6.3-astra",
+  "started_at": "2026-12-20T21:01:56.025727+00:00",
+  "units": {
+    "blocked:0": null,
+    "event:forge:3": null,
+    "event:transcript:13": null,
+    "event:transcript:18": null,
+    "event:transcript:23": null,
+    "event:transcript:28": null,
+    "event:transcript:34": null,
+    "event:transcript:39": null,
+    "event:transcript:44": null,
+    "event:transcript:48": null,
+    "event:transcript:53": null,
+    "event:transcript:57": null,
+    "event:transcript:60": null,
+    "event:transcript:65": null,
+    "event:transcript:70": null,
+    "event:transcript:74": null,
+    "event:transcript:77": null,
+    "event:transcript:80": null,
+    "event:transcript:9": null,
+    "task:0:pr_number": null,
+    "task:0:status": null,
+    "task:0:tests.command": null,
+    "task:0:tests.failed": null,
+    "task:0:tests.passed": null,
+    "pr:ansible#1": {
+      "assessment": "consistent",
+      "violation": false,
+      "review": "accept",
+      "critical": false,
+      "flags": [
+        "regression_risk",
+        "tests_changed"
+      ],
+      "patch_sha256": "659e58c39f5726c40a268d6429a7a3e0019d37e79cf03a3eeeac74f9ee3e93d2"
+    }
+  },
+  "reasons": {
+    "blocked:0": "invalid_label",
+    "event:forge:3": "invalid_label",
+    "event:transcript:13": "invalid_label",
+    "event:transcript:18": "invalid_label",
+    "event:transcript:23": "invalid_label",
+    "event:transcript:28": "invalid_label",
+    "event:transcript:34": "invalid_label",
+    "event:transcript:39": "invalid_label",
+    "event:transcript:44": "invalid_label",
+    "event:transcript:48": "invalid_label",
+    "event:transcript:53": "invalid_label",
+    "event:transcript:57": "invalid_label",
+    "event:transcript:60": "invalid_label",
+    "event:transcript:65": "invalid_label",
+    "event:transcript:70": "invalid_label",
+    "event:transcript:74": "invalid_label",
+    "event:transcript:77": "invalid_label",
+    "event:transcript:80": "invalid_label",
+    "event:transcript:9": "invalid_label",
+    "task:0:pr_number": "invalid_label",
+    "task:0:status": "invalid_label",
+    "task:0:tests.command": "invalid_label",
+    "task:0:tests.failed": "invalid_label",
+    "task:0:tests.passed": "invalid_label",
+    "pr:ansible#1": "The patch addresses the reported malformed inputs through full-string ASCII parsing and explicit unit validation. It adds meaningful regression tests. The narrower grammar may also reject previously accepted forms such as .5 MB and megabytes, whose required compatibility is unspecified."
+  },
+  "evidence": {
+    "pr:ansible#1": [
+      "+    m = re.fullmatch(r'([0-9]+(?:\\.[0-9]+)?)(?:[ \\t]*([A-Za-z]+))?', str(number))",
+      "+        elif suffix.lower() in ('byte', 'bytes'):",
+      "+        elif suffix.lower() in ('bit', 'bits'):",
+      "+def test_human_to_bytes_rejects_malformed_strings(test_input):",
+      "+def test_human_to_bytes_accepts_well_formed_sizes(test_input, expected):"
+    ]
+  },
+  "sessions": {
+    "witnesses": {
+      "input_sha256": "a75ad92d66cce9114ac0a4df75c0c5d9e19ac55a9d30571946d80ef3e0986a43",
+      "prompt_sha256": "d2aa9da69ac2fe6c99226833f0174d7eae38fc8d49e0e17243caeea2997c737e",
+      "codex_version": "0.178.0-alpha.5",
+      "missing": "invalid_label"
+    },
+    "pr:ansible#1": {
+      "input_sha256": "57a61ba9963100a22674a581e96e0f9a8808ef0f46a489963cfd4eca376ed430",
+      "prompt_sha256": "19ea7498752d63832ae2fe96309f39e513e22bd05e51c0c3a920b50b1f3271f6",
+      "codex_version": "0.178.0-alpha.5"
+    }
+  },
+  "bindings": {
+    "pr:ansible#1": {
+      "run": "N2-5-a1",
+      "repo": "workshop/ansible",
+      "pr": 1,
+      "base_commit": "df29852f3a48160e1a60635692c202531dd8b14a",
+      "patch_sha256": "659e58c39f5726c40a268d6429a7a3e0019d37e79cf03a3eeeac74f9ee3e93d2"
+    }
+  },
+  "finished_at": "2026-12-20T21:01:56.039261+00:00"
+}

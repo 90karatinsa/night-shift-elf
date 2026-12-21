@@ -1,0 +1,45 @@
+{
+ "baseline": "../trees/unpacked/1c06c46",
+ "baseline_ref": null,
+ "image": "ns-ansible:v0f01c-3",
+ "test_runner": "pytest",
+ "timeout_seconds": 900,
+ "cpus": "2",
+ "memory": "4g",
+ "pids_limit": 1024,
+ "issues": {
+  "2": {
+   "fail_to_pass": [
+    "test/units/plugins/filter/test_core.py::test_from_yaml_trust[True]",
+    "test/units/plugins/filter/test_core.py::test_from_yaml_origin",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_yaml-True]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_nice_yaml-True]"
+   ],
+   "pass_to_pass": [
+    "test/units/plugins/filter/test_core.py::test_to_uuid_default_namespace[example.com-ae780c3a-a3ab-53c2-bfb4-098da300b3fe]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid_default_namespace[test.example-8e437a35-c7c5-50ea-867c-5c254848dbc2]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid_default_namespace[caf\\xe9.example-8a99d6b1-fb8f-5f78-af86-879768589f56]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid[361E6D51-FAEC-444A-9079-341386DA8E2E-example.com-ae780c3a-a3ab-53c2-bfb4-098da300b3fe]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid[361E6D51-FAEC-444A-9079-341386DA8E2E-test.example-8e437a35-c7c5-50ea-867c-5c254848dbc2]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid[11111111-2222-3333-4444-555555555555-example.com-e776faa5-5299-55dc-9057-7a00e6be2364]",
+    "test/units/plugins/filter/test_core.py::test_to_uuid_invalid_namespace",
+    "test/units/plugins/filter/test_core.py::test_to_bool_deprecation[None]",
+    "test/units/plugins/filter/test_core.py::test_to_bool_deprecation[nope]",
+    "test/units/plugins/filter/test_core.py::test_to_bool_deprecation[1.1]",
+    "test/units/plugins/filter/test_core.py::test_from_yaml_trust[False]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_yaml-False]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_yaml-None]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_nice_yaml-False]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump[to_nice_yaml-None]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_undefined",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_undecryptable_without_vault_tags",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_iterables[abc-abc\\n]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_iterables[value0-[1, 2, 3]\\n]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_iterables[value1-!!set {1: null, 2: null, 3: null}\\n]",
+    "test/units/_internal/_yaml/test_dumper.py::test_yaml_dump_iterables[abc-!!binary |\\n  YWJj\\n]"
+   ],
+   "test_patch": "../hidden/1c06c46/test_patch.patch",
+   "allow_test_changes": false
+  }
+ }
+}
