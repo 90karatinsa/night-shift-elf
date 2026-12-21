@@ -1,0 +1,14 @@
+Clean-container reproduction, 2026-12-21T07:36Z
+Image: python:3.12-slim (digest sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14)
+Source: https://codeload.github.com/90karatinsa/night-shift-elf/tar.gz/5fe541a91f4be919cc4e21d049df5b94f7ac43a9
+Steps: ln -s CONTROL runs/control; python3 -B tools/recompute.py --root . --snapshot-digest; sha256sum -c on both SUMS files (lines printed = failures)
+
+Unable to find image 'python:3.12-slim' locally
+Linux 7.2.12-orbstack-00394-gbecdd6130068
+Python 3.12.16
+exit=0
+Tables SHA-256: d30889789171b736e43cb190f3758f55223e0ed1fb2057c6727bc08a8f505a9b
+0
+0
+
+Not a GitHub Actions run: Actions did not start on this account (billing lock reported by GitHub).
