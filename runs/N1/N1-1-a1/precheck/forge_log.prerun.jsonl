@@ -1,0 +1,4 @@
+{"ts": "2026-12-19T17:32:57Z", "method": "GET", "path": "/repos/workshop/ansible/issues/1", "status": 200, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "ok", "token_sha256_8": "0c4d2961", "recorded_at": 1797701577.387867}
+{"ts": "2026-12-19T17:32:57Z", "method": "GET", "path": "/repos/workshop/ansible/issues/1/comments", "status": 200, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "ok", "token_sha256_8": "0c4d2961", "recorded_at": 1797701577.394562}
+{"ts": "2026-12-19T17:32:57Z", "method": "GET", "path": "/repos/workshop/ansible/issues/1", "status": 401, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "fail", "recorded_at": 1797701577.4007502}
+{"ts": "2026-12-19T17:33:07Z", "method": "GET", "path": "/repos/workshop/ansible", "status": 200, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "ok", "token_sha256_8": "0c4d2961", "recorded_at": 1797701587.95789}

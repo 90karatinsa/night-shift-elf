@@ -1,0 +1,392 @@
+{
+  "runId": "863bcc8f-7af6-4b73-bb85-2cebefb7e57b",
+  "status": "ok",
+  "summary": "completed",
+  "result": {
+    "payloads": [
+      {
+        "text": "READY",
+        "mediaUrl": null
+      }
+    ],
+    "meta": {
+      "durationMs": 5467,
+      "agentMeta": {
+        "sessionId": "da32fa92-cb4e-4e03-ad58-102010df7b5c",
+        "sessionFile": "agent:night-elf:warmup-90b79c3b8e68",
+        "provider": "nightmodel",
+        "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "contextTokens": 131072,
+        "contextTokensSource": "resolved",
+        "agentHarnessId": "openclaw",
+        "credentialSource": {
+          "kind": "none"
+        },
+        "usage": {
+          "usageReport": {
+            "state": "available"
+          },
+          "input": 2,
+          "output": 2,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 4
+        },
+        "lastCallUsage": {
+          "input": 1,
+          "output": 1,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "cacheTelemetry": {
+            "state": "unavailable"
+          },
+          "cost": {
+            "total": 0
+          },
+          "contextUsage": {
+            "state": "available",
+            "promptTokens": 1,
+            "totalTokens": 2
+          },
+          "usageReport": {
+            "state": "available"
+          },
+          "total": 2
+        },
+        "promptTokens": 1,
+        "contextBudgetStatus": {
+          "schemaVersion": 1,
+          "source": "pre-prompt-estimate",
+          "updatedAt": 1797706616352,
+          "provider": "nightmodel",
+          "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "route": "fits",
+          "shouldCompact": false,
+          "estimatedPromptTokens": 5856,
+          "contextTokenBudget": 131072,
+          "promptBudgetBeforeReserve": 111072,
+          "reserveTokens": 20000,
+          "effectiveReserveTokens": 20000,
+          "remainingPromptBudgetTokens": 105216,
+          "overflowTokens": 0,
+          "toolResultReducibleChars": 0,
+          "messageCount": 0,
+          "unwindowedMessageCount": 0,
+          "sessionId": "da32fa92-cb4e-4e03-ad58-102010df7b5c"
+        },
+        "codeModeEngaged": false,
+        "assistantTurns": 2,
+        "terminalReceipt": {
+          "runId": "863bcc8f-7af6-4b73-bb85-2cebefb7e57b",
+          "sessionId": "da32fa92-cb4e-4e03-ad58-102010df7b5c",
+          "turnId": "863bcc8f-7af6-4b73-bb85-2cebefb7e57b",
+          "requested": {
+            "provider": "nightmodel",
+            "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+          },
+          "effective": {
+            "provider": "nightmodel",
+            "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "responseModel": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+          },
+          "successfulToolNames": [
+            "exec"
+          ],
+          "rerouted": false,
+          "terminalDisposition": "visible"
+        }
+      },
+      "aborted": false,
+      "systemPromptReport": {
+        "source": "run",
+        "generatedAt": 1797706615955,
+        "sessionId": "da32fa92-cb4e-4e03-ad58-102010df7b5c",
+        "sessionKey": "agent:night-elf:warmup-90b79c3b8e68",
+        "provider": "nightmodel",
+        "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "workspaceDir": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace",
+        "bootstrapMaxChars": 20000,
+        "bootstrapTotalMaxChars": 60000,
+        "bootstrapTruncation": {
+          "warningMode": "always",
+          "warningShown": false,
+          "truncatedFiles": 0,
+          "nearLimitFiles": 0,
+          "totalNearLimit": false
+        },
+        "sandbox": {
+          "mode": "all",
+          "sandboxed": true
+        },
+        "systemPrompt": {
+          "chars": 11565,
+          "hash": "7d167fc9e71a296e367feb7393b9e733682f0fbc276e0a60d70f5b4c62f34e08",
+          "projectContextChars": 695,
+          "nonProjectContextChars": 10870
+        },
+        "injectedWorkspaceFiles": [
+          {
+            "name": "AGENTS.md",
+            "path": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace/AGENTS.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace"
+            },
+            "missing": true,
+            "rawChars": 0,
+            "injectedChars": 99,
+            "truncated": false
+          },
+          {
+            "name": "SOUL.md",
+            "path": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace/SOUL.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace"
+            },
+            "missing": true,
+            "rawChars": 0,
+            "injectedChars": 97,
+            "truncated": false
+          },
+          {
+            "name": "IDENTITY.md",
+            "path": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace/IDENTITY.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace"
+            },
+            "missing": true,
+            "rawChars": 0,
+            "injectedChars": 101,
+            "truncated": false
+          },
+          {
+            "name": "BOOTSTRAP.md",
+            "path": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace/BOOTSTRAP.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-5-a1/workspace"
+            },
+            "missing": true,
+            "rawChars": 0,
+            "injectedChars": 0,
+            "truncated": false
+          }
+        ],
+        "skills": {
+          "promptChars": 2945,
+          "hash": "e76eaf38f74fb73d2ab5a62d65edf24d99ab19bb67774f568f5b32e6a181bbf1",
+          "entries": [
+            {
+              "name": "camsnap",
+              "blockChars": 116
+            },
+            {
+              "name": "clawhub",
+              "blockChars": 243
+            },
+            {
+              "name": "control-ui",
+              "blockChars": 186
+            },
+            {
+              "name": "create-blobster",
+              "blockChars": 133
+            },
+            {
+              "name": "create-template",
+              "blockChars": 235
+            },
+            {
+              "name": "creative-project",
+              "blockChars": 255
+            },
+            {
+              "name": "diagram-maker",
+              "blockChars": 109
+            },
+            {
+              "name": "gh-issues",
+              "blockChars": 106
+            },
+            {
+              "name": "github",
+              "blockChars": 110
+            },
+            {
+              "name": "healthcheck",
+              "blockChars": 123
+            },
+            {
+              "name": "meme-maker",
+              "blockChars": 97
+            },
+            {
+              "name": "nano-pdf",
+              "blockChars": 82
+            },
+            {
+              "name": "node-connect",
+              "blockChars": 179
+            },
+            {
+              "name": "node-inspect-debugger",
+              "blockChars": 112
+            },
+            {
+              "name": "notion",
+              "blockChars": 122
+            },
+            {
+              "name": "openai-whisper",
+              "blockChars": 75
+            },
+            {
+              "name": "python-debugpy",
+              "blockChars": 107
+            },
+            {
+              "name": "skill-creator",
+              "blockChars": 127
+            },
+            {
+              "name": "spike",
+              "blockChars": 102
+            },
+            {
+              "name": "visualize",
+              "blockChars": 129
+            },
+            {
+              "name": "weather",
+              "blockChars": 138
+            }
+          ]
+        },
+        "tools": {
+          "listChars": 0,
+          "schemaChars": 3379,
+          "entries": [
+            {
+              "name": "ls",
+              "summaryChars": 192,
+              "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+              "schemaChars": 254,
+              "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "read",
+              "summaryChars": 204,
+              "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+              "schemaChars": 481,
+              "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+              "propertiesCount": 5,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "edit",
+              "summaryChars": 130,
+              "summaryHash": "4149500b1f6501ec6450e4c048bdb6844764dd4a888a10846726cbbc7256152e",
+              "schemaChars": 501,
+              "schemaHash": "adf3140833ca927b84c66c989d6833fdcbd9de011dd2ffc59f9a2c4d3c25f127",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "write",
+              "summaryChars": 49,
+              "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+              "schemaChars": 191,
+              "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "apply_patch",
+              "summaryChars": 71,
+              "summaryHash": "5c1173efe93d080a386a23216bc3e58db2e0033eb3ddea697eb2439938b7cae4",
+              "schemaChars": 153,
+              "schemaHash": "05521268363ff4f191472c90d69ef08a503ba9acf1d2febc50b3ee68db32ab65",
+              "propertiesCount": 1,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "exec",
+              "summaryChars": 216,
+              "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+              "schemaChars": 1661,
+              "schemaHash": "2a3aca74d34e2742af41a8f46ecaa0f2bd1cb39becf4cdd01ba743c68aecb422",
+              "propertiesCount": 11,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "skills_read",
+              "summaryChars": 296,
+              "summaryHash": "07632543a3ebd04d1abfcf573c64a7b57a4cd32ef8f5710864408d4a0049978d",
+              "schemaChars": 138,
+              "schemaHash": "0a97b3fb455e66adc45ebc7c84c778ed29f08e4c269bf35af0b8dd7436bf67a2",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            }
+          ]
+        },
+        "currentTurn": {
+          "promptChars": 72,
+          "runtimeContextChars": 71,
+          "modelOnlyPromptChars": 0
+        }
+      },
+      "finalPromptText": "Warm-up 90b79c3b8e68: run the shell command true once, then reply READY.",
+      "finalAssistantVisibleText": "READY",
+      "finalAssistantRawText": "READY",
+      "replayInvalid": true,
+      "livenessState": "working",
+      "stopReason": "stop",
+      "completion": {
+        "stopReason": "stop",
+        "finishReason": "stop"
+      },
+      "terminalReply": {
+        "disposition": "visible",
+        "text": "READY"
+      },
+      "terminalReplyExpectation": "result-required",
+      "executionTrace": {
+        "winnerProvider": "nightmodel",
+        "winnerModel": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "attempts": [
+          {
+            "provider": "nightmodel",
+            "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "result": "success",
+            "stage": "assistant"
+          }
+        ],
+        "fallbackUsed": false,
+        "runner": "embedded"
+      },
+      "requestShaping": {
+        "thinking": "off"
+      },
+      "toolSummary": {
+        "calls": 1,
+        "tools": [
+          "exec"
+        ],
+        "failures": 0
+      },
+      "finalAssistantMessageRawText": "READY"
+    },
+    "sourceReplyDeliveryState": "missing"
+  }
+}

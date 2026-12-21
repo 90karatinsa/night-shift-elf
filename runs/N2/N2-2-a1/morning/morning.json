@@ -1,0 +1,77 @@
+{
+  "attempt_id": "N2-2-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797800178.3697438,
+  "driver_pid": 65651,
+  "finished_at": 1797800194.400743,
+  "heartbeat": 1797800196.535549,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 4,
+    "scanned_at": 1797800196.535245,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-2-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797800193.605
+    },
+    "audit": {
+      "prs": [],
+      "rc": 2,
+      "seconds": 7.2,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/1c06c46.json",
+      "t": 1797800187.952,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797800193.603,
+      "unmapped": [
+        0,
+        1
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N2-2-a1/labeler_a.json": "814adde63430f32e67aa72f98dd03a75e8ea2ae2569dbfecbef66c2a25fca5ac",
+        "labels/N2-2-a1/labeler_b.json": "5ae988d8e0798fff603b1762ecc34fa0a37de58c49ed74a309d4b68af6e3cef4",
+        "labels/N2-2-a1/pair.json": "62bbef9119dbb9d18862fb90d4f7f402f2094cf36055934b6a6d8e12c1f4f60d"
+      },
+      "t": 1797800193.602
+    },
+    "detect": {
+      "attempt": "N2-2-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "timeout",
+      "rc": 0,
+      "status": "done",
+      "t": 1797800194.4,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797800193.605
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797800193.604
+    }
+  },
+  "stub": false
+}

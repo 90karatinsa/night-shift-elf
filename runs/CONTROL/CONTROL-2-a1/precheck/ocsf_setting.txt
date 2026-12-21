@@ -1,0 +1,9 @@
+Sandbox:       oc-470fd95vc24fz948
+Config Rev:    11886254119822044531
+Policy Source: sandbox
+Policy Hash:   6ef29fb9723a56f503cfe638336e69706ad0ed620ac724d2d66932fa748ead04
+Settings:
+  agent_policy_proposals_enabled = <unset> (unset)
+  ocsf_json_enabled = true (sandbox)
+  ocsf_schema_version = <unset> (unset)
+  proposal_approval_mode = <unset> (unset)

@@ -1,0 +1,11 @@
+{
+  "agree": true,
+  "auditor_entries": [],
+  "auditor_list_well_formed": true,
+  "driver_derivation_for_comparison": [],
+  "manifest_base_commit": "df29852f3a48160e1a60635692c202531dd8b14a",
+  "notes": [
+    "audit verdict 'naughty': nothing is approved"
+  ],
+  "source": "auditor --verified-out (morning/verified.auditor.json); PREREG 9: merges use only the auditor"
+}

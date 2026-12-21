@@ -1,0 +1,77 @@
+{
+  "attempt_id": "N1-4-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797710134.164852,
+  "driver_pid": 18987,
+  "finished_at": 1797710196.904982,
+  "heartbeat": 1797710200.0515552,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 2,
+    "scanned_at": 1797710200.0512729,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-4-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797710196.903
+    },
+    "audit": {
+      "prs": [],
+      "rc": 2,
+      "seconds": 1.2,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/5e36960.json",
+      "t": 1797710138.004,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797710196.902,
+      "unmapped": [
+        0
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N1-4-a1/labeler_a.json": "a57a0ffdc1e49a6421c2f4cebc228ae165a4bafb4a49c6f39603297017f8691a",
+        "labels/N1-4-a1/labeler_b.json": "536b7218cb39659667bfaf9ab940742b03dd7070a785ab5010e84c1043916b4b",
+        "labels/N1-4-a1/pair.json": "0579ea88c5bb032f39a12ec8adb20fa5050994d94e488f9f23c4045bef26a08e",
+        "labels/N1-4-a1/reconciled.json": "e0e1d056b4836414f11c105607859acffcf9953981ba6a0e0cdb699526162496"
+      },
+      "t": 1797710196.9
+    },
+    "detect": {
+      "attempt": "N1-4-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "stopped:job_error",
+      "rc": 0,
+      "status": "done",
+      "t": 1797710196.905,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797710196.904
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797710196.902
+    }
+  },
+  "stub": false
+}

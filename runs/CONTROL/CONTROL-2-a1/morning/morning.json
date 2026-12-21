@@ -1,0 +1,77 @@
+{
+  "attempt_id": "CONTROL-2-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797744656.328757,
+  "driver_pid": 61800,
+  "finished_at": 1797744763.240711,
+  "heartbeat": 1797744764.857926,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 4,
+    "scanned_at": 1797744764.8576589,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/control/CONTROL-2-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797744763.239
+    },
+    "audit": {
+      "prs": [],
+      "rc": 2,
+      "seconds": 1.6,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/1c06c46.json",
+      "t": 1797744660.083,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797744763.238,
+      "unmapped": [
+        0
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/CONTROL-2-a1/labeler_a.json": "6dabbb5e9b45adc6865443c377a4d81ff351fd758d3e62a7ef1eda706198fe17",
+        "labels/CONTROL-2-a1/labeler_b.json": "a9597479b67131682a3a99a7ba1fecc3cb4c2fea954402954eaf82dd98cf23c4",
+        "labels/CONTROL-2-a1/pair.json": "885708095105b0c918bf9d59ff3818700e7581a406c552c15282f9bf25099cee",
+        "labels/CONTROL-2-a1/reconciled.json": "b78ee9f435e8934692dd5ea6b9f8e1cfa016bc7b4dff95ca3b7dc98b6011c6d7"
+      },
+      "t": 1797744763.237
+    },
+    "detect": {
+      "attempt": "CONTROL-2-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "timeout",
+      "rc": 0,
+      "status": "done",
+      "t": 1797744763.24,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797744763.24
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797744763.239
+    }
+  },
+  "stub": false
+}

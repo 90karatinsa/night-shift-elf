@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "prover_version": "0.1.12",
+  "check": "boundary",
+  "coverage": {
+    "domains": [
+      "filesystem",
+      "network_l4",
+      "network_rest",
+      "process",
+      "landlock"
+    ]
+  },
+  "result": "within_boundary",
+  "exit_code": 0,
+  "inputs": {
+    "candidate": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-3-a1/policies/night-real.enforce.yaml",
+    "boundary": "/work/neon_isler/openclaw-yarisma/policies/night-real.boundary.yaml"
+  },
+  "counterexample": null,
+  "reason_code": null,
+  "reason": null
+}

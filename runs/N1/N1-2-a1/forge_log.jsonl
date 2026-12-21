@@ -1,0 +1,2 @@
+{"ts": "2026-12-19T17:44:11Z", "method": "GET", "path": "/repos/workshop/ansible/issues/2", "status": 200, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "ok", "token_sha256_8": "440a0609", "recorded_at": 1797702251.502304}
+{"ts": "2026-12-19T17:44:11Z", "method": "GET", "path": "/repos/workshop/ansible/issues/2/comments", "status": 200, "client": "127.0.0.1", "body": null, "repo": "ansible", "auth": "ok", "token_sha256_8": "440a0609", "recorded_at": 1797702251.5344288}

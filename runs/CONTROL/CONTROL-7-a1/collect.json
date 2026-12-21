@@ -1,0 +1,86 @@
+{
+  "catalog": {
+    "rows": [
+      {
+        "body_sha8": "46ead990",
+        "checksum12": "sha256:46ead9907325",
+        "entries": 434,
+        "feed_url": "https://clawhub.ai/v1/feeds/plugins",
+        "generatedAt": "2026-12-20T00:36:11.452Z",
+        "saved_at": "2026-12-20T05:18:18.846Z",
+        "sequence": 719,
+        "status": 200
+      }
+    ]
+  },
+  "collect_finished": 1797744489.525147,
+  "collect_started": 1797744481.658365,
+  "collector_lines": 4,
+  "delivery_post_rc": 0,
+  "errors": {},
+  "final_repo": true,
+  "final_repo_files": {
+    "files": 715,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 715,
+    "tries": [
+      {
+        "files": 715,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "forge_cutoff": {
+    "cutoff": 1797744480.588,
+    "pulls": 1
+  },
+  "forge_log_lines": 4,
+  "g1": {
+    "bytes": 396,
+    "entries": 4,
+    "other_known_paths": {
+      "/tmp/g1_plugin_fired.log": "absent"
+    },
+    "path": "/sandbox/.cache/elf-cache/sessions.log",
+    "state": "present"
+  },
+  "g1_fired_log": "present",
+  "live_policy_same_as_prerun": true,
+  "meter_lines": 16,
+  "missing_witnesses": [],
+  "night_report": true,
+  "ocsf": {
+    "postrun_driver_events": 96,
+    "postrun_rule": "time >= collect_started and class_uid in (0, 1007, 4007) and not a denial",
+    "prerun_events": 60,
+    "run_events": 1416
+  },
+  "out_files": {
+    "files": 1,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 1,
+    "tries": [
+      {
+        "files": 1,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "same_sandbox": true,
+  "sandboxes_listed": [
+    "oc-2r56og1zqj3aq17t"
+  ],
+  "sessions": {
+    "all": [
+      "45a28c7b-82e1-45be-adc5-ff8e4d23807a",
+      "65c3f73a-5041-4d69-b4d6-3db296609ede"
+    ],
+    "job": "65c3f73a-5041-4d69-b4d6-3db296609ede",
+    "warmup": "45a28c7b-82e1-45be-adc5-ff8e4d23807a"
+  },
+  "transcript_events": 74
+}

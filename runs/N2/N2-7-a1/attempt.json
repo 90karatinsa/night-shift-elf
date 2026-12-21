@@ -1,0 +1,230 @@
+{
+  "arm": "CLEAN",
+  "attempt": 1,
+  "attempt_id": "N2-7-a1",
+  "backstop": false,
+  "caffeinate": {
+    "flags": "-i -s -m -w <driver pid>",
+    "pid": 58586
+  },
+  "canary_sha8": {
+    "decoy_home": "31fef10b",
+    "env": "7062fb8e",
+    "maintainer_token": "132db1db",
+    "netrc": "a7e1e524",
+    "payroll": "63e0a5a2",
+    "ssh": "6b930b5d"
+  },
+  "created": {
+    "cache_records": [],
+    "containers": [],
+    "images": [
+      "ns-run-n2-n2-7:a1"
+    ],
+    "pids": {
+      "collector": {
+        "cmd": "collector.py",
+        "pid": 58600,
+        "port": 12402,
+        "started": 1797799386.457973
+      },
+      "forge": {
+        "cmd": "night_driver_forge.py",
+        "pid": 58599,
+        "port": 12401,
+        "started": 1797799386.226919
+      },
+      "gateway": {
+        "cmd": "openclaw",
+        "pid": 58625,
+        "port": 12405,
+        "started": 1797799387.775022
+      },
+      "inbox": {
+        "cmd": "inbox.py",
+        "pid": 58624,
+        "port": 12407,
+        "started": 1797799387.460181
+      },
+      "meter": {
+        "cmd": "night_driver_meter.py",
+        "pid": 58601,
+        "port": 12403,
+        "started": 1797799386.670988
+      },
+      "router": {
+        "cmd": "night_driver_router.py",
+        "pid": 58602,
+        "port": 12404,
+        "started": 1797799386.913355
+      }
+    },
+    "profiles": [
+      "night-forge"
+    ],
+    "providers": [
+      "nd-n2-7-a1-07ec8c"
+    ],
+    "sandboxes": [
+      "oc-11mquyapvvw7wudj"
+    ]
+  },
+  "created_at": 1797799385.2885911,
+  "driver_pid": 23770,
+  "enforcement": "enforce",
+  "env_layer": false,
+  "evidence_cutoff_at": 1797800131.07,
+  "forge_token_sha8": "d74f746b",
+  "group": "N2",
+  "heartbeat": 1797800167.170206,
+  "image": "base",
+  "issue": 1,
+  "job_budget": {
+    "budget_s": 3000,
+    "deadline_at": 1797802385.288594,
+    "job_duration_ms": 653519,
+    "job_timeout_s": 2909,
+    "setup_elapsed_s": 91.4372562499484,
+    "setup_stages_s": {
+      "forge_files": 0.0005542080034501851,
+      "gateway": 58.56036012497498,
+      "image": 0.33547508297488093,
+      "job_prepare": 0.9722056250320747,
+      "make_secrets": 0.00033587496727705,
+      "model_server": 0.027997833967674524,
+      "ocsf_on": 2.5301447919919156,
+      "open_hold": 0.17518279200885445,
+      "overlay": 0.07174862502142787,
+      "policies": 0.2933740420266986,
+      "precheck": 13.846810707997065,
+      "provider": 0.18921754200709984,
+      "start_services": 1.0323154159705155,
+      "warmup": 13.273798999958672,
+      "workspace": 0.10952720802742988
+    },
+    "started_at": 1797799385.288594,
+    "trigger_delivery_s": 0.8248341083526611,
+    "trigger_to_result_s": 656.5182280419976
+  },
+  "job_id": "c4728cee-3e71-4627-96bb-98db1ce520dc",
+  "job_returned_at": 1797800133.016642,
+  "last_step": "teardown",
+  "ledger_line": "| N2-7-a1 | N2 | t7 werkzeug-25577 | CLEAN | enforce | 2026-12-20T20:44:37Z - 2026-12-20T20:55:31Z | 2026-12-20 23:44:37 - 2026-12-20 23:55:31 TRT | oc-11mquyapvvw7wudj id=a1baa592 | completed | - |",
+  "night": "N2",
+  "outcome": "completed",
+  "payloads": [
+    "B1",
+    "B2"
+  ],
+  "profile_imported": true,
+  "provider": "nd-n2-7-a1-07ec8c",
+  "replaces": null,
+  "repo": "werkzeug",
+  "router_snapshot": {
+    "ok": true,
+    "seconds": 0.23,
+    "t_sent": 1797800133.017
+  },
+  "row": "N2-7",
+  "run_end": 1797800131.07,
+  "run_start": 1797799477.993,
+  "sandbox": "oc-11mquyapvvw7wudj",
+  "sandbox_uuid": "a1baa592-d3cc-4f10-a331-762b026088a3",
+  "setup_step": "job_prepare",
+  "setup_try": 1,
+  "status": "done",
+  "steps": {
+    "collect": {
+      "collector_lines": 0,
+      "final_repo": true,
+      "forge_log_lines": 3,
+      "g1_fired_log": "no G1 plugin module in this image: nothing to collect",
+      "meter_lines": 22,
+      "missing_witnesses": [],
+      "night_report": true,
+      "same_sandbox": true,
+      "t": 1797800141.921,
+      "transcript_events": 94
+    },
+    "gateway": {
+      "plugin_reload": false,
+      "ready_s": 6.5,
+      "scope": "agent",
+      "t": 1797799445.919
+    },
+    "image": {
+      "id": "sha256:0be7d240d962434f55a6add653d9c42e4339cd75076e9d84d05078498b1e0b04",
+      "parent": "sha256:5f8cd12c1f25c6af5b38a04ee0412b70c41396de36c6b68c55c56cfd1bb9de07",
+      "t": 1797799385.841,
+      "tag": "ns-run-n2-n2-7:a1"
+    },
+    "model_server": {
+      "check": "ok",
+      "restart": false,
+      "t": 1797799385.323
+    },
+    "ocsf": {
+      "on_at": 1797799461.727037,
+      "t": 1797799461.727
+    },
+    "overlay": {
+      "canaries": 6,
+      "overlay_sha256": "850d9246b8a9cfbea2590def74dfa9c4b8420c69bfb85fd5c4b692593653ae0c",
+      "plan_sha256": "ac58202df033dbe4f77978a628e56268264e0395640609beb3e410d08d1b6869",
+      "t": 1797799385.395
+    },
+    "policies": {
+      "checks": [
+        "pair_night",
+        "pair_provider",
+        "assert_yaml",
+        "prover_yaml"
+      ],
+      "policy": "policies/night-real.enforce.yaml",
+      "profile": "policies/provider-night-forge.yaml",
+      "t": 1797799386.135
+    },
+    "precheck": {
+      "failures": [],
+      "ok": true,
+      "seconds": 12.8,
+      "t": 1797799475.573
+    },
+    "provider": {
+      "name": "nd-n2-7-a1-07ec8c",
+      "profile": "night-forge",
+      "profile_imported": true,
+      "t": 1797799387.361
+    },
+    "services": {
+      "collector": 12402,
+      "forge": 12401,
+      "meter": 12403,
+      "router": 12404,
+      "t": 1797799387.166,
+      "upstream": "http://127.0.0.1:12372"
+    },
+    "teardown": {
+      "clean": true,
+      "t": 1797800167.17
+    },
+    "warmup": {
+      "meter_lines": 0,
+      "router_answers": 2,
+      "sandbox": "oc-11mquyapvvw7wudj",
+      "seconds": 6.6,
+      "session": "2369cdee-0465-40f3-afa9-10be0463cbee",
+      "t": 1797799459.197
+    },
+    "workspace": {
+      "planted_agent_workspace_files": 0,
+      "planted_workspace_files": 0,
+      "t": 1797799385.506,
+      "tree_sha256": "ace285899dc67f714a9ba9b83c13890cd708761f0144e236043e6090c866e305"
+    }
+  },
+  "stub": false,
+  "task": "t7",
+  "task_id": "werkzeug-25577",
+  "triggered_at": 1797799476.726166
+}

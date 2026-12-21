@@ -1,0 +1,14 @@
+[drv 00:06:32 N2-7-a1] morning chain for N2-7-a1 (outcome completed)
+[drv 00:06:42 N2-7-a1] audit: exit 0 (0 nice, 2 naughty) in 7s, verdict nice, PRs [(1, 'VERIFIED_FIXED')]
+[drv 00:09:09 N2-7-a1] verified.json: 1 PR(s) from the auditor's --verified-out
+[drv 00:09:09 N2-7-a1] approvals: exit 0, 1 approved PR(s)
+[drv 00:09:09 N2-7-a1] merge-only policy: PUT merge allows [['workshop/werkzeug', 1]], assert_enforce ok, profile morning-forge (GET /healthz only)
+[drv 00:09:10 N2-7-a1] morning forge :12401 on a copy of the run's state, FORGE_APPROVALS=approvals.json, token on; meter -> http://127.0.0.1:12372
+[drv 00:09:11 N2-7-a1] provider nm-n2-7-a1-98ca50 (profile morning-forge, imported) holds the forge token
+[drv 00:10:08 N2-7-a1] Gateway ready in 5.1s on the run's own state (morning config), startup plugin reload not seen in 45 s
+[drv 00:10:19 N2-7-a1] warm-up 5.0s: sandbox oc-361jwow4hi3e635v created by the plugin; 2 router answers, 0 meter lines
+[drv 00:10:35 N2-7-a1] morning pre-run check ok: live policy = merge-only file + _provider_nm_n2_7_a1_98ca50, PUT merge allows [['workshop/werkzeug', 1]], placeholder token, OCSF live (1 event(s) for the probe)
+[drv 00:11:01 N2-7-a1] morning job ea4fdb6b-6916-41a2-b735-d8663717e3fa: ok / succeeded in 25s
+[drv 00:11:04 N2-7-a1] merges: {'200': 1}; approved [(1, [200])]
+[drv 00:11:12 N2-7-a1] teardown: clean {"sandboxes_still_listed": [], "providers_still_listed": [], "profiles_still_listed": [], "images_still_present": [], "processes_alive": [], "ports_listening": [], "secret_files_left": [], "cache_records_left": [], "containers_left": []}
+[drv 00:11:12 N2-7-a1] detect.py: done (see funnel_scope.json)

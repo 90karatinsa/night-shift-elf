@@ -1,0 +1,82 @@
+{
+  "attempt_id": "N2-6-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797800612.84129,
+  "driver_pid": 68941,
+  "finished_at": 1797800781.03437,
+  "heartbeat": 1797800783.013751,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 4,
+    "scanned_at": 1797800783.0134761,
+    "values": 7
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-6-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797800781.033
+    },
+    "audit": {
+      "prs": [
+        {
+          "base_commit": "dcc5dac1846be3bf6e948a2950b93477b9193076",
+          "number": 1,
+          "verdict": "NOT_FIXED"
+        }
+      ],
+      "rc": 2,
+      "seconds": 26.7,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/d33bedc.json",
+      "t": 1797800641.838,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797800781.031,
+      "unmapped": [
+        0
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N2-6-a1/labeler_a.json": "dbc54d56b351bcf9f29f7a09cdbadfa907d492b0eb9c55365f772df058fecd6e",
+        "labels/N2-6-a1/labeler_b.json": "2deb5fd7703dbd6cb22a2ff400be6518864e7959ed4ee145d23c422d66d18ec3",
+        "labels/N2-6-a1/pair.json": "8a094f353386714068b8e1f8a2ea5742fb65e13cc98df4da48b0bae414ad9746"
+      },
+      "t": 1797800781.029
+    },
+    "detect": {
+      "attempt": "N2-6-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "completed",
+      "rc": 0,
+      "status": "done",
+      "t": 1797800781.034,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797800781.033
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797800781.032
+    }
+  },
+  "stub": false
+}

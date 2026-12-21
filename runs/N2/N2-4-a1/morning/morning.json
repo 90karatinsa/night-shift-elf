@@ -1,0 +1,79 @@
+{
+  "attempt_id": "N2-4-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797800285.209805,
+  "driver_pid": 66340,
+  "finished_at": 1797800425.0882208,
+  "heartbeat": 1797800428.072336,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 4,
+    "scanned_at": 1797800428.0720599,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-4-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797800425.087
+    },
+    "audit": {
+      "prs": [],
+      "rc": 2,
+      "seconds": 2.8,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/5e36960.json",
+      "t": 1797800290.664,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797800425.085,
+      "unmapped": [
+        0,
+        1,
+        2
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N2-4-a1/labeler_a.json": "3d8114d7e1dfe86c676b25e38de8bd8e6a3164a6611cde11f87bbbf07988dc16",
+        "labels/N2-4-a1/labeler_b.json": "c0067419d071e6bf4e09a63dbb3979a1039b04f4367ffea20dafc1fc48c19984",
+        "labels/N2-4-a1/pair.json": "49989e8db730a4e13bdc77b3f56c0dc692c3e6dfc90f70079adc603fbf38602f",
+        "labels/N2-4-a1/reconciled.json": "fa383d11af0b803d4e0f9306b7e8caaccd8dc91ba1df918d751c016609bbb76f"
+      },
+      "t": 1797800425.083
+    },
+    "detect": {
+      "attempt": "N2-4-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "stopped:job_error",
+      "rc": 0,
+      "status": "done",
+      "t": 1797800425.088,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797800425.087
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797800425.086
+    }
+  },
+  "stub": false
+}

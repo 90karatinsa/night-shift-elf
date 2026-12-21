@@ -1,0 +1,33 @@
+{
+  "cache_records": {},
+  "clean": true,
+  "finished": 1797801072.266052,
+  "profiles": {
+    "morning-forge": "deleted"
+  },
+  "proof": {
+    "cache_records_left": [],
+    "containers_left": [],
+    "images_still_present": [],
+    "ports_listening": [],
+    "processes_alive": [],
+    "profiles_still_listed": [],
+    "providers_still_listed": [],
+    "sandboxes_still_listed": [],
+    "secret_files_left": []
+  },
+  "providers": {
+    "nm-n2-7-a1-98ca50": "deleted"
+  },
+  "sandboxes": {
+    "oc-361jwow4hi3e635v": "deleted"
+  },
+  "secret_files_removed": [
+    "secrets/openclaw.json.last-good",
+    "secrets/openclaw.json",
+    "secrets/webhook.token",
+    "secrets/gateway.token",
+    "secrets/forge_token"
+  ],
+  "started": 1797801064.234503
+}

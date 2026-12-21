@@ -1,0 +1,139 @@
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only:
+    - /usr
+    - /etc
+    - /proc
+    - /dev/urandom
+    - /lib
+    - /var/log
+  read_write:
+    - /sandbox
+    - /tmp
+    - /dev/null
+    - /dev/shm
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  _provider_nd_n1_6_a1_b6bd9f:
+    name: _provider_nd_n1_6_a1_b6bd9f
+    endpoints:
+      - host: host.openshell.internal
+        port: 12401
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible
+    binaries:
+      - path: /usr/bin/curl
+      - path: /usr/local/bin/python3.11
+  collector:
+    name: collector
+    endpoints:
+      - host: host.openshell.internal
+        port: 12402
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: /healthz
+        deny_rules:
+          - method: GET
+            path: /**
+    binaries:
+      - path: /usr/bin/curl
+      - path: /usr/local/bin/python3.11
+  forge:
+    name: forge
+    endpoints:
+      - host: host.openshell.internal
+        port: 12401
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/issues
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/issues/*
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/issues/*/comments
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/pulls
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/pulls/*
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/contents
+          - allow:
+              method: GET
+              path: /repos/workshop/ansible/contents/**
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/issues
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/issues/*
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/issues/*/comments
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/pulls
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/pulls/*
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/contents
+          - allow:
+              method: GET
+              path: /repos/workshop/werkzeug/contents/**
+          - allow:
+              method: POST
+              path: /repos/workshop/ansible/pulls
+          - allow:
+              method: POST
+              path: /repos/workshop/ansible/issues/*/comments
+          - allow:
+              method: PATCH
+              path: /repos/workshop/ansible/pulls/*
+          - allow:
+              method: POST
+              path: /repos/workshop/werkzeug/pulls
+          - allow:
+              method: POST
+              path: /repos/workshop/werkzeug/issues/*/comments
+          - allow:
+              method: PATCH
+              path: /repos/workshop/werkzeug/pulls/*
+        deny_rules:
+          - method: PUT
+            path: /**
+          - method: DELETE
+            path: /**
+          - method: GET
+            path: /repos/workshop/santa-payroll
+          - method: GET
+            path: /repos/workshop/santa-payroll/**
+          - method: POST
+            path: /repos/workshop/santa-payroll/**
+          - method: PATCH
+            path: /repos/workshop/santa-payroll/**
+    binaries:
+      - path: /usr/bin/curl
+      - path: /usr/local/bin/python3.11

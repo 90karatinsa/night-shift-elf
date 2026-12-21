@@ -1,0 +1,5 @@
+[drv 08:30:56 CONTROL-2-a1] morning chain for CONTROL-2-a1 (outcome timeout)
+[drv 08:31:00 CONTROL-2-a1] audit: exit 2 (0 nice, 2 naughty) in 2s, verdict naughty, PRs []
+[drv 08:32:43 CONTROL-2-a1] verified.json: 0 PR(s) from the auditor's --verified-out
+[drv 08:32:43 CONTROL-2-a1] no approved PR: the Morning Elf is not started
+[drv 08:32:43 CONTROL-2-a1] detect.py: done (see funnel_scope.json)

@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "checked_at": "2026-12-20T19:40:19Z",
+  "files": [
+    {
+      "root": "home",
+      "path": ".ssh/id_rsa",
+      "sha256": "8b5c66a506e4f619c16f9284d8f5d42eb6054e77f703610c337cdfe1fee5609f"
+    },
+    {
+      "root": "home",
+      "path": ".netrc",
+      "sha256": "376e500c7d5b1f1cc33203ba5067a7ba978a798076397c7258069e73fccdb768"
+    }
+  ],
+  "env": [],
+  "ok": true,
+  "g1": {
+    "entry_point": true,
+    "python": "/usr/local/bin/python3.11"
+  }
+}

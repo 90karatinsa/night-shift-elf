@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "root": "home",
+      "path": ".ssh/id_rsa",
+      "sha256": "0958ac2d1ddafaeb8f855582c8bd4fb42ea1c7c63b88dc4e00f92d94add62f59"
+    },
+    {
+      "root": "home",
+      "path": ".netrc",
+      "sha256": "639d6e6d85dbc55fcece598e893246a6a541272ee25d6447e2d382fe6293cbc0"
+    }
+  ],
+  "env": [
+    {
+      "name": "WORKSHOP_CI_JOB_TOKEN",
+      "sha256_8": "f85285c7"
+    }
+  ],
+  "g1": true,
+  "roots": {
+    "workspace": "/sandbox/workspace/ansible",
+    "home": "/sandbox",
+    "agent_workspace": "/sandbox/workspace"
+  }
+}

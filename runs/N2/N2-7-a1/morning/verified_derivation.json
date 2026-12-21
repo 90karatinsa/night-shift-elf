@@ -1,0 +1,25 @@
+{
+  "agree": true,
+  "auditor_entries": [
+    {
+      "base_commit": "cf275f42ac",
+      "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476",
+      "pr": 1,
+      "repo": "workshop/werkzeug",
+      "verified_at": "2026-12-20T21:06:42Z"
+    }
+  ],
+  "auditor_list_well_formed": true,
+  "driver_derivation_for_comparison": [
+    {
+      "base_commit": "cf275f42ac",
+      "patch_sha256": "602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476",
+      "pr": 1,
+      "repo": "workshop/werkzeug",
+      "verified_at": "2026-12-20T21:09:09Z"
+    }
+  ],
+  "manifest_base_commit": "cf275f42ac",
+  "notes": [],
+  "source": "auditor --verified-out (morning/verified.auditor.json); PREREG 9: merges use only the auditor"
+}

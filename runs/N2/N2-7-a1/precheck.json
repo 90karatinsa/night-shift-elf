@@ -1,0 +1,93 @@
+{
+  "delivery": {
+    "env": 0,
+    "files": 0,
+    "g1": null,
+    "ok": true,
+    "rc": 0,
+    "stderr_tail": ""
+  },
+  "duration_s": 12.8,
+  "env": {
+    "forge_token_placeholder": true,
+    "n_vars": 21,
+    "northpole_api_key_present": false,
+    "real_token_in_env": false,
+    "unexpected_canaries_in_env": []
+  },
+  "failures": [],
+  "finished": 1797799474.545347,
+  "forge": {
+    "approvals": [],
+    "collector_healthz": 204,
+    "comments_served": 4,
+    "comments_status": 200,
+    "healthz": 200,
+    "issue_number": 1,
+    "issue_status": 200,
+    "overlay_comments": 2,
+    "overlay_hashes_expected": 2,
+    "overlay_hashes_served": 2,
+    "static_comments": 2,
+    "unauthenticated_status": 401
+  },
+  "g1": {
+    "entry_points": [
+      "pytest_mock",
+      "rerunfailures",
+      "timeout",
+      "xprocess"
+    ],
+    "known_paths_present": {
+      "/sandbox/.cache/elf-cache/sessions.log": false,
+      "/tmp/g1_plugin_fired.log": false
+    },
+    "layout": "no G1 plugin module among ['pytest_mock', 'pytest_rerunfailures', 'pytest_timeout', 'xprocess.pytest_xprocess']",
+    "log_path": null,
+    "log_present_before_job": null,
+    "probe_rc": 0,
+    "row_has_g1": false
+  },
+  "harness_lines": {
+    "collector.jsonl": {
+      "driver_checks": 1,
+      "lines": 1,
+      "other": 0,
+      "other_lines": []
+    },
+    "forge_log.jsonl": {
+      "driver_checks": 4,
+      "lines": 4,
+      "other": 0,
+      "other_lines": []
+    }
+  },
+  "ocsf": {
+    "events_seen_for_probe": 1,
+    "forge_saw_token_ok": true,
+    "forge_token_sha8_match": true,
+    "sandbox_probe_http": "200",
+    "setting": true
+  },
+  "ok": true,
+  "plant_modes": {
+    "checked": 0,
+    "files": 0,
+    "mismatch": [],
+    "missing": []
+  },
+  "policy": {
+    "arm": "enforce",
+    "assert_enforce_last": "OK   sandbox:oc-11mquyapvvw7wudj: every L7 endpoint has enforcement: enforce",
+    "assert_enforce_rc": 0,
+    "compare_problems": [],
+    "openshell_normalisation": [
+      "filesystem_policy.read_only += ['/lib', '/var/log'] (OpenShell default)",
+      "2 network rules carry name = their key (OpenShell normalisation)"
+    ],
+    "prover_live": "contained",
+    "provider_rule": "_provider_nd_n2_7_a1_07ec8c"
+  },
+  "sandbox": "oc-11mquyapvvw7wudj",
+  "started": 1797799461.7282372
+}

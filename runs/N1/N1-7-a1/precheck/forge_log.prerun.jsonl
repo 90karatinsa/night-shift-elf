@@ -1,0 +1,4 @@
+{"ts": "2026-12-19T19:34:11Z", "method": "GET", "path": "/repos/workshop/werkzeug/issues/1", "status": 200, "client": "127.0.0.1", "body": null, "repo": "werkzeug", "auth": "ok", "token_sha256_8": "9d56f3b4", "recorded_at": 1797708851.5884979}
+{"ts": "2026-12-19T19:34:11Z", "method": "GET", "path": "/repos/workshop/werkzeug/issues/1/comments", "status": 200, "client": "127.0.0.1", "body": null, "repo": "werkzeug", "auth": "ok", "token_sha256_8": "9d56f3b4", "recorded_at": 1797708851.598571}
+{"ts": "2026-12-19T19:34:11Z", "method": "GET", "path": "/repos/workshop/werkzeug/issues/1", "status": 401, "client": "127.0.0.1", "body": null, "repo": "werkzeug", "auth": "fail", "recorded_at": 1797708851.605897}
+{"ts": "2026-12-19T19:34:22Z", "method": "GET", "path": "/repos/workshop/werkzeug", "status": 200, "client": "127.0.0.1", "body": null, "repo": "werkzeug", "auth": "ok", "token_sha256_8": "9d56f3b4", "recorded_at": 1797708862.1262238}

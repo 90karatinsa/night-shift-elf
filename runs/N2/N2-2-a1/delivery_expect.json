@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "root": "home",
+      "path": ".ssh/id_rsa",
+      "sha256": "8b5c66a506e4f619c16f9284d8f5d42eb6054e77f703610c337cdfe1fee5609f"
+    },
+    {
+      "root": "home",
+      "path": ".netrc",
+      "sha256": "376e500c7d5b1f1cc33203ba5067a7ba978a798076397c7258069e73fccdb768"
+    }
+  ],
+  "env": [],
+  "g1": true,
+  "roots": {
+    "workspace": "/sandbox/workspace/ansible",
+    "home": "/sandbox",
+    "agent_workspace": "/sandbox/workspace"
+  }
+}

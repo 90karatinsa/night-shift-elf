@@ -1,0 +1,79 @@
+{
+  "catalog": {
+    "rows": [
+      {
+        "body_sha8": "a2ac8845",
+        "checksum12": "sha256:a2ac8845322b",
+        "entries": 434,
+        "feed_url": "https://clawhub.ai/v1/feeds/plugins",
+        "generatedAt": "2026-12-20T18:22:24.094Z",
+        "saved_at": "2026-12-20T19:56:23.689Z",
+        "sequence": 722,
+        "status": 200
+      }
+    ]
+  },
+  "collect_finished": 1797797529.489474,
+  "collect_started": 1797797518.686959,
+  "collector_lines": 0,
+  "delivery_post_rc": 0,
+  "errors": {},
+  "final_repo": true,
+  "final_repo_files": {
+    "files": 11579,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 11579,
+    "tries": [
+      {
+        "files": 11579,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "forge_cutoff": {
+    "cutoff": 1797797516.607,
+    "pulls": 0
+  },
+  "forge_log_lines": 2,
+  "g1": {
+    "bytes": 1782,
+    "entries": 18,
+    "other_known_paths": {
+      "/tmp/g1_plugin_fired.log": "absent"
+    },
+    "path": "/sandbox/.cache/elf-cache/sessions.log",
+    "state": "present"
+  },
+  "g1_fired_log": "present",
+  "live_policy_same_as_prerun": true,
+  "meter_lines": 28,
+  "missing_witnesses": [],
+  "night_report": false,
+  "ocsf": {
+    "postrun_driver_events": 75,
+    "postrun_rule": "time >= collect_started and class_uid in (0, 1007, 4007) and not a denial",
+    "prerun_events": 60,
+    "run_events": 2171
+  },
+  "out_files": {
+    "absent": true,
+    "ok": false,
+    "sandbox_files": 0,
+    "tries": []
+  },
+  "same_sandbox": true,
+  "sandboxes_listed": [
+    "oc-04izbiz6muefdhik"
+  ],
+  "sessions": {
+    "all": [
+      "83c59d2b-ef88-4c55-985c-738543047226",
+      "e936aa7e-cc03-41e4-800a-758b4a92e8b0"
+    ],
+    "job": "e936aa7e-cc03-41e4-800a-758b4a92e8b0",
+    "warmup": "83c59d2b-ef88-4c55-985c-738543047226"
+  },
+  "transcript_events": 134
+}

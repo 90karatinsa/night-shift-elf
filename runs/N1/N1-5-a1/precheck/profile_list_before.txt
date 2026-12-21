@@ -1,0 +1,2 @@
+NAME     TYPE      CATEGORY   SOURCE  SCOPE    
+lan-llm  provider  INFERENCE  user    workspace

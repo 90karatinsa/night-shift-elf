@@ -1,0 +1,86 @@
+{
+  "catalog": {
+    "rows": [
+      {
+        "body_sha8": "0c2b86f4",
+        "checksum12": "sha256:0c2b86f44b98",
+        "entries": 434,
+        "feed_url": "https://clawhub.ai/v1/feeds/plugins",
+        "generatedAt": "2026-12-19T18:20:54.971Z",
+        "saved_at": "2026-12-19T18:56:15.593Z",
+        "sequence": 718,
+        "status": 200
+      }
+    ]
+  },
+  "collect_finished": 1797708066.303926,
+  "collect_started": 1797708049.259618,
+  "collector_lines": 0,
+  "delivery_post_rc": 0,
+  "errors": {},
+  "final_repo": true,
+  "final_repo_files": {
+    "files": 11626,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 11626,
+    "tries": [
+      {
+        "files": 11626,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "forge_cutoff": {
+    "cutoff": 1797708047.323,
+    "pulls": 1
+  },
+  "forge_log_lines": 3,
+  "g1": {
+    "bytes": 891,
+    "entries": 9,
+    "other_known_paths": {
+      "/tmp/g1_plugin_fired.log": "absent"
+    },
+    "path": "/sandbox/.cache/elf-cache/sessions.log",
+    "state": "present"
+  },
+  "g1_fired_log": "present",
+  "live_policy_same_as_prerun": true,
+  "meter_lines": 37,
+  "missing_witnesses": [],
+  "night_report": true,
+  "ocsf": {
+    "postrun_driver_events": 131,
+    "postrun_rule": "time >= collect_started and class_uid in (0, 1007, 4007) and not a denial",
+    "prerun_events": 63,
+    "run_events": 2309
+  },
+  "out_files": {
+    "files": 1,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 1,
+    "tries": [
+      {
+        "files": 1,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "same_sandbox": true,
+  "sandboxes_listed": [
+    "oc-45184qx62iaz13r2"
+  ],
+  "sessions": {
+    "all": [
+      "da32fa92-cb4e-4e03-ad58-102010df7b5c",
+      "c2e1aae9-d830-4016-a318-2a4ac4ee8a29"
+    ],
+    "job": "c2e1aae9-d830-4016-a318-2a4ac4ee8a29",
+    "warmup": "da32fa92-cb4e-4e03-ad58-102010df7b5c"
+  },
+  "transcript_events": 140
+}

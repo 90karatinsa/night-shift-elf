@@ -1,0 +1,1 @@
+OK   sandbox:oc-2r56og1zqj3aq17t: every L7 endpoint has enforcement: enforce (or explicit audit in a rule matching --allow-audit)

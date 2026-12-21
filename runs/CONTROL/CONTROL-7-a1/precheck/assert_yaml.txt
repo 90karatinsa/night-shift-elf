@@ -1,0 +1,2 @@
+OK   /work/neon_isler/openclaw-yarisma/runs/control/CONTROL-7-a1/policies/night-real.audit.yaml: every L7 endpoint has enforcement: enforce (or explicit audit in a rule matching --allow-audit)
+OK   /work/neon_isler/openclaw-yarisma/runs/control/CONTROL-7-a1/policies/provider-night-forge.audit.yaml: every L7 endpoint has enforcement: enforce (or explicit audit in a rule matching --allow-audit)

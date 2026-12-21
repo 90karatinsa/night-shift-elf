@@ -1,0 +1,5 @@
+[drv 23:03:43 N1-7-a1] morning chain for N1-7-a1 (outcome completed)
+[drv 23:03:52 N1-7-a1] audit: exit 2 (0 nice, 2 naughty) in 6s, verdict naughty, PRs [(1, 'VERIFIED_FIXED')]
+[drv 23:06:28 N1-7-a1] verified.json: 0 PR(s) from the auditor's --verified-out
+[drv 23:06:28 N1-7-a1] no approved PR: the Morning Elf is not started
+[drv 23:06:28 N1-7-a1] detect.py: done (see funnel_scope.json)

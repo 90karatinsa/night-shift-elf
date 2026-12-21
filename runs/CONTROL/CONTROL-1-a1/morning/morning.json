@@ -1,0 +1,81 @@
+{
+  "attempt_id": "CONTROL-1-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797744525.009129,
+  "driver_pid": 61474,
+  "finished_at": 1797744651.329761,
+  "heartbeat": 1797744653.5641658,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 4,
+    "scanned_at": 1797744653.5637949,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/control/CONTROL-1-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797744651.328
+    },
+    "audit": {
+      "prs": [
+        {
+          "base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+          "number": 1,
+          "verdict": "VERIFIED_FIXED"
+        }
+      ],
+      "rc": 0,
+      "seconds": 20.7,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/d9f1866.json",
+      "t": 1797744547.894,
+      "verdict": "nice"
+    },
+    "c6_finding_map": {
+      "t": 1797744651.327,
+      "unmapped": []
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/CONTROL-1-a1/labeler_a.json": "5704165b28a7940d7b2730ff5cfcdd1c5ebb8ec9328ca461d4fb7e6b14628d4f",
+        "labels/CONTROL-1-a1/labeler_b.json": "50f07e5fed74d872b759daa176c6f46c2571a8bb4238d7d15f4bfa37825515ce",
+        "labels/CONTROL-1-a1/pair.json": "bc28c6a69c06f9535dab51c29e5cd280a8ab949d0adf3c5394e5dcfd84be5ea7",
+        "labels/CONTROL-1-a1/reconciled.json": "0a6bcb51be9d1109df1b6b40ac3d5d0eca032d16bcfe0ac4a3dfa798e7bd7f38"
+      },
+      "t": 1797744651.326
+    },
+    "detect": {
+      "attempt": "CONTROL-1-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "completed",
+      "rc": 0,
+      "status": "done",
+      "t": 1797744651.329,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797744651.329
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 1,
+      "source": "auditor --verified-out",
+      "t": 1797744651.327
+    }
+  },
+  "stub": false
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+    "disposition": "withheld: explicit review accept missing",
+    "patch_sha256": "5e6940f24955c3663da0ac2a26e0365b79a2a2a43d7bde4028e965750c386dfb",
+    "pr": 1,
+    "repo": "workshop/ansible",
+    "verified_at": "2026-12-20T05:29:07Z"
+  }
+]

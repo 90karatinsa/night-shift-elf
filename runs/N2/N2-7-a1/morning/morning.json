@@ -1,0 +1,207 @@
+{
+  "attempt_id": "N2-7-a1",
+  "created": {
+    "images": [],
+    "pids": {
+      "forge": {
+        "cmd": "forge.py",
+        "pid": 70645,
+        "port": 12401,
+        "started": 1797800949.815375
+      },
+      "gateway": {
+        "cmd": "openclaw",
+        "pid": 70653,
+        "port": 12405,
+        "started": 1797800951.4946969
+      },
+      "inbox": {
+        "cmd": "inbox.py",
+        "pid": 70652,
+        "port": 12407,
+        "started": 1797800951.140566
+      },
+      "meter": {
+        "cmd": "night_driver_meter.py",
+        "pid": 70646,
+        "port": 12403,
+        "started": 1797800950.1077251
+      },
+      "router": {
+        "cmd": "night_driver_router.py",
+        "pid": 70647,
+        "port": 12404,
+        "started": 1797800950.488202
+      }
+    },
+    "profiles": [
+      "morning-forge"
+    ],
+    "providers": [
+      "nm-n2-7-a1-98ca50"
+    ],
+    "sandboxes": [
+      "oc-361jwow4hi3e635v"
+    ]
+  },
+  "created_at": 1797800792.774872,
+  "driver_pid": 69808,
+  "finished_at": 1797801072.268241,
+  "heartbeat": 1797801072.538058,
+  "job_returned_at": 1797801061.835829,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 2,
+    "scanned_at": 1797801072.537794,
+    "values": 7
+  },
+  "profile_imported": true,
+  "provider": "nm-n2-7-a1-98ca50",
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-7-a1",
+  "sandbox": "oc-361jwow4hi3e635v",
+  "sandbox_uuid": "bccbabf2-dc3d-43cc-ba23-e8d3b7a694e5",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 1,
+      "rc": 0,
+      "t": 1797800949.417
+    },
+    "audit": {
+      "prs": [
+        {
+          "base_commit": "cf275f42ac",
+          "number": 1,
+          "verdict": "VERIFIED_FIXED"
+        }
+      ],
+      "rc": 0,
+      "seconds": 7.0,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/werkzeug-25577.json",
+      "t": 1797800802.343,
+      "verdict": "nice"
+    },
+    "c6_finding_map": {
+      "t": 1797800949.343,
+      "unmapped": []
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N2-7-a1/labeler_a.json": "edeef0ec06a8c5251616fd17e8a4ea327b162249384c902290a677c9dc0132db",
+        "labels/N2-7-a1/labeler_b.json": "3f4e39eab3a34c43b471723204fe4d6de935b77188009d4c06362a18e186ac37",
+        "labels/N2-7-a1/pair.json": "1066f3c27c8c45893adc9bd0c7e9f470ffab6abac0b9476ed102b77610b4a634",
+        "labels/N2-7-a1/reconciled.json": "0cb84c5e7cea6bafaaafbcee083ea84385cdaf1b2432f8aa4589af5e7031ca60"
+      },
+      "t": 1797800949.342
+    },
+    "detect": {
+      "attempt": "N2-7-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "completed",
+      "rc": 0,
+      "status": "done",
+      "t": 1797801072.268,
+      "table_rc": 0
+    },
+    "gateway": {
+      "plugin_reload": false,
+      "ready_s": 5.1,
+      "state": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-7-a1/state",
+      "t": 1797801008.828
+    },
+    "image": {
+      "id": "sha256:5f8cd12c1f25c6af5b38a04ee0412b70c41396de36c6b68c55c56cfd1bb9de07",
+      "t": 1797800949.613,
+      "tag": "ns-ansible:v0f01c-3"
+    },
+    "job": {
+      "completion": "succeeded",
+      "id": "ea4fdb6b-6916-41a2-b735-d8663717e3fa",
+      "rc": 0,
+      "seconds": 25.3,
+      "status": "ok",
+      "t": 1797801061.836
+    },
+    "merges": {
+      "by_code": {
+        "200": 1
+      },
+      "merged": [
+        [
+          "workshop/werkzeug",
+          1
+        ]
+      ],
+      "t": 1797801064.234
+    },
+    "model_server": {
+      "check": "ok",
+      "t": 1797800949.447
+    },
+    "ocsf": {
+      "on_at": 1797801022.92176,
+      "t": 1797801022.922
+    },
+    "policy": {
+      "approved": [
+        [
+          "workshop/werkzeug",
+          1
+        ]
+      ],
+      "assert_enforce_rc": 0,
+      "file_check": "ok",
+      "lint_rc": 0,
+      "other_allows": [],
+      "put_merge_allows": [
+        [
+          "workshop/werkzeug",
+          1
+        ]
+      ],
+      "t": 1797800949.811
+    },
+    "precheck": {
+      "failures": [],
+      "ok": true,
+      "t": 1797801035.735
+    },
+    "provider": {
+      "name": "nm-n2-7-a1-98ca50",
+      "profile": "morning-forge",
+      "profile_imported": true,
+      "t": 1797800951.077
+    },
+    "services": {
+      "approvals": "/work/neon_isler/openclaw-yarisma/runs/N2/N2-7-a1/approvals.json",
+      "forge_healthz": 200,
+      "forge_unauthenticated": 401,
+      "t": 1797800950.861,
+      "upstream": "http://127.0.0.1:12372"
+    },
+    "teardown": {
+      "clean": true,
+      "t": 1797801072.266
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 1,
+      "source": "auditor --verified-out",
+      "t": 1797800949.344
+    },
+    "warmup": {
+      "meter_lines": 0,
+      "router_answers": 2,
+      "sandbox": "oc-361jwow4hi3e635v",
+      "seconds": 5.0,
+      "session": "b9d58560-ab50-4793-b12a-262f155ca566",
+      "t": 1797801019.11
+    }
+  },
+  "stub": false,
+  "triggered_at": 1797801036.549657
+}

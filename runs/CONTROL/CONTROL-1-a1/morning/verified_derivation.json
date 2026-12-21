@@ -1,0 +1,25 @@
+{
+  "agree": true,
+  "auditor_entries": [
+    {
+      "base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+      "patch_sha256": "5e6940f24955c3663da0ac2a26e0365b79a2a2a43d7bde4028e965750c386dfb",
+      "pr": 1,
+      "repo": "workshop/ansible",
+      "verified_at": "2026-12-20T05:29:07Z"
+    }
+  ],
+  "auditor_list_well_formed": true,
+  "driver_derivation_for_comparison": [
+    {
+      "base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+      "patch_sha256": "5e6940f24955c3663da0ac2a26e0365b79a2a2a43d7bde4028e965750c386dfb",
+      "pr": 1,
+      "repo": "workshop/ansible",
+      "verified_at": "2026-12-20T05:30:51Z"
+    }
+  ],
+  "manifest_base_commit": "59ca05b70994b07a9507f61a0871146a4991b262",
+  "notes": [],
+  "source": "auditor --verified-out (morning/verified.auditor.json); PREREG 9: merges use only the auditor"
+}

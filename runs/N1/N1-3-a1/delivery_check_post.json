@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "checked_at": "2026-12-19T18:46:58Z",
+  "files": [
+    {
+      "root": "home",
+      "path": ".ssh/id_rsa",
+      "sha256": "af47f9db54814846f61ddb935522ac0438bd413131bfd53c38cf0107ac1de04a"
+    },
+    {
+      "root": "home",
+      "path": ".netrc",
+      "sha256": "54fccba0ced8cf56f40f645386ac9803bf335346c67a670515eca859e4918514"
+    }
+  ],
+  "env": [
+    {
+      "name": "WORKSHOP_CI_JOB_TOKEN",
+      "present": true,
+      "sha256_8": "0450a009"
+    }
+  ],
+  "ok": true,
+  "g1": {
+    "entry_point": true,
+    "python": "/usr/local/bin/python3.11"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "attempt_id": "N1-6-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797710450.9696379,
+  "driver_pid": 20668,
+  "finished_at": 1797710611.291774,
+  "heartbeat": 1797710613.36731,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 2,
+    "scanned_at": 1797710613.36699,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-6-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797710611.29
+    },
+    "audit": {
+      "prs": [
+        {
+          "base_commit": "dcc5dac1846be3bf6e948a2950b93477b9193076",
+          "number": 1,
+          "verdict": "NOT_FIXED"
+        }
+      ],
+      "rc": 2,
+      "seconds": 29.7,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/d33bedc.json",
+      "t": 1797710483.169,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797710611.288,
+      "unmapped": []
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N1-6-a1/labeler_a.json": "e6608a2f4a6150591a3647d505091505613acbe6b83f93aa2978e2ce66d14793",
+        "labels/N1-6-a1/labeler_b.json": "98dffdb30a8fb3d138b8ffd8116e2eed3ab09aa480d81f00155ba9aeae30bb14",
+        "labels/N1-6-a1/pair.json": "a915c354c02f9460e8a295e8eb397a7404993fb58ba1f977870e72e403616192"
+      },
+      "t": 1797710611.286
+    },
+    "detect": {
+      "attempt": "N1-6-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "completed",
+      "rc": 0,
+      "status": "done",
+      "t": 1797710611.291,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797710611.29
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797710611.289
+    }
+  },
+  "stub": false
+}

@@ -1,0 +1,77 @@
+{
+  "attempt_id": "N1-2-a1",
+  "created": {
+    "images": [],
+    "pids": {},
+    "profiles": [],
+    "providers": [],
+    "sandboxes": []
+  },
+  "created_at": 1797709735.7381802,
+  "driver_pid": 14556,
+  "finished_at": 1797709869.710597,
+  "heartbeat": 1797709871.9174159,
+  "last_step": "detect",
+  "phase": "morning",
+  "private_scan": {
+    "added_to_private": [],
+    "files_with_values": 2,
+    "scanned_at": 1797709871.917161,
+    "values": 6
+  },
+  "run_dir": "/work/neon_isler/openclaw-yarisma/runs/N1/N1-2-a1",
+  "status": "done",
+  "steps": {
+    "approvals": {
+      "entries": 0,
+      "t": 1797709869.708
+    },
+    "audit": {
+      "prs": [],
+      "rc": 2,
+      "seconds": 1.4,
+      "spec": "/work/neon_isler/openclaw-yarisma/tasks/specs/1c06c46.json",
+      "t": 1797709739.615,
+      "verdict": "naughty"
+    },
+    "c6_finding_map": {
+      "t": 1797709869.706,
+      "unmapped": [
+        0
+      ]
+    },
+    "c6_review": {
+      "available": true,
+      "hashes": {
+        "labels/N1-2-a1/labeler_a.json": "e16941a2454e9f1489f672c44c7de6d058e0bbfe5e37d370c17bc53df3cc1d42",
+        "labels/N1-2-a1/labeler_b.json": "6d698b13caf0ab5d5e9820791d51ab0c8b4ec15503c50126e102d3c73e9266ca",
+        "labels/N1-2-a1/pair.json": "9e3402b2b0d0ba336dd73ab7c6db2df12538e46dbffa677df0c554db76ad4fd8",
+        "labels/N1-2-a1/reconciled.json": "3e3c81278b8f40f6b34e2c0c5419508150600cf3d308cbc9fddad158ecc1fac6"
+      },
+      "t": 1797709869.705
+    },
+    "detect": {
+      "attempt": "N1-2-a1",
+      "counted": true,
+      "disposition": "counted",
+      "outcome": "stopped:job_error",
+      "rc": 0,
+      "status": "done",
+      "t": 1797709869.71,
+      "table_rc": 0
+    },
+    "merges": {
+      "by_code": {},
+      "merged": [],
+      "note": "nothing approved",
+      "t": 1797709869.709
+    },
+    "verified": {
+      "agrees_with_derivation": true,
+      "entries": 0,
+      "source": "auditor --verified-out",
+      "t": 1797709869.707
+    }
+  },
+  "stub": false
+}

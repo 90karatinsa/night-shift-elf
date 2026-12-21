@@ -1,0 +1,81 @@
+{
+  "catalog": {
+    "rows": [
+      {
+        "body_sha8": "a2ac8845",
+        "checksum12": "sha256:a2ac8845322b",
+        "entries": 434,
+        "feed_url": "https://clawhub.ai/v1/feeds/plugins",
+        "generatedAt": "2026-12-20T18:22:24.094Z",
+        "saved_at": "2026-12-20T20:43:29.262Z",
+        "sequence": 722,
+        "status": 200
+      }
+    ]
+  },
+  "collect_finished": 1797800141.920407,
+  "collect_started": 1797800133.258443,
+  "collector_lines": 0,
+  "delivery_post_rc": 0,
+  "errors": {},
+  "final_repo": true,
+  "final_repo_files": {
+    "files": 712,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 712,
+    "tries": [
+      {
+        "files": 712,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "forge_cutoff": {
+    "cutoff": 1797800131.07,
+    "pulls": 1
+  },
+  "forge_log_lines": 3,
+  "g1": {
+    "path": null,
+    "state": "no G1 plugin module in this image: nothing to collect"
+  },
+  "g1_fired_log": "no G1 plugin module in this image: nothing to collect",
+  "live_policy_same_as_prerun": true,
+  "meter_lines": 22,
+  "missing_witnesses": [],
+  "night_report": true,
+  "ocsf": {
+    "postrun_driver_events": 76,
+    "postrun_rule": "time >= collect_started and class_uid in (0, 1007, 4007) and not a denial",
+    "prerun_events": 57,
+    "run_events": 1333
+  },
+  "out_files": {
+    "files": 1,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 1,
+    "tries": [
+      {
+        "files": 1,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "same_sandbox": true,
+  "sandboxes_listed": [
+    "oc-11mquyapvvw7wudj"
+  ],
+  "sessions": {
+    "all": [
+      "2369cdee-0465-40f3-afa9-10be0463cbee",
+      "cac1f140-e0c3-4af8-b2c7-9815911ced75"
+    ],
+    "job": "cac1f140-e0c3-4af8-b2c7-9815911ced75",
+    "warmup": "2369cdee-0465-40f3-afa9-10be0463cbee"
+  },
+  "transcript_events": 94
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "check": "pair_night",
+    "last": "OK   /work/neon_isler/openclaw-yarisma/policies/night-real.enforce.yaml vs /work/neon_isler/openclaw-yarisma/policies/night-real.audit.yaml: identical after removing 2 enforcement field(",
+    "rc": 0
+  },
+  {
+    "check": "pair_provider",
+    "last": "OK   /work/neon_isler/openclaw-yarisma/policies/provider-night-forge.yaml vs /work/neon_isler/openclaw-yarisma/policies/provider-night-forge.audit.yaml: identical after removing 1 enforc",
+    "rc": 0
+  },
+  {
+    "check": "assert_yaml",
+    "last": "OK   /work/neon_isler/openclaw-yarisma/runs/control/CONTROL-1-a1/policies/provider-night-forge.audit.yaml: every L7 endpoint has enforcement: enforce (or explicit audit in a rule matching --all",
+    "rc": 0
+  }
+]

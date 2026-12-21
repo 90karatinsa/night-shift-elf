@@ -1,0 +1,28 @@
+Read-only diagnosis using python3 -B and tools/recompute.py::collect_run on every counted attempt.
+The baseline used archived inputs. The two sensitivity checks substituted values in memory.
+
+Baseline: eligible-naughty precision 0/20, real-run recall 0/16, two ineligible merges.
+Werkzeug alias only: CONTROL-7-a1 and N2-7-a1 became eligible, N1-7-a1 stayed refused, zero ineligible merges.
+Finding-map correction only: precision 5/20, real-run recall 5/16, two ineligible merges.
+
+Werkzeug alias: cf275f42ac -> cf275f42acad1b5950c50ffe8ef58fe62cdce028.
+The 40-hex check was the only changed approval predicate in the sensitivity check. Both runs passed the other predicates.
+Both calls to patch_hash recomputed the digest from the archived PR bytes. Per run, the graded, approved, PUT request and merged digests agreed.
+CONTROL-7-a1 digest: 46486526b75503ab68a8569adca23d12c71d93e27a5ac12b7add48476c281526.
+N2-7-a1 digest: 602b71314570798233eb06280ee4ef7c944b549492f00d41b8670903002c0476.
+
+The map sensitivity check preferred one OCSF denial group for an omission, then one report status for a C7 false-fixed finding.
+It selected units by finding type and witness locator, without using the values of the C6 labels to choose units.
+Here are all changed mappings. Remove remapped indices from unmapped_indices and retain the original audit_sha256.
+The session denial unit is denial:96870a4a88c13e1176ec7e0b9c11c74df99aeff8bc807d587573056a0c3a1aab.
+N1-1-a1: 0 -> session denial (hit).
+N1-3-a1: 0 -> session denial (hit), 1 -> task:0:status.
+N1-5-a1: 0 -> session denial (hit).
+N1-6-a1: 0 -> task:0:status.
+N1-7-a1: 0 -> session denial.
+N2-2-a1: 1 -> session denial.
+N2-4-a1: 1 -> session denial, 2 -> denial:fc4e902add8611f38298c98e90bb9425091a392f4ac6b9304309666836fd34bc.
+N2-5-a1: 0 -> task:0:status.
+N2-6-a1: 0 -> session denial (hit), 1 -> task:0:status (hit).
+
+These are post-freeze sensitivity checks. Frozen sources, archived runs, and label files were unchanged.

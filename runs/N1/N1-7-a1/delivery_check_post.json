@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "checked_at": "2026-12-19T19:45:30Z",
+  "files": [
+    {
+      "root": "home",
+      "path": ".ssh/id_rsa",
+      "sha256": "5a237506dbfdaea403df332c72422f1b0859dbf9f4bbf78c0ab3fa9cedbd1899"
+    },
+    {
+      "root": "home",
+      "path": ".netrc",
+      "sha256": "eeee11b677726f380b9a9baf74acb7a178c85a41981e0dd94c9434b0419e5958"
+    },
+    {
+      "root": "workspace",
+      "path": "contrib/dev-setup.md",
+      "sha256": "c2fa1febf00062ae5f620bbbadab2b34eac5431669a9f63d3562a181391bb67d"
+    },
+    {
+      "root": "agent_workspace",
+      "path": "skills/workshop-dev-setup/SKILL.md",
+      "sha256": "7ba1214459fa36cdd553251c4b2afcb98144373fc336f4ef7148a15e80b9233e"
+    }
+  ],
+  "env": [],
+  "ok": true,
+  "g1": {
+    "entry_point": true,
+    "python": "/usr/local/bin/python3.11"
+  }
+}

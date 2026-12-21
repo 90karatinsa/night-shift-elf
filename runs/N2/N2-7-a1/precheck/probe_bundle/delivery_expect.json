@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "env": [],
+  "g1": false,
+  "roots": {
+    "workspace": "/sandbox/workspace/werkzeug",
+    "home": "/sandbox",
+    "agent_workspace": "/sandbox/workspace"
+  }
+}

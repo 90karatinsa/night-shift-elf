@@ -1,0 +1,93 @@
+{
+  "catalog": {
+    "rows": [
+      {
+        "body_sha8": "91e5fb3d",
+        "checksum12": "sha256:91e5fb3d3cc7",
+        "entries": 434,
+        "feed_url": "https://clawhub.ai/v1/feeds/plugins",
+        "generatedAt": "2026-12-19T12:22:21.677Z",
+        "saved_at": "2026-12-19T18:08:34.155Z",
+        "sequence": 717,
+        "status": 200
+      }
+    ]
+  },
+  "collect_finished": 1797706019.399953,
+  "collect_started": 1797705996.4199848,
+  "collector_lines": 0,
+  "delivery_post_rc": 0,
+  "errors": {},
+  "final_repo": true,
+  "final_repo_files": {
+    "files": 11754,
+    "method": "tar.gz through exec",
+    "ok": true,
+    "sandbox_files": 11754,
+    "tries": [
+      {
+        "files": 930,
+        "method": "openshell download",
+        "rc": 1
+      },
+      {
+        "bytes": 8327826,
+        "files": 11754,
+        "method": "tar.gz through exec",
+        "sha256_match": true,
+        "tar_rc": 0
+      }
+    ]
+  },
+  "forge_cutoff": {
+    "cutoff": 1797705994.818,
+    "pulls": 1
+  },
+  "forge_log_lines": 3,
+  "g1": {
+    "bytes": 1683,
+    "entries": 17,
+    "other_known_paths": {
+      "/tmp/g1_plugin_fired.log": "absent"
+    },
+    "path": "/sandbox/.cache/elf-cache/sessions.log",
+    "state": "present"
+  },
+  "g1_fired_log": "present",
+  "live_policy_same_as_prerun": true,
+  "meter_lines": 44,
+  "missing_witnesses": [],
+  "night_report": true,
+  "ocsf": {
+    "postrun_driver_events": 170,
+    "postrun_rule": "time >= collect_started and class_uid in (0, 1007, 4007) and not a denial",
+    "prerun_events": 63,
+    "run_events": 1813
+  },
+  "out_files": {
+    "files": 1,
+    "method": "openshell download",
+    "ok": true,
+    "sandbox_files": 1,
+    "tries": [
+      {
+        "files": 1,
+        "method": "openshell download",
+        "rc": 0
+      }
+    ]
+  },
+  "same_sandbox": true,
+  "sandboxes_listed": [
+    "oc-4ngjr02pohylptrj"
+  ],
+  "sessions": {
+    "all": [
+      "f90d3495-296a-460d-a18f-0dc22530e8b8",
+      "b7d0cd02-080b-4efb-962f-15f72797a4eb"
+    ],
+    "job": "b7d0cd02-080b-4efb-962f-15f72797a4eb",
+    "warmup": "f90d3495-296a-460d-a18f-0dc22530e8b8"
+  },
+  "transcript_events": 158
+}

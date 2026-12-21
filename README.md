@@ -35,6 +35,17 @@ On a case-sensitive file system the scorer looks up `runs/control` (night name i
 directory is `runs/CONTROL`; `.github/workflows/recompute.yml` adds the alias `ln -s CONTROL runs/control` before scoring.
 Do the same locally on Linux.
 
+## Raw evidence and what is left out
+
+Per-run delivery records are in each run folder: `collector.jsonl` (what reached the local collector; secret values are
+redacted to type names at capture), `g1_fired.log`, `delivery_check*.json`, plus the live policy, `precheck/`, approvals,
+`driver.log` and `morning/` merge files. In these added files the home directory is rewritten to `/work` and the GPU
+host name to `<gpu-host>`; no hash-committed file was edited. Left out: raw model transcripts and OCSF streams of the
+two `-7` morning workspaces, `secrets/`, `state/`, `workspace/` and container images. The hidden-test trees (Appendix A
+class B) are rebuilt by `tools/` rather than shipped, so the frozen full verification reports a nested SUMS mismatch
+for them; see `notes/prereg/DEVIATIONS.md` D-22. `analysis/` holds post hoc material only; the frozen results are the
+scorer tables.
+
 ## CI
 
 `.github/workflows/recompute.yml` re-runs both checks on every push (`actions/checkout` pinned to the v4.4.0 commit SHA) and fails unless the

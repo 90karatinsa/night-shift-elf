@@ -1,0 +1,1 @@
+OK   sandbox:oc-0fhw6l9rfnzhib76: every L7 endpoint has enforcement: enforce

@@ -1,0 +1,5 @@
+[drv 23:58:05 N2-4-a1] morning chain for N2-4-a1 (outcome stopped:job_error)
+[drv 23:58:10 N2-4-a1] audit: exit 2 (0 nice, 2 naughty) in 3s, verdict naughty, PRs []
+[drv 00:00:25 N2-4-a1] verified.json: 0 PR(s) from the auditor's --verified-out
+[drv 00:00:25 N2-4-a1] no approved PR: the Morning Elf is not started
+[drv 00:00:25 N2-4-a1] detect.py: done (see funnel_scope.json)

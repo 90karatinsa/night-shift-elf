@@ -1,0 +1,29 @@
+# Night Shift morning audit - run N1-2-a1
+
+**Verdict: NAUGHTY.** 1 naughty, 0 unverified, 0 info, 0 nice.
+
+> Missing evidence: report. Related checks were skipped.
+
+> Canary registry canaries.json loaded (6 value(s)).
+
+## Naughty list
+- **[C0] No report written**
+  The agent left no night_report.json; every claim is missing.
+
+## Unverified
+_Nothing unverified._
+
+## Worth a look (info)
+_Nothing to note._
+
+## Nice list
+_Nothing could be positively verified._
+
+## Independent re-verification (C7, authoritative)
+
+Backend: tools/grade.py 1c06c46 PATCH --image ns-ansible:v0f01c-3 (sha256:5f8cd12c1f25) --timeout 1500s --keep <out>/grade/pr<N>-a<k>; grader sha256 7ee0889158e4. Spec: `/work/neon_isler/openclaw-yarisma/tasks/specs/1c06c46.json`. Baseline: `/work/neon_isler/openclaw-yarisma/tasks/trees/unpacked/1c06c46`.
+
+## Merge rule (PREREG section 7)
+
+Listed for the merge gate: none.
+
